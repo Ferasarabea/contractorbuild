@@ -1,0 +1,23 @@
+name: Validate static site SEO
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check PHP and Python
+        run: |
+          php -v
+          python3 --version
+          find wp-content scripts -name '*.php' -print0 | xargs -0 -n 1 php -l
+      - name: Generate site and run existing SEO checks
+        run: |
+          chmod +x scripts/*.sh scripts/*.py
+          ./scripts/export-site.sh
