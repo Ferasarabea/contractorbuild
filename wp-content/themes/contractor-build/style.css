@@ -356,7 +356,7 @@ kbd { border: 0; background: transparent; font-family: inherit; }
 .sidebar-cta p { color: #aeb8bd; font-size: .82rem; }
 .archive-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
 .archive-card { display: flex; min-height: 295px; flex-direction: column; padding: 28px; background: var(--white); text-decoration: none; transition: background var(--transition), color var(--transition); }
-.archive-card h3 { margin: 18px 0; font-size: 1.7rem; letter-spacing: -.04em; }
+.archive-card h2, .archive-card h3 { margin: 18px 0; font-size: 1.7rem; letter-spacing: -.04em; }
 .archive-card p { color: var(--slate); font-size: .82rem; }
 .archive-card .card-link { margin-top: auto; color: var(--signal-dark); font-size: .66rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
 .archive-card:hover { background: var(--ink); color: var(--white); }
