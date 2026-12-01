@@ -134,11 +134,8 @@ def inject_head_metadata(html: str, path: str) -> str:
     canonical = canonical_url(path)
 
     if path == "/":
-        home_title = "Contractor Marketing Agency | Contractor Build"
-        home_meta = (
-            "Contractor marketing agency for home services: SEO, Google Ads, websites and lead generation. "
-            "Try 30 days of free Google Ads management; ad spend separate."
-        )
+        home_title = "Contractor Marketing Agency for Home Services | Contractor Build"
+        home_meta = "SEO, Google Ads and websites for contractors nationwide. Built by a home service provider. Request a free audit to see where your next booked jobs could come from."
         html = re.sub(r"<title>.*?</title>", f"<title>{home_title}</title>", html, count=1, flags=re.IGNORECASE | re.DOTALL)
         html = re.sub(
             r'<meta\s+name="description"\s+content="[^"]*"\s*/?>',

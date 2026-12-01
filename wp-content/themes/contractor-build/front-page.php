@@ -3,10 +3,10 @@
 	<div class="hero-gridlines" aria-hidden="true"></div>
 	<div class="container hero-layout">
 		<div class="hero-copy reveal">
-			<p class="eyebrow eyebrow--light">THE GROWTH PARTNER FOR CONTRACTORS</p>
-			<h1>Contractor marketing.<br><span>Book more jobs.</span></h1>
-			<p class="hero-lede">Contractor Build is a contractor marketing agency helping home-service and trade businesses in Dallas–Fort Worth and across the United States generate qualified leads through SEO, Google Ads, websites and automated follow-up.</p>
-			<div class="button-row"><a class="btn" href="<?php echo esc_url( home_url( '/google-ads-free-trial/' ) ); ?>">Get My 30-Day Management Trial</a><a class="text-link text-link--light" href="<?php echo esc_url( home_url( '/services/' ) ); ?>">Explore Our Services <span>↗</span></a></div>
+			<p class="eyebrow eyebrow--light">BUILT BY A HOME SERVICE PROVIDER</p>
+			<h1>Contractor marketing agency<br><span>for home services.</span></h1>
+			<p class="hero-lede">We help contractors across the United States reach homeowners searching for their services. Get a free marketing audit to see where your website, local SEO or Google Ads could bring in more calls and estimate requests.</p>
+			<div class="button-row"><a class="btn" href="<?php echo esc_url( home_url( '/free-marketing-audit/' ) ); ?>">Get My Free Marketing Audit</a><a class="text-link text-link--light" href="<?php echo esc_url( home_url( '/services/' ) ); ?>">Explore Our Services <span>↗</span></a></div>
 			<p class="hero-lede">Google Ads management free for 30 days. You pay your ad spend directly to Google. <a href="<?php echo esc_url( home_url( '/google-ads-free-trial/' ) ); ?>">See what’s included and the trial terms</a>.</p>
 			<p class="trust-line"><span>Websites</span><i></i><span>SEO</span><i></i><span>Google</span><i></i><span>Social</span><i></i><span>Leads</span><i></i><span>Automation</span></p>
 		</div>
@@ -43,7 +43,7 @@
 		<div class="explainer-grid reveal">
 			<article><span>01</span><h3>Get discovered</h3><p>We build visibility where customers already look for contractors: Google Search, Google Maps, Local Services Ads, paid search, social platforms, and organic local results.</p><small>SEO · GBP · GOOGLE ADS · LSA · SOCIAL</small></article>
 			<article><span>02</span><h3>Turn attention into leads</h3><p>We create fast websites and focused landing pages with clear service information, local proof, strong calls to action, and frictionless ways to call or request an estimate.</p><small>WEBSITES · LANDING PAGES · CRO</small></article>
-			<article><span>03</span><h3>Know what is working</h3><p>Calls, forms, campaigns, keywords, and lead sources are connected to tracking so marketing decisions can be based on qualified opportunities—not vanity metrics alone.</p><small>CALL TRACKING · ANALYTICS · ATTRIBUTION</small></article>
+			<article><span>03</span><h3>Know what is working</h3><p>Our <a href="<?php echo esc_url( home_url( '/services/call-tracking/' ) ); ?>">call tracking for contractors</a> connects the call that came in to the estimate or job your team booked.</p><small>CALL TRACKING · ANALYTICS · ATTRIBUTION</small></article>
 			<article><span>04</span><h3>Follow up and close</h3><p>We connect lead routing, CRM workflows, text and email follow-up, review requests, and reporting so good leads are less likely to disappear after the first contact.</p><small>CRM · SMS · EMAIL · AUTOMATION · REVIEWS</small></article>
 		</div>
 		<div class="managed-strip reveal"><strong>WHAT WE CAN MANAGE</strong><span>Website strategy &amp; development</span><span>SEO &amp; service-area content</span><span>Google Business Profile</span><span>Google Ads &amp; LSA</span><span>Meta advertising</span><span>Lead tracking</span><span>CRM &amp; follow-up</span><span>Reviews &amp; reporting</span></div>
