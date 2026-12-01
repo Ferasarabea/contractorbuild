@@ -154,6 +154,9 @@ function cbg_render_service_content( $data ) {
 	foreach ( $buyer_sections[ $data['title'] ] ?? array() as $row ) {
 		$html .= '<h2>' . esc_html( $row[0] ) . '</h2><p>' . esc_html( $row[1] ) . '</p>';
 	}
+	if ( in_array( $data['title'], array( 'Google Ads Management', 'Contractor SEO', 'Local SEO', 'Contractor Lead Generation' ), true ) ) {
+		$html .= '<h2>Plan your marketing investment</h2><p>Use our <a href="' . esc_url( home_url( '/contractor-marketing-budget/' ) ) . '">contractor marketing budget and lead cost guide</a> to estimate your affordable acquisition cost from job margins and close rates.</p>';
+	}
 	$html .= '<h2>Related growth capabilities</h2><p>';
 	$library = cbg_service_library();
 	foreach ( $data['related'] as $slug ) { if ( isset( $library[ $slug ] ) ) { $html .= '<a href="' . esc_url( home_url( '/services/' . $slug . '/' ) ) . '">' . esc_html( $library[ $slug ]['title'] ) . '</a> · '; } }
