@@ -87,7 +87,7 @@ function cbg_industry_library() {
 		'hvac-marketing' => array( 'HVAC Marketing', 'HVAC acquisition spans emergency no-cool calls, seasonal maintenance, indoor air quality, and considered system replacement.', array( 'Peak weather can exceed dispatch capacity.', 'Repair and replacement economics require different campaigns.', 'Maintenance customers create valuable recurring demand.' ), array( 'Seasonal search and budget planning', 'Emergency, replacement, and maintenance conversion paths', 'Booking, call, financing, and reactivation workflows' ) ),
 		'plumber-marketing' => array( 'Plumber Marketing', 'Plumbing marketing must route urgent leaks and stoppages alongside water heaters, repiping, fixtures, and planned work.', array( 'Mobile customers need immediate clarity and calls.', 'Broad campaigns can attract DIY and irrelevant queries.', 'Dispatch coverage and job type affect lead value.' ), array( 'Emergency and planned-service page separation', 'Maps, organic, LSA, and paid-search coordination', 'Call outcomes and service-area controls' ) ),
 		'electrician-marketing' => array( 'Electrician Marketing', 'Electrical demand ranges from troubleshooting to panels, generators, EV chargers, lighting, and rewiring.', array( 'Service values and sales cycles vary widely.', 'Safety and licensing context influence trust.', 'Emerging services need education as well as capture.' ), array( 'Service-line search architecture', 'Trust, scope, and estimate content', 'Campaign segmentation by urgency and value' ) ),
-		'general-contractor-marketing' => array( 'General Contractor Marketing', 'General contractors need qualified project pipelines built on credibility, scope fit, project evidence, and longer-consideration nurture.', array( 'Broad “contractor” traffic often lacks project fit.', 'Buyers evaluate process and proof before contact.', 'Long cycles make first-touch attribution incomplete.' ), array( 'Positioning by project type and ideal fit', 'Portfolio, process, and qualification experiences', 'Consultation, estimate, and pipeline measurement' ) ),
+		'general-contractor-marketing' => array( 'General Contractor Marketing', 'We help general contractors across the U.S. reach homeowners planning remodels and commercial clients preparing build-outs. Start with the projects you want to bid and the markets your crews can serve.', array( 'Broad “contractor” traffic often lacks project fit.', 'Buyers evaluate process and proof before contact.', 'Long cycles make first-touch attribution incomplete.' ), array( 'Positioning by project type and ideal fit', 'Portfolio, process, and qualification experiences', 'Consultation, estimate, and pipeline measurement' ) ),
 		'remodeling-marketing' => array( 'Remodeling Marketing', 'Remodeling customers compare aesthetics, trust, process, investment fit, and project experience over a long research journey.', array( 'Generic galleries fail to explain scope or thinking.', 'Unqualified inquiries consume design and sales time.', 'Retargeting and nurture matter before consultation.' ), array( 'Kitchen, bath, and whole-home content strategy', 'Project stories and qualification', 'Consultation nurture and source-to-sale tracking' ) ),
 		'garage-door-marketing' => array( 'Garage Door Company Marketing', 'Garage-door companies balance urgent repairs with planned door replacement and installation.', array( 'Repair searches are urgent and mobile.', 'Replacement buyers need visual and product guidance.', 'Service radius and same-day capacity shape campaigns.' ), array( 'Repair and installation intent separation', 'Local visibility and call-first pages', 'Schedule, call, and job-type tracking' ) ),
 		'landscaping-marketing' => array( 'Landscaping Marketing', 'Landscapers often serve recurring maintenance and high-value design-build work with different audiences and economics.', array( 'Seasonality changes both demand and capacity.', 'Maintenance and construction should not share one offer.', 'Visual proof and property fit drive confidence.' ), array( 'Service-line and seasonal campaign planning', 'Project galleries with useful context', 'Recurring lead and design-consultation workflows' ) ),
@@ -108,7 +108,7 @@ function cbg_industry_library() {
 		'hvac-marketing' => 'HVAC marketing for repair, installation and maintenance companies. Improve local search, Google Ads and booking measurement. Request an audit.',
 		'plumber-marketing' => 'Plumbing marketing built around emergency calls and planned jobs. Explore local SEO, Google Ads and call tracking. Request a free audit.',
 		'electrician-marketing' => 'Electrician marketing for electrical service and installation businesses. Build relevant search campaigns and track qualified inquiries.',
-		'general-contractor-marketing' => 'Marketing for general contractors and construction companies. Reach project-ready customers with SEO, websites, Google Ads and lead tracking.',
+		'general-contractor-marketing' => 'Want more remodeling or tenant build-out inquiries? Explore SEO, Google Ads and project portfolio strategies for general contractors across the U.S.',
 		'remodeling-marketing' => 'Remodeling marketing for kitchen, bath and home renovation companies. Connect project portfolios, search visibility and qualified estimate requests.',
 		'garage-door-marketing' => 'Garage door marketing for repair and installation companies. Improve local SEO, Google Ads and qualified call tracking. Request a free audit.',
 		'landscaping-marketing' => 'Landscaping marketing for maintenance and design-build companies. Connect local SEO, advertising and quote requests to your service area.',
@@ -127,6 +127,7 @@ function cbg_industry_library() {
 	foreach ( $items as $slug => $item ) {
 		$out[ $slug ] = array( 'title' => $item[0], 'tagline' => $item[1], 'seo_title' => $item[0] . ' | Contractor Build', 'meta' => $descriptions[ $slug ] ?? $item[1], 'challenges' => $item[2], 'strategy' => $item[3] );
 	}
+	$out['general-contractor-marketing']['seo_title'] = 'General Contractor Marketing for Remodels & Commercial Projects';
 	return $out;
 }
 
@@ -166,6 +167,21 @@ function cbg_render_service_content( $data ) {
 }
 
 function cbg_render_industry_content( $data ) {
+	if ( 'General Contractor Marketing' === $data['title'] ) {
+		return <<<'HTML'
+<h2>Market the work you want to bid</h2>
+<p>A homeowner planning a whole-house remodel wants to see how you handle budgets, occupied homes and changes during construction. A property manager comparing contractors for a tenant build-out needs to know which spaces you have finished, who coordinates permits and whether you can phase the work around tenants. Give each buyer a page that answers those questions before they call.</p>
+<h2>Turn completed projects into local search pages</h2>
+<p>Start with one project type and one market you actually serve. For a kitchen addition, show the original footprint, what the owner wanted to change, and how your crew handled the tie-in. Use approved job photos and include the city, scope and timeline when you can share them. Link that project from the relevant service page so a homeowner can go directly from an example to requesting a consultation.</p>
+<p>See our <a href="/services/contractor-websites/">contractor website design service</a> for portfolio layouts and estimate forms, or explore <a href="/services/local-seo/">local SEO for contractors</a> for help reaching customers in your service area.</p>
+<h2>Use Google Ads when you have room on the schedule</h2>
+<p>If your estimating team has openings for commercial build-outs, send those searches to your commercial page. Ask for the project location, approximate square footage, intended use and target opening date. Give callers a way to share plans later. For residential projects, ask about scope, budget range and timing before you commit to a site visit.</p>
+<h2>Measure the cost of getting onto the right bid list</h2>
+<p>Track each inquiry through a qualified consultation, estimate sent and contract signed. As an example, $1,200 in advertising that leads to six qualified site visits costs $200 per visit. If two of those projects sign, the advertising cost is $600 per signed project. For a longer sales cycle, update the original group of inquiries as decisions come in.</p>
+<p>Explore our <a href="/results/">contractor marketing results and examples of work</a>. For a review of your own business, <a href="/free-marketing-audit/">request a free marketing audit</a> and tell us the project type and service area you want to grow.</p>
+HTML;
+	}
+
 	$html = '<h2>The customer-acquisition realities in this industry</h2><p>' . esc_html( $data['tagline'] ) . ' The right plan reflects actual service capacity, geography, margins, urgency, seasonality, and the steps between an inquiry and a completed job.</p>';
 	$html .= cbg_html_list( $data['challenges'] );
 	$html .= '<h2>Recommended marketing system</h2>' . cbg_html_list( $data['strategy'] );
