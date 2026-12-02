@@ -327,9 +327,9 @@ kbd { border: 0; background: transparent; font-family: inherit; }
 .footer-grid li { margin: 9px 0; }
 .footer-grid a { color: #b9c1c5; font-size: .78rem; text-decoration: none; transition: color var(--transition); }
 .footer-grid a:hover { color: var(--white); }
-.footer-socials { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #394047; }
-.footer-socials a { display: inline-flex; width: 44px; height: 44px; align-items: center; justify-content: center; color: #e4e6e8; }
-.footer-socials svg { width: 24px; height: 24px; fill: currentColor; }
+.footer-socials { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 10px 0; border-top: 1px solid #394047; }
+.footer-socials a { display: inline-flex; width: 32px; height: 32px; align-items: center; justify-content: center; color: #e4e6e8; }
+.footer-socials svg { width: 16px; height: 16px; fill: currentColor; }
 .footer-socials a:hover, .footer-socials a:focus-visible { color: #ff8a6d; }
 .footer-socials a:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 25px; padding-top: 25px; border-top: 1px solid #293137; color: #68747a; font-size: .64rem; }
