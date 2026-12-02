@@ -188,9 +188,6 @@ HTML;
 	if ( in_array( $data['title'], array( 'Google Ads for Contractors', 'Contractor SEO Services', 'Local SEO for Contractors', 'Contractor Lead Generation' ), true ) ) {
 		$html .= '<h2>Plan your marketing investment</h2><p>Use our <a href="' . esc_url( home_url( '/contractor-marketing-budget/' ) ) . '">contractor marketing budget and lead cost guide</a> to estimate your affordable acquisition cost from job margins and close rates.</p>';
 	}
-	if ( in_array( $data['title'], array( 'Contractor SEO Services', 'Local SEO for Contractors', 'Google Business Profile Optimization' ), true ) ) {
-		$html .= '<h2>Local search in practice</h2><p>How often does a profile impression turn into a call click? Our <a href="' . esc_url( home_url( '/local-search-case-study/' ) ) . '">28-day Google Business Profile case study</a> follows one home-service location through two weeks of rising visibility and fewer call clicks.</p>';
-	}
 	$html .= '<h2>Related growth capabilities</h2><p>';
 	$library = cbg_service_library();
 	foreach ( $data['related'] as $slug ) { if ( isset( $library[ $slug ] ) ) { $html .= '<a href="' . esc_url( home_url( '/services/' . $slug . '/' ) ) . '">' . esc_html( $library[ $slug ]['title'] ) . '</a> · '; } }
