@@ -188,6 +188,9 @@ HTML;
 	if ( in_array( $data['title'], array( 'Google Ads for Contractors', 'Contractor SEO Services', 'Local SEO for Contractors', 'Contractor Lead Generation' ), true ) ) {
 		$html .= '<h2>Plan your marketing investment</h2><p>Use our <a href="' . esc_url( home_url( '/contractor-marketing-budget/' ) ) . '">contractor marketing budget and lead cost guide</a> to estimate your affordable acquisition cost from job margins and close rates.</p>';
 	}
+	if ( in_array( $data['title'], array( 'Google Local Services Ads', 'Google Ads for Contractors' ), true ) ) {
+		$html .= '<p>Choosing your first campaign? <a href="/local-services-ads-vs-google-search-ads/">Compare Local Services Ads and Google Search Ads for contractors</a> and <a href="/contractor-marketing-budget/#lead-cost-calculator">calculate your maximum cost per qualified lead</a>.</p>';
+	}
 	if ( $data['title'] === 'Google Local Services Ads' ) {
 		$html .= '<p><a href="/results/#tx-lock-key">TX Lock &amp; Key recorded 289 Local Services Ads leads in 30 days</a>. In a separate 30-day period, <a href="/results/#indy-lock-keys">Indy Lock &amp; Keys recorded 345 leads</a>.</p>';
 	}

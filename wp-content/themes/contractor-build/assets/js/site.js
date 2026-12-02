@@ -211,3 +211,23 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+  const calculator = document.querySelector('#lead-cost-inputs');
+  if (!calculator) return;
+  const inputs = Array.from(calculator.querySelectorAll('input'));
+  const output = calculator.querySelector('output');
+  const dollars = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+  function updateLeadCost() {
+    if (inputs.some(input => !input.validity.valid)) {
+      output.textContent = 'Enter a nonnegative amount in each field and a close rate from 0 to 100%.';
+      return;
+    }
+    const [profit, reserve, closeRate] = inputs.map(input => input.valueAsNumber);
+    const ceiling = Math.max(0, profit - reserve) * (closeRate / 100);
+    output.textContent = 'Maximum acquisition cost per qualified lead: ' + dollars.format(ceiling);
+  }
+  updateLeadCost();
+  calculator.hidden = false;
+  calculator.addEventListener('input', updateLeadCost);
+});
