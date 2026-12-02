@@ -210,7 +210,7 @@ function cbg_render_industry_content( $data ) {
 		return <<<'HTML'
 <h2>Market the work you want to bid</h2>
 <p>A homeowner planning a whole-house remodel wants to see how you handle budgets, occupied homes and changes during construction. A property manager comparing contractors for a tenant build-out needs to know which spaces you have finished, who coordinates permits and whether you can phase the work around tenants. Give each buyer a page that answers those questions before they call.</p>
-<h2>Turn completed projects into local search pages</h2>
+<p>Looking for projects to bid? Learn <a href="/how-to-get-general-contractor-leads/">how to get general contractor leads</a> and qualify them before scheduling a site visit.</p><h2>Turn completed projects into local search pages</h2>
 <p>Start with one project type and one market you actually serve. For a kitchen addition, show the original footprint, what the owner wanted to change, and how your crew handled the tie-in. Use approved job photos and include the city, scope and timeline when you can share them. Link that project from the relevant service page so a homeowner can go directly from an example to requesting a consultation.</p>
 <p>See our <a href="/services/contractor-websites/">contractor website design service</a> for portfolio layouts and estimate forms, or explore <a href="/services/local-seo/">local SEO for contractors</a> for help reaching customers in your service area.</p>
 <h2>Use Google Ads when you have room on the schedule</h2>
