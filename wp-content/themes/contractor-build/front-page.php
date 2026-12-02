@@ -98,7 +98,7 @@
 </section>
 
 <section class="proof-section">
-	<div class="container proof-layout reveal"><div class="proof-label"><p class="section-index section-index--light">06 / RESULTS</p><span>VERIFIED WORK ONLY</span></div><div class="proof-content"><p class="eyebrow eyebrow--light">CASE STUDIES</p><h2>Proof over promises.</h2><p>See the websites, search campaigns and lead tracking we work on for home service businesses, alongside the annual revenue those businesses report.</p><div class="proof-system"><span>THE CHALLENGE</span><i>→</i><span>THE SYSTEM</span><i>→</i><span>VERIFIED RESULTS</span></div><a class="btn btn--outline" href="<?php echo esc_url( home_url( '/results/' ) ); ?>">See Contractor Marketing Results</a></div><div class="proof-watermark">CB</div></div>
+	<div class="container proof-layout reveal"><div class="proof-label"><p class="section-index section-index--light">06 / RESULTS</p><span>VERIFIED WORK ONLY</span></div><div class="proof-content"><p class="eyebrow eyebrow--light">CASE STUDIES</p><h2>What 30 days of locksmith marketing looked like.</h2><p>Google Local Services Ads recorded 345 leads for Indy Lock &amp; Keys and 289 for TX Lock &amp; Key in their respective 30-day reporting periods. Mi Lock Pros separately reported more than 400 calls in 30 days.</p><a class="btn btn--outline" href="<?php echo esc_url( home_url( '/results/' ) ); ?>">See Contractor Marketing Results</a></div><div class="proof-watermark">CB</div></div>
 </section>
 
 <section class="process-section">
