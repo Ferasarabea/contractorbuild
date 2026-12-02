@@ -148,7 +148,17 @@ function cbg_render_service_content( $data ) {
 		$html = '<h2>What this service solves</h2><p>' . esc_html( $data['tagline'] ) . ' Contractor Build approaches the work as part of the complete customer-acquisition system, so the message, traffic source, conversion experience, tracking, and follow-up support the same business goal.</p>';
 	}
 	$html .= cbg_html_list( $data['problems'] );
-	if ( $data['title'] === 'Google Ads for Contractors' ) { $html .= '<h2>Google Ads Management Free for 30 Days</h2><p>Try our management service with no management fee for your first 30 days. You pay your ad spend directly to Google. Ongoing pricing is provided before the trial starts, and continuing requires your agreement.</p><p><a href="/google-ads-free-trial/">Request your 30-day management trial and view terms</a></p>'; }
+	if ( $data['title'] === 'Google Ads for Contractors' ) {
+		$html = <<<'HTML'
+<h2>Your first 30 days of Google Ads management</h2>
+<p>Contractor Build waives its management fee for 30 days from the start date we agree on. You choose the advertising budget with us and pay your ad spend directly to Google.</p>
+<ul><li><strong>Before launch.</strong> We review your account, the jobs you want and the areas your crews serve. We agree on the campaign scope, budget and start date, and disclose any separate setup work and charges for your approval.</li>
+<li><strong>During the trial.</strong> We set up or refine the agreed campaigns, monitor performance, review keywords and search terms, and adjust ad copy and targeting.</li>
+<li><strong>At the end of 30 days.</strong> We review performance together and recommend next steps. You receive our ongoing monthly management price before the trial starts. Paid management begins only if you choose to continue.</li></ul>
+<p><a href="/google-ads-free-trial/">See the full terms and request your 30-day trial</a></p>
+HTML
+		. $html;
+	}
 	$html .= '<h2>What is included</h2>' . cbg_html_list( $data['included'] );
 	if ( $data['title'] === 'Contractor Landing Page Design' ) {
 		$html .= <<<'HTML'
