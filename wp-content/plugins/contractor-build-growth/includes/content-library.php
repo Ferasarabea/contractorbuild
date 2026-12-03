@@ -216,8 +216,34 @@ HTML;
 }
 
 function cbg_render_industry_content( $data ) {
+	$lead_topics = array(
+		'Locksmith Marketing' => array( 'locksmith leads', 'Give someone locked out of a vehicle a tap-to-call number and a clear dispatch area. For replacement key inquiries, ask for the year, make and model so your team can check coverage before quoting.' ),
+		'Plumber Marketing' => array( 'plumbing leads', 'A homeowner with a burst pipe needs to know whether you can dispatch today. A homeowner replacing a water heater can send a photo and request an estimate. Give each service its own search landing page and track which inquiries become booked jobs.' ),
+		'HVAC Marketing' => array( 'HVAC leads', 'Separate no-cooling calls from system replacement estimates. Show dispatch hours on the repair page and explain the in-home estimate process on the installation page, so you can see which searches fill each crew’s schedule.' ),
+		'Roofing Marketing' => array( 'roofing leads', 'Build separate pages for roof leak repairs and full replacements. Show a completed project with its roof material and scope, then let homeowners request an inspection for the same type of work.' ),
+		'Electrician Marketing' => array( 'electrician leads', 'Use one page for urgent troubleshooting and another for quoted installations such as panels or EV chargers. Ask installation prospects for their ZIP code and a panel photo before scheduling a visit.' ),
+		'General Contractor Marketing' => array( 'general contractor leads', 'Show the scope and location of a completed project that matches the work you want to bid. On the estimate form, ask which plans are ready and when the owner wants to start so your estimator can prioritize the right site visits.' ),
+		'Garage Door Company Marketing' => array( 'garage door leads', 'A stuck door calls for a repair number and clear service hours. For door replacements, show installed styles and ask for the opening size and a photo before setting an estimate.' ),
+		'Landscaping Marketing' => array( 'landscaping leads', 'Show the neighborhoods on your maintenance routes so nearby property owners can request recurring service. Give design-build prospects a separate portfolio with project scope and a consultation form.' ),
+		'Painting Contractor Marketing' => array( 'painting leads', 'Use finished interiors, exteriors and cabinets to show the jobs you want more of. Ask for room count or exterior photos so your estimator can qualify the scope before driving out.' ),
+		'Pest Control Marketing' => array( 'pest control leads', 'Build pages around the pests your technicians treat locally. Let a homeowner request a one-time inspection or ask about recurring service, and track those inquiries separately.' ),
+		'Moving Company Marketing' => array( 'moving leads', 'Ask for the move date, origin and destination ZIP codes on your quote page. Use separate pages for local and long-distance moves so dispatch can match each inquiry to truck availability.' ),
+		'Restoration Company Marketing' => array( 'restoration leads', 'Make the emergency number easy to find on water damage pages and state when a crew can respond. Use a separate estimate form for reconstruction projects where the owner already has a scope of work.' ),
+		'Concrete Contractor Marketing' => array( 'concrete leads', 'Show completed driveways, patios or slabs with their dimensions and finish. Ask for approximate square footage and site access when a property owner requests a concrete estimate.' ),
+		'Flooring Contractor Marketing' => array( 'flooring leads', 'Organize installation pages by the materials your crew actually installs. Ask about room size, existing flooring and removal needs when a customer requests an in-home measurement.' ),
+		'Fencing Company Marketing' => array( 'fencing leads', 'Show local installations by material and give buyers a way to send approximate linear footage, gate count and property photos. Those details help your estimator qualify fence installation leads before a site visit.' ),
+		'Pool Company Marketing' => array( 'pool service leads', 'List the ZIP codes on your weekly cleaning route and explain what a service visit includes. Give pool construction and renovation prospects their own project gallery and estimate request.' ),
+		'Cleaning Company Marketing' => array( 'cleaning leads', 'Separate recurring house cleaning from move-out cleans and commercial contracts. Ask about property size, cleaning frequency and ZIP code so you can match inquiries to open routes.' ),
+		'Solar Contractor Marketing' => array( 'solar leads', 'Use installation examples that fit the property types and utility territories you serve. Ask interested homeowners about roof condition and electricity usage before scheduling a consultation.' ),
+		'Remodeling Marketing' => array( 'remodeling leads', 'Show a kitchen or bathroom project from the original layout through the finished room. Ask homeowners which rooms they plan to change, their budget range and their target start date before booking a design visit.' ),
+	);
+	$lead_section = '';
+	if ( isset( $lead_topics[ $data['title'] ] ) ) {
+		list( $phrase, $copy ) = $lead_topics[ $data['title'] ];
+		$lead_section = '<h2>How to get ' . esc_html( $phrase ) . '</h2><p>' . esc_html( $copy ) . '</p>';
+	}
 	if ( 'General Contractor Marketing' === $data['title'] ) {
-		return <<<'HTML'
+		return $lead_section . <<<'HTML'
 <h2>Market the work you want to bid</h2>
 <p>A homeowner planning a whole-house remodel wants to see how you handle budgets, occupied homes and changes during construction. A property manager comparing contractors for a tenant build-out needs to know which spaces you have finished, who coordinates permits and whether you can phase the work around tenants. Give each buyer a page that answers those questions before they call.</p>
 <p>Looking for projects to bid? Learn <a href="/how-to-get-general-contractor-leads/">how to get general contractor leads</a> and qualify them before scheduling a site visit.</p><h2>Turn completed projects into local search pages</h2>
@@ -231,7 +257,7 @@ function cbg_render_industry_content( $data ) {
 HTML;
 	}
 
-	$html = '<h2>The customer-acquisition realities in this industry</h2><p>' . esc_html( $data['tagline'] ) . ' The right plan reflects actual service capacity, geography, margins, urgency, seasonality, and the steps between an inquiry and a completed job.</p>';
+	$html = $lead_section . '<h2>The customer-acquisition realities in this industry</h2><p>' . esc_html( $data['tagline'] ) . ' The right plan reflects actual service capacity, geography, margins, urgency, seasonality, and the steps between an inquiry and a completed job.</p>';
 	$html .= cbg_html_list( $data['challenges'] );
 	$html .= '<h2>Recommended marketing system</h2>' . cbg_html_list( $data['strategy'] );
 	$html .= '<h2>Website, search, and paid-media priorities</h2><p>We connect useful service content, legitimate local relevance, campaign-specific conversion paths, call and form attribution, and timely follow-up. Channel investment is adjusted using qualified opportunities and operational capacity—not rankings or clicks in isolation.</p>';
