@@ -204,6 +204,9 @@ HTML;
 	if ( $data['title'] === 'Google Local Services Ads' ) {
 		$html .= '<p><a href="/results/#tx-lock-key">TX Lock &amp; Key recorded 289 Local Services Ads leads in 30 days</a>. In a separate 30-day period, <a href="/results/#indy-lock-keys">Indy Lock &amp; Keys recorded 345 leads</a>.</p>';
 	}
+	if ( $data['title'] === 'Google Business Profile Optimization' ) {
+		$html .= '<p><a href="/contractor-google-business-profile-home-address/">Should a contractor show a home address on Google?</a> See how the rules apply to a dispatch office, warehouse and showroom.</p>';
+	}
 	if ( $data['title'] === 'Contractor Call Tracking' ) {
 		$html .= '<p><a href="/cost-per-booked-job-for-contractors/">How to calculate cost per booked job</a> with a worked dispatch example.</p><p><a href="/results/#mi-lock-pros">Read how Mi Lock Pros reported over 400 calls in 30 days</a>.</p>';
 	}
