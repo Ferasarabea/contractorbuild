@@ -267,6 +267,30 @@ HTML;
 	$html .= cbg_html_list( $data['challenges'] );
 	$html .= '<h2>Recommended marketing system</h2>' . cbg_html_list( $data['strategy'] );
 	$html .= '<h2>Website, search, and paid-media priorities</h2><p>We connect useful service content, legitimate local relevance, campaign-specific conversion paths, call and form attribution, and timely follow-up. Channel investment is adjusted using qualified opportunities and operational capacity—not rankings or clicks in isolation.</p>';
+	$delivery = array(
+		'Locksmith Marketing' => 'Lockouts, car keys and rekeys.',
+		'Roofing Marketing' => 'Roof repairs, replacements and inspections.',
+		'HVAC Marketing' => 'AC repairs, replacements and maintenance.',
+		'Plumber Marketing' => 'Emergency plumbing, water heaters and repiping.',
+		'Electrician Marketing' => 'Panels, EV chargers and electrical repairs.',
+		'General Contractor Marketing' => 'Remodels, additions and commercial build-outs.',
+		'Remodeling Marketing' => 'Kitchen, bath and whole-home projects.',
+		'Garage Door Company Marketing' => 'Door repairs, openers and new installations.',
+		'Landscaping Marketing' => 'Maintenance routes and landscape design projects.',
+		'Painting Contractor Marketing' => 'Interior, exterior and cabinet painting.',
+		'Pest Control Marketing' => 'Pest treatments and recurring service plans.',
+		'Moving Company Marketing' => 'Local moves, long-distance moves and specialty jobs.',
+		'Restoration Company Marketing' => 'Water mitigation, fire damage and reconstruction.',
+		'Concrete Contractor Marketing' => 'Driveways, patios and commercial concrete.',
+		'Flooring Contractor Marketing' => 'Floor installation, materials and measurement visits.',
+		'Fencing Company Marketing' => 'Wood, vinyl and commercial fence installation.',
+		'Pool Company Marketing' => 'Pool construction, renovation and recurring service.',
+		'Cleaning Company Marketing' => 'Recurring cleaning, move-outs and commercial work.',
+		'Solar Contractor Marketing' => 'Solar consultations, site surveys and installations.',
+	);
+	if ( isset( $delivery[ $data['title'] ] ) ) {
+		$html .= '<h2>How Contractor Build helps your business</h2><p>We start by choosing the services and customers you want to reach. For your business, that includes ' . esc_html( lcfirst( $delivery[ $data['title'] ] ) ) . '</p><ul><li><strong>Campaign setup.</strong> Group searches by service, set coverage around your actual territory and send each ad to a page about that job. Review search terms for requests your crew cannot fulfill.</li><li><strong>Website improvements.</strong> Explain scope, show relevant completed work with permission and give each visitor a clear way to call or request an estimate.</li><li><strong>Lead measurement.</strong> Connect available call and form records to qualified inquiries, appointments and sold work. Review results with the person answering inquiries so poor-fit leads inform the next change.</li></ul><p>Your marketing review starts with your current website, priority job types, service area and available crew capacity. We use that information to propose the services and implementation scope appropriate for your business.</p>';
+	}
 	$html .= '<h2>How we measure progress</h2><p>Reporting can connect source and landing page to qualified calls, forms, booked appointments, estimates, and sold work when the underlying systems make those outcomes available. We do not invent benchmarks or guarantee lead volume.</p>';
 	$html .= '<h2>Frequently asked questions</h2><h3>Which channel should we start with?</h3><p>The answer depends on existing demand, competitive results, capacity, sales cycle, and measurement readiness. The audit identifies the largest practical constraint before recommending a channel.</p><h3>Do you create city pages?</h3><p>Only where a page has a legitimate audience and can provide unique local value. We do not publish thin city-name variants.</p><p><a href="' . esc_url( home_url( '/free-marketing-audit/' ) ) . '">Get an industry-specific marketing audit</a> or explore <a href="' . esc_url( home_url( '/services/' ) ) . '">all growth services</a>.</p>';
 	if ( 'Locksmith Marketing' === $data['title'] ) {
