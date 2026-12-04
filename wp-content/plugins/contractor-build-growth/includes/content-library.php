@@ -272,6 +272,9 @@ HTML;
 	if ( 'Locksmith Marketing' === $data['title'] ) {
 		$html .= '<h2>Locksmith marketing results from the field</h2><p><a href="/results/#indy-lock-keys">Indy Lock &amp; Keys recorded 345 Local Services Ads leads</a> in 30 days, including vehicle lockouts and key requests. <a href="/results/#tx-lock-key">TX Lock &amp; Key recorded 289 leads</a> in its own 30-day LSA report. Both dashboards included all charge statuses.</p><p><a href="/results/#mi-lock-pros">Mi Lock Pros reported more than 400 calls</a> in a separate 30-day period. To evaluate your own marketing, match inquiries to the jobs your dispatchers actually book. <a href="/free-marketing-audit/">Request a locksmith marketing audit</a> and tell us which services and areas you want to grow.</p>';
 	}
+	if ( 'Restoration Company Marketing' === $data['title'] ) {
+		$html .= '<p><a href="/restoration-company-content-marketing-plan/">Build a restoration content marketing plan</a> with a four-week calendar for dispatch and estimating.</p>';
+	}
 	if ( 'Roofing Marketing' === $data['title'] ) {
 		$html .= '<h2>Roofing SEO guide</h2><p>Read our <a href="' . esc_url( home_url( '/roofing-seo/' ) ) . '">roofing SEO guide</a> for practical ways to reach high-intent local customers through service pages, reviews, Google Business Profile and lead tracking.</p>';
 	}
