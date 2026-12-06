@@ -87,7 +87,7 @@ SHOWCASE_CSS = """<style>
 .cb-work h2 em{font-style:normal;color:#b43617;text-decoration:underline;text-underline-offset:.13em}
 .cb-work small{display:block;font:bold 11px/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#ad3619}
 .cb-work>.container>small{text-align:center}
-.cb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cb-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .cb-panel{display:flex;flex-direction:column;min-width:0;background:white;border:1px solid #dedfda;border-radius:20px;padding:clamp(16px,1.8vw,28px);box-shadow:0 12px 30px #18232608}
 .cb-panel h3{font-size:clamp(1.55rem,2vw,2rem);line-height:1.1;margin:9px 0 12px}
 .cb-panel p{font-size:16px;line-height:1.55;color:#45555c;margin:0 0 18px}
@@ -105,6 +105,10 @@ SHOWCASE_CSS = """<style>
 .cb-ads{background:#fff0e9;color:#4c221b}
 .cb-ads div{padding:10px 12px;border-radius:8px;background:white;box-shadow:0 4px 9px #4212}
 .cb-ads div:before{content:"✓";color:#a73115;margin-right:8px}
+.cb-lsa{background:#e6edf8;color:#193550}
+.cb-lsa div{display:flex;align-items:center;gap:12px;padding:14px;background:white;border-radius:10px;box-shadow:0 4px 12px #19355014}
+.cb-lsa svg{flex:none;width:38px;height:38px;padding:9px;border-radius:50%;background:#215989;color:white}
+.cb-lsa strong{font-size:14px}
 .cb-plan{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px;background:#16252d;color:white;border-radius:20px;margin-top:24px;padding:clamp(22px,4vw,52px)}
 .cb-plan h3{line-height:1.12;font-size:clamp(1.7rem,3vw,2.7rem)}
 .cb-plan p{font-size:16px;color:#dce4e5;margin:14px 0}
@@ -138,6 +142,13 @@ def showcase(trade):
 <small>03 &nbsp; Track booked work</small><h3>Google Ads</h3>
 <p>We separate searches for {job} from those for {other}. You can compare what each campaign costs per booked job and decide where to spend next.</p>
 <a href="../../services/google-ads/">Explore Google Ads →</a></article>
+<article class="cb-panel">
+<div class="cb-preview cb-lsa" aria-hidden="true"><span>Sample Local Services Ads lead</span>
+<div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 3h4l2 5-3 2q2 4 6 6l2-3 5 2v4q0 2-3 2C10 20 4 14 3 6Q3 3 5 3Z"/></svg><b>Incoming call</b></div>
+<strong>Service requested · {title}</strong></div>
+<small>04 &nbsp; Reach local customers</small><h3>Local Services Ads</h3>
+<p>We check whether your trade and area qualify for Google Local Services Ads. If eligible, we set up your profile, choose the jobs and ZIP codes you want, and track which calls for {job} turn into bookings.</p>
+<a href="../../services/local-services-ads/">Explore Local Services Ads →</a></article>
 </div>
 <div class="cb-plan"><div><h3>What would 5× revenue take?</h3>
 <p>At the same average job value, five times the revenue takes five times the completed jobs. We’ll look at your close rate and crew schedule to see where growth is realistic.</p>
