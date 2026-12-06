@@ -165,6 +165,7 @@ HTML
 	if ( $data['title'] === 'Contractor Landing Page Design' ) {
 		$html .= <<<'HTML'
 <h2>Two contractor landing page layouts</h2>
+<p>Before buying traffic, use our <a href="/contractor-landing-page-launch-checklist/">landing page launch checklist</a> to verify that calls and forms reach your team.</p>
 <h3>Example 1. Emergency plumbing repair</h3>
 <ol><li><strong>First mobile screen.</strong> Name the repair, show the area your dispatcher covers and put a “Call for leak repair” button directly below your hours. Advertise after-hours response only when someone answers.</li><li><strong>Before the call.</strong> Explain which leaks you handle and what happens when a homeowner calls. Use a real job photo with permission.</li><li><strong>After the call.</strong> Link the inquiry to a dispatch record so a second call about arrival counts toward the same job.</li></ol>
 <h3>Example 2. Kitchen remodeling estimate</h3>
