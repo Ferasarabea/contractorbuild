@@ -60,6 +60,92 @@ TRADE_STYLE = """<style>
 </style>"""
 
 
+# Search example, job type, second service and next step for each paid destination.
+EXAMPLES = {
+    "concrete": ("concrete contractors", "concrete driveway", "patio installation", "Request a site visit"),
+    "electrician": ("electricians", "panel upgrade", "EV charger installation", "Schedule a visit"),
+    "fencing": ("fence companies", "wood fence installation", "vinyl fencing", "Get a fence quote"),
+    "garage-door": ("garage door companies", "garage door spring repair", "new garage doors", "Book a repair"),
+    "general-contractor": ("general contractors", "home addition", "commercial build-outs", "Discuss my project"),
+    "hvac": ("HVAC contractors", "AC repair", "system replacement", "Book a service call"),
+    "landscaping": ("landscapers", "lawn care", "patio design", "Request a yard visit"),
+    "moving-company": ("moving companies", "local movers", "long-distance moves", "Check my move date"),
+    "painting": ("painting contractors", "interior painting", "exterior painting", "Get a painting quote"),
+    "pest-control": ("pest control companies", "termite inspection", "seasonal treatments", "Book an inspection"),
+    "plumber": ("plumbers", "burst pipe repair", "water heater installation", "Call a plumber"),
+    "pool-company": ("pool companies", "pool cleaning", "custom pool builds", "Request pool service"),
+    "remodeling": ("remodelers", "kitchen remodeling", "bathroom renovations", "Plan my remodel"),
+    "restoration": ("restoration companies", "water damage cleanup", "mold inspections", "Request a callback"),
+    "roofing": ("roofers", "roof leak repair", "roof replacement", "Book a roof inspection"),
+    "solar-contractor": ("solar installers", "solar panel installation", "battery storage", "Request a solar quote"),
+}
+
+SHOWCASE_CSS = """<style>
+#trade-audit{scroll-margin-top:100px;border-radius:16px;box-shadow:0 18px 44px #0002}
+.cb-work{padding:clamp(50px,6vw,96px) 0;background:#f6f6f3;color:#172228}
+.cb-work h2{font-size:clamp(2.1rem,4vw,4rem);line-height:1.05;max-width:21ch;margin:12px auto 34px;text-align:center;text-wrap:balance}
+.cb-work h2 em{font-style:normal;color:#b43617;text-decoration:underline;text-underline-offset:.13em}
+.cb-work small{display:block;font:bold 11px/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase;color:#ad3619}
+.cb-work>.container>small{text-align:center}
+.cb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cb-panel{display:flex;flex-direction:column;min-width:0;background:white;border:1px solid #dedfda;border-radius:20px;padding:clamp(16px,1.8vw,28px);box-shadow:0 12px 30px #18232608}
+.cb-panel h3{font-size:clamp(1.55rem,2vw,2rem);line-height:1.1;margin:9px 0 12px}
+.cb-panel p{font-size:16px;line-height:1.55;color:#45555c;margin:0 0 18px}
+.cb-panel a,.cb-plan a{font-size:15px;font-weight:750;color:#a73115;margin-top:auto;border-top:1px dashed #ccd1d1;padding-top:15px}
+.cb-preview{display:grid;align-content:center;gap:12px;min-height:204px;margin-bottom:25px;padding:18px;border-radius:13px;background:#18272e;color:white;font:600 13px/1.3 system-ui;overflow-wrap:anywhere}
+.cb-preview b{font-size:clamp(17px,1.5vw,22px);letter-spacing:-.035em}
+.cb-preview span{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.cb-search{background:#e3eee8;color:#213a34}
+.cb-search b{background:white;font-size:14px;padding:11px 13px;border-radius:24px;box-shadow:0 3px 9px #2334}
+.cb-map{position:relative;height:82px;border-radius:8px;background:linear-gradient(29deg,transparent 44%,white 45% 49%,transparent 50%),linear-gradient(108deg,transparent 60%,white 61% 64%,transparent 65%),repeating-linear-gradient(90deg,#ffffff80 0 2px,transparent 2px 34px),repeating-linear-gradient(#c3d9cb 0 22px,#fff 22px 24px)}
+.cb-map i{position:absolute;left:44%;top:19%;width:28px;height:28px;border:8px solid #bf391b;border-radius:50% 50% 0;transform:rotate(45deg);background:white;box-shadow:4px 5px 12px #17222840}
+.cb-web{background:linear-gradient(125deg,#172228 52%,#354850)}
+.cb-web span{padding-bottom:10px;border-bottom:1px solid #ffffff50;color:#ff997e}
+.cb-web strong{justify-self:start;padding:9px 12px;background:#ff7957;color:#13212a;border-radius:5px}
+.cb-ads{background:#fff0e9;color:#4c221b}
+.cb-ads div{padding:10px 12px;border-radius:8px;background:white;box-shadow:0 4px 9px #4212}
+.cb-ads div:before{content:"✓";color:#a73115;margin-right:8px}
+.cb-plan{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:32px;background:#16252d;color:white;border-radius:20px;margin-top:24px;padding:clamp(22px,4vw,52px)}
+.cb-plan h3{line-height:1.12;font-size:clamp(1.7rem,3vw,2.7rem)}
+.cb-plan p{font-size:16px;color:#dce4e5;margin:14px 0}
+.cb-plan a,.cb-plan small{color:#ffab93;border:0}
+.cb-bars{display:grid;gap:10px;font-size:14px}
+.cb-bars b{display:block;height:16px;border-radius:3px;background:#ff7957}
+.cb-bars b:first-of-type{width:20%;background:#b9cbd0}
+@media(max-width:950px){.cb-grid,.cb-plan{grid-template-columns:minmax(0,1fr)}.cb-panel{padding:22px}.cb-preview{min-height:185px}.cb-work .container{max-width:600px}}
+</style>"""
+
+
+def showcase(trade):
+    audience, job, other, action = EXAMPLES[trade]
+    title = job[0].upper() + job[1:]
+    return f"""
+<section class="cb-work" aria-labelledby="cb-services"><div class="container">
+<small>Our services</small><h2 id="cb-services">How we help {audience} <em>win more work</em></h2>
+<div class="cb-grid">
+<article class="cb-panel">
+<div class="cb-preview cb-search" aria-hidden="true"><span>Example local search</span><b>⌕ &nbsp; {job} near me</b><div class="cb-map"><i></i></div></div>
+<small>01 &nbsp; Get found nearby</small><h3>Local SEO</h3>
+<p>We update your Google Business Profile and build pages for the towns you serve. We add photos of your work so customers searching for {job} can see what you offer.</p>
+<a href="../../services/local-seo/">Explore local SEO →</a></article>
+<article class="cb-panel">
+<div class="cb-preview cb-web" aria-hidden="true"><span>● ● ● &nbsp; / &nbsp; Sample website</span><b>{title}</b><div>Local projects &nbsp; · &nbsp; Service areas</div><strong>{action} →</strong></div>
+<small>02 &nbsp; Turn visits into inquiries</small><h3>Website design</h3>
+<p>When a visitor needs {job}, we show them relevant projects, answer common pricing questions and give them a clear next step on their phone.</p>
+<a href="../../services/contractor-websites/">Explore website design →</a></article>
+<article class="cb-panel">
+<div class="cb-preview cb-ads" aria-hidden="true"><span>Sample Google Ads setup</span><b>Two separate campaigns</b><div>{title}</div><div>{other[0].upper() + other[1:]}</div></div>
+<small>03 &nbsp; Track booked work</small><h3>Google Ads</h3>
+<p>We separate searches for {job} from those for {other}. You can compare what each campaign costs per booked job and decide where to spend next.</p>
+<a href="../../services/google-ads/">Explore Google Ads →</a></article>
+</div>
+<div class="cb-plan"><div><h3>What would 5× revenue take?</h3>
+<p>At the same average job value, five times the revenue takes five times the completed jobs. We’ll look at your close rate and crew schedule to see where growth is realistic.</p>
+<a href="#trade-audit">Review my growth potential ↑</a></div>
+<div class="cb-bars"><small>Illustration only · No forecast</small>Starting point · 4 jobs per month<b></b>5× target · 20 jobs per month<b></b></div></div>
+</div></section>"""
+
+
 def trade_landing(html, file):
     slug = file.parent.name
     trade = slug.removesuffix("-marketing")
@@ -84,7 +170,7 @@ def trade_landing(html, file):
     <button class="btn btn--primary" type="submit">Request my free audit</button>
     <small>We’ll contact you about your audit. <a href="../../privacy-policy/">Privacy policy</a></small>
     </form></div></header>"""
-    return (html[:hero.start()] + panel + html[hero.end():]).replace("</head>", TRADE_STYLE + "</head>", 1)
+    return (html[:hero.start()] + panel + showcase(trade) + html[hero.end():]).replace("</head>", TRADE_STYLE + SHOWCASE_CSS + "</head>", 1)
 
 
 def main() -> None:
