@@ -175,7 +175,7 @@ def trade_landing(html, file):
     panel = f"""<header class="page-hero trade"><div class="container">
     <div>{intro}<p class="lede">{TRADE_COPY[trade]}</p>
     <p class="growth"><strong>Could you grow revenue to more than 5× its current level?</strong>
-    We’ll look at local demand, average job value and crew capacity to see what that goal would take. Results vary and growth isn’t guaranteed.</p></div>
+    We’ll look at local demand, average job value and crew capacity to see what that goal would take.</p></div>
     {TRACKED_FORM_OPEN.replace('data-cb-form="audit"', f'id="trade-audit" data-cb-form="{slug}"')}
     <h2>Get your free marketing audit</h2>
     <input type="hidden" name="subject" value="Free audit request | {slug}">
