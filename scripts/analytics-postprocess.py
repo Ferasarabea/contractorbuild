@@ -25,6 +25,9 @@ TRACKED_FORM_OPEN = '<form class="lead-form" action="https://formspree.io/f/xoev
 
 
 TRADE_COPY = {
+    "flooring": "We match hardwood, vinyl and tile installation searches to photos of your work and in-home measurement requests. We use Google Ads, eligible Local Services Ads and local SEO to reach homeowners in your service area and track estimates through sold installations.",
+    "locksmith": "We separate urgent lockout searches from car key replacement and rekey requests. Google Ads, eligible Local Services Ads and local SEO connect customers to your dispatch team, while call tracking shows which services and ZIP codes bring booked jobs.",
+    "cleaning-company": "We target recurring house cleaning near your existing routes and separate move-out cleans from commercial contracts. Google Ads, eligible Local Services Ads and local SEO bring customers to booking pages, with tracking through first cleans and recurring accounts.",
     "landscaping": "We target recurring lawn care along your existing routes and run separate ads for higher-value projects like patios. We track which neighborhoods bring in signed work.",
     "moving-company": "We separate local and long-distance searches, collect move dates and ZIP codes on quote pages, and track which ads fill open dates on your trucks.",
     "roofing": "We send roof leak searches to a repair page and replacement searches to a gallery of local projects. We track each campaign through inspections and signed jobs.",
@@ -62,6 +65,9 @@ TRADE_STYLE = """<style>
 
 # Search example, job type, second service and next step for each paid destination.
 EXAMPLES = {
+    "flooring": ("flooring contractors", "hardwood floor installation", "luxury vinyl installation", "Book a measurement"),
+    "locksmith": ("locksmiths", "car lockout service", "car key replacement", "Call for lockout help"),
+    "cleaning-company": ("cleaning companies", "house cleaning", "move-out cleaning", "Request a cleaning quote"),
     "concrete": ("concrete contractors", "concrete driveway", "patio installation", "Request a site visit"),
     "electrician": ("electricians", "panel upgrade", "EV charger installation", "Schedule a visit"),
     "fencing": ("fence companies", "wood fence installation", "vinyl fencing", "Get a fence quote"),
