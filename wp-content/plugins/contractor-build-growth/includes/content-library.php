@@ -26,11 +26,11 @@ function cbg_service_library() {
 			array( 'Review which services, ZIP codes and hours your team can cover', 'Group keywords and ads by the job a customer needs', 'Review actual search terms and exclude irrelevant requests', 'Check phone routing and forms on mobile before sending traffic', 'Compare spend, qualified inquiries and booked jobs by service' ),
 			'Tell us which jobs you want more of, how far you travel and who answers the phone. We use that information to choose search terms, write ads and select a landing page for each service. Once inquiries come in, we review them with your team before recommending where the next advertising dollar should go.',
 			'Consider an electrician who handles urgent repairs and planned panel upgrades. A repair ad can send a homeowner to a page with coverage hours and a tap-to-call number. A panel upgrade ad can lead to a page explaining the estimate process, with a form for the property location and project details. Track dispatched repairs and scheduled estimates separately so each campaign is judged on the work it was meant to bring in.', array( 'call-tracking', 'landing-page-design', 'local-services-ads' ) ),
-		'local-services-ads' => cbg_service( 'Google Local Services Ads', 'Operate eligible LSA campaigns with accurate services, areas, budgets, and lead workflows.', 'Local Services Ads for Contractors | Contractor Build', 'LSA setup and management for eligible contractors, including service configuration, budgets, lead handling, monitoring, and available disputes.',
+		'local-services-ads' => cbg_service( 'Google Local Services Ads', 'We manage Local Services Ads for eligible home service contractors, from choosing job types and ZIP codes to reviewing which calls become booked work.', 'Local Services Ads Management for Contractors | Contractor Build', 'Get help with Google Local Services Ads setup, job types, service areas and budgets. See how we review missed calls and booked jobs. Request a free audit.',
 			array( 'Incorrect services or areas create irrelevant leads.', 'Slow lead handling reduces the value of expensive inquiries.', 'Teams lack a consistent review and dispute workflow.' ),
 			array( 'Eligibility and profile-readiness review', 'Service and service-area configuration', 'Budget and schedule planning', 'Lead-status and available dispute workflows', 'Performance and lead-quality monitoring' ),
 			'We confirm accurate business information, configure only real services and areas, document response ownership, review lead outcomes, and adjust budgets from observed capacity and quality. Google controls screening, badges, and placement.',
-			'Locksmith and plumbing inquiries are time-sensitive; routing and answer speed often matter as much as campaign settings.', array( 'call-tracking', 'reputation-management', 'local-seo' ) ),
+			'Suppose a plumbing crew gets weekend drain calls but only books weekday water heater installs. We separate missed calls from jobs the crew declined, check who answers on Saturdays and compare requested work with the profile. If the crew cannot take weekend calls, we review the schedule before recommending a larger budget.', array( 'call-tracking', 'reputation-management', 'local-seo' ) ),
 		'social-media-advertising' => cbg_service( 'Social Media Advertising', 'Create and recapture local demand through useful offers and creative.', 'Social Media Advertising for Contractors | Contractor Build', 'Facebook and Instagram advertising for contractors, including creative, local audiences, lead forms, landing pages, retargeting, and tracking.',
 			array( 'The business relies only on customers already searching.', 'Generic stock creative fails to demonstrate the work.', 'Lead forms create volume without qualification or follow-up.' ),
 			array( 'Offer and audience strategy', 'Facebook and Instagram campaign builds', 'Project-led creative and copy', 'Lead forms or landing pages', 'Retargeting, attribution, and lead-quality feedback' ),
@@ -140,6 +140,7 @@ function cbg_render_service_content( $data ) {
 		array( 'Can this work with our existing website and systems?', 'Often, yes. We audit what is already useful, identify integration constraints, and recommend replacement only when the evidence supports it.' ),
 	);
 	$service_headings = array(
+		'Google Local Services Ads' => 'Why Local Services Ads leads go unbooked',
 		'Google Ads for Contractors' => 'Where contractor Google Ads budgets get wasted',
 		'Contractor SEO Services' => 'Why a contractor website gets impressions but few inquiries',
 		'Local SEO for Contractors' => 'Where contractors lose local calls',
@@ -150,6 +151,12 @@ function cbg_render_service_content( $data ) {
 		$html = '<h2>What this service solves</h2><p>' . esc_html( $data['tagline'] ) . ' Contractor Build approaches the work as part of the complete customer-acquisition system, so the message, traffic source, conversion experience, tracking, and follow-up support the same business goal.</p>';
 	}
 	$html .= cbg_html_list( $data['problems'] );
+	if ( $data['title'] === 'Google Local Services Ads' ) {
+		$html .= '<p><a href="/free-marketing-audit/">Request a free Local Services Ads audit</a>. Tell us your trade, the ZIP codes you cover and the jobs you want to book. Leave customer details out.</p>';
+	}
+	if ( $data['title'] === 'Service Area SEO' ) {
+		$html .= '<p>Before ordering city pages, <a href="/service-area-pages-for-contractors/">compare two towns using travel costs and completed jobs</a> to decide where a dedicated page makes sense.</p>';
+	}
 	if ( $data['title'] === 'Google Ads for Contractors' ) {
 		$html = <<<'HTML'
 <h2>Your first 30 days of Google Ads management</h2>
