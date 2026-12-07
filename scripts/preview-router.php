@@ -79,6 +79,33 @@ function cb_preview_content(string $content): string {
 
 function cb_preview_page(array $data, string $eyebrow = 'Contractor Build'): void {
 	global $preview_title, $preview_meta;
+	$markets = array(
+		'industries/roofing-marketing' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'industries/hvac-marketing' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'industries/plumber-marketing' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a>',
+		'industries/locksmith-marketing' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a>',
+		'industries/general-contractor-marketing' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a>',
+		'services/google-ads' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'services/local-services-ads' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'services/google-business-profile' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'services/local-seo' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'services/contractor-websites' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'services/reputation-management' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'services/analytics-tracking' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a> · <a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a> · <a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'service-area-pages-for-contractors' => '<a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth</a>',
+		'industries/restoration-marketing' => '<a href="/houston-contractor-marketing/">Houston</a>',
+		'industries/remodeling-marketing' => '<a href="/houston-contractor-marketing/">Houston</a> · <a href="/wichita-contractor-marketing/">Wichita</a>',
+		'how-to-get-general-contractor-leads' => '<a href="/houston-contractor-marketing/">Houston</a>',
+		'industries/concrete-marketing' => '<a href="/wichita-contractor-marketing/">Wichita</a>',
+		'cost-per-booked-job-for-contractors' => '<a href="/wichita-contractor-marketing/">Wichita</a>',
+		'industries/pool-company-marketing' => '<a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'industries/landscaping-marketing' => '<a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'industries/solar-contractor-marketing' => '<a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'industries/pest-control-marketing' => '<a href="/phoenix-contractor-marketing/">Phoenix</a>',
+		'contractor-landing-page-launch-checklist' => '<a href="/phoenix-contractor-marketing/">Phoenix</a>',
+	);
+	$route = trim($GLOBALS['normalized'], '/');
+	if (isset($markets[$route])) { $data['content'] .= '<h2>Local campaign examples</h2><p>See how contractors can apply this strategy in ' . $markets[$route] . '.</p><p><a href="/contractor-marketing-by-city/">Browse all markets</a></p>'; }
 	$preview_title = $data['seo_title'];
 	$preview_meta = $data['meta'];
 	get_header();
