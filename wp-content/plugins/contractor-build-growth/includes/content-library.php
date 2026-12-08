@@ -218,6 +218,7 @@ HTML;
 		$html .= '<p><a href="/contractor-google-business-profile-home-address/">Should a contractor show a home address on Google?</a> See how the rules apply to a dispatch office, warehouse and showroom.</p>';
 	}
 	if ( $data['title'] === 'Contractor Call Tracking' ) {
+		$html .= '<p><a href="/repeat-calls-contractor-leads/">Check repeat calls and duplicate forms against your dispatch log</a> before approving a lead report.</p>';
 		$html .= '<p><a href="/cost-per-booked-job-for-contractors/">How to calculate cost per booked job</a> with a worked dispatch example.</p><p><a href="/results/#mi-lock-pros">Read how Mi Lock Pros reported over 400 calls in 30 days</a>.</p>';
 	}
 	$html .= cbg_commercial_service_content( $data['title'] );
