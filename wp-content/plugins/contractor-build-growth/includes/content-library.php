@@ -106,7 +106,7 @@ function cbg_industry_library() {
 	);
 	$descriptions = array(
 		'locksmith-marketing' => 'Locksmith marketing for local and mobile locksmiths: SEO, Google Ads, eligible Local Services Ads and call tracking. Request a free audit.',
-		'roofing-marketing' => 'Roofing marketing for repair and replacement companies. Connect SEO, Google Ads, project proof and estimate follow-up. Get a free audit.',
+		'roofing-marketing' => 'Roofing contractor marketing for repairs, replacements and commercial projects. Google Ads, LSA, local SEO and estimate follow-up. Get your free audit.',
 		'hvac-marketing' => 'HVAC marketing for repair, installation and maintenance companies. Improve local search, Google Ads and booking measurement. Request an audit.',
 		'plumber-marketing' => 'Plumbing marketing built around emergency calls and planned jobs. Explore local SEO, Google Ads and call tracking. Request a free audit.',
 		'electrician-marketing' => 'Electrician marketing for electrical service and installation businesses. Build relevant search campaigns and track qualified inquiries.',
@@ -116,7 +116,7 @@ function cbg_industry_library() {
 		'landscaping-marketing' => 'Landscaping marketing for maintenance and design-build companies. Connect local SEO, advertising and quote requests to your service area.',
 		'painting-marketing' => 'Painting contractor marketing for residential and commercial projects. Improve search visibility, project proof and estimate requests.',
 		'pest-control-marketing' => 'Pest control marketing for urgent treatments and recurring plans. Build local search, Google Ads and lead follow-up around qualified customers.',
-		'moving-company-marketing' => 'Moving company marketing for local and long-distance movers. Improve search visibility and collect better-qualified quote requests.',
+		'moving-company-marketing' => 'Moving company SEO, Google Ads, LSA and websites for local, long-distance and commercial moves. Get a free marketing audit for your service area.',
 		'restoration-marketing' => 'Restoration company marketing for water, fire and damage services. Connect local search, urgent calls and qualified lead tracking.',
 		'concrete-marketing' => 'Concrete contractor marketing for driveways, patios, foundations and commercial work. Build SEO, Google Ads and qualified estimate requests.',
 		'flooring-marketing' => 'Flooring contractor marketing for installation and renovation businesses. Connect service pages, local search and in-home estimate requests.',
@@ -129,6 +129,8 @@ function cbg_industry_library() {
 	foreach ( $items as $slug => $item ) {
 		$out[ $slug ] = array( 'title' => $item[0], 'tagline' => $item[1], 'seo_title' => $item[0] . ' | Contractor Build', 'meta' => $descriptions[ $slug ] ?? $item[1], 'challenges' => $item[2], 'strategy' => $item[3] );
 	}
+	$out['moving-company-marketing']['seo_title'] = 'Moving Company Marketing Agency | SEO, Ads & Leads';
+	$out['roofing-marketing']['seo_title'] = 'Roofing Contractor Marketing | SEO, Ads & Roofing Leads';
 	$out['general-contractor-marketing']['seo_title'] = 'General Contractor Marketing for Remodels & Commercial Projects';
 	return $out;
 }
@@ -221,6 +223,9 @@ HTML;
 		$html .= '<p><a href="/repeat-calls-contractor-leads/">Check repeat calls and duplicate forms against your dispatch log</a> before approving a lead report.</p>';
 		$html .= '<p><a href="/cost-per-booked-job-for-contractors/">How to calculate cost per booked job</a> with a worked dispatch example.</p><p><a href="/results/#mi-lock-pros">Read how Mi Lock Pros reported over 400 calls in 30 days</a>.</p>';
 	}
+	if ( $data['title'] === 'Contractor SEO Services' || $data['title'] === 'Local SEO for Contractors' ) {
+		$html .= '<p>Explore <a href="/roofing-seo/">roofing company SEO</a> and <a href="/industries/moving-company-marketing/">moving company SEO and marketing</a> for service-specific search and inquiry plans.</p>';
+	}
 	$html .= cbg_commercial_service_content( $data['title'] );
 	$html .= '<h2>Related growth capabilities</h2><p>';
 	$library = cbg_service_library();
@@ -272,6 +277,62 @@ function cbg_render_industry_content( $data ) {
 HTML;
 	}
 
+	if ( 'Moving Company Marketing' === $data['title'] ) {
+		return <<<'HTML'
+<h2>Moving company marketing built around booked moves</h2>
+<p>Contractor Build manages marketing for moving companies across the United States. We connect moving company SEO, Google Ads, eligible Local Services Ads, website design and quote follow-up around your loading areas, move types and available crews. Tell us which dates and services you want to fill.</p>
+<h2>SEO for movers starts with the moves you sell</h2>
+<p>We map each search group to a useful service page, improve titles and headings, and connect the page to coverage information, customer feedback and a quote request.</p>
+<ul><li><strong>Local moving leads.</strong> Explain home sizes, minimum bookings, stairs, elevators, packing and furniture handling. Customer search examples include local movers, apartment movers and movers in your city.</li>
+<li><strong>Long-distance moving leads.</strong> Explain accepted routes, the estimate process and delivery planning. Show the operating authority and scope your company actually holds.</li>
+<li><strong>Commercial moving leads.</strong> Address office inventory, building access, downtime, scheduling and move coordination. Office relocation searches need that detail.</li>
+<li><strong>Packing, labor-only and specialty moves.</strong> Cover the services you provide. Explain who supplies the truck and materials, the equipment you bring and how to get an estimate.</li></ul>
+<h2>Local SEO and service areas for moving companies</h2>
+<p>We review your Google Business Profile, business information and service coverage, then connect your website to the places your crews load from. A destination you deliver to occasionally does not automatically need a local-movers page. Prioritize origin markets where you consistently accept work and can provide useful examples.</p>
+<p>A city page can explain apartment access arrangements, scheduling, a permitted project example and the services available there. Link coverage details to the relevant service and quote page. Our <a href="/service-area-pages-for-contractors/">service-area planning guide</a> explains how to choose markets. Google describes local ranking in terms of <a href="https://support.google.com/business/answer/7091">relevance, distance and prominence</a>.</p>
+<h2>Google Ads and LSA for moving companies</h2>
+<p>We separate paid search by move type and review the searches spending your budget. Labor-only searches should reach a page that explains whether a truck is included. Review job-seeker, truck-rental and DIY searches before excluding irrelevant traffic.</p>
+<p>Explore our <a href="/services/google-ads/">Google Ads management</a>. For <a href="/services/local-services-ads/">Local Services Ads management</a>, we check category, location and account eligibility before planning the available lead workflow. Advertising spend is paid separately to Google.</p>
+<h2>Moving company websites and quote follow-up</h2>
+<p>Our <a href="/services/contractor-websites/">website design work</a> brings your crew, customer feedback, coverage and quote request together. Capture contact information, move date and origin and destination ZIP codes. Offer a callback for customers who need help describing inventory and access requirements.</p>
+<p>Route requests to the person who checks truck availability. Track inquiry received, contacted, estimate sent, booked, completed and canceled. Link repeat calls and forms to the same move so a customer asking three questions does not appear as three new leads.</p>
+<h2>What your moving company marketing plan includes</h2>
+<ol><li>Audit search visibility, profiles, landing pages and inquiry delivery.</li><li>Map local, long-distance and commercial searches to their pages.</li><li>Improve priority pages, quote forms, internal links and tracking.</li><li>Manage the agreed advertising and local SEO work.</li><li>Review qualified quotes, booked moves and acquisition cost with your office.</li></ol>
+<h2>Questions moving company owners ask</h2>
+<h3>Can you help generate our own moving leads?</h3><p>Yes. We build campaigns and website inquiry paths for your business. If you also buy marketplace leads, compare their cost and booking results separately.</p>
+<h3>Should we start with SEO or Google Ads?</h3><p>Start with visibility, truck availability and budget. Paid search targets the work you can accept now. SEO strengthens service pages and local visibility over time. Your audit identifies the first priorities.</p>
+<h3>How much does moving company marketing cost?</h3><p>The scope depends on services, markets, website condition and channels. Your proposal separates management, website work and ad spend so you can compare total cost with contribution from booked moves.</p>
+<p>Contractor Build is led by a home-service provider. Explore <a href="/about/">our background</a> and <a href="/results/">published home-service results</a>, which identify each business and the evidence behind its figures.</p>
+<p><a href="/free-marketing-audit/">Get a free moving company marketing audit</a>. Send your website, loading markets and the types of moves you want more of.</p>
+HTML;
+	}
+	if ( 'Roofing Marketing' === $data['title'] ) {
+		return <<<'HTML'
+<h2>Roofing contractor marketing for the projects you want</h2>
+<p>Contractor Build helps U.S. roofing companies connect Google Ads, eligible Local Services Ads, local SEO, website content and estimate follow-up. We plan around repairs, replacements and commercial roofing, with distinct content and inquiry handling for each.</p>
+<h2>Residential roofing leads from repairs and replacements</h2>
+<p>A leak repair caller needs availability and a clear inspection process. A homeowner comparing replacements needs roof material options, project photos, installation scope and an estimate. We build those needs into your search campaigns, pages and follow-up.</p>
+<ul><li><strong>Roof repair marketing.</strong> Explain the work you handle and where you dispatch. Match urgent searches to a staffed call route.</li><li><strong>Roof replacement marketing.</strong> Show real completed projects, roof systems and the steps from inspection to proposal.</li><li><strong>Storm inspection marketing.</strong> Publish accurate availability and inspection scope with approved local work examples.</li></ul>
+<h2>Marketing for commercial roofing contractors</h2>
+<p>Commercial buyers compare access, disruption, maintenance needs and project scope. We create content around the systems you install or repair, such as TPO, EPDM, modified bitumen or metal roofing. A building owner evaluating replacement needs different proof from a manager requesting a leak repair.</p>
+<p>Commercial roof replacement marketing should let prospects share property location, approximate roof size, system type if known and timing. Route these inquiries to your estimator and track site visits, proposals and awarded projects through the decision cycle.</p>
+<h2>Roofing SEO, Google Ads and Local Services Ads</h2>
+<p>Our <a href="/roofing-seo/">roofing SEO services and keyword planning</a> cover service pages, local search, technical checks, project content and measurement. Google Ads campaigns focus on the work and markets you have capacity to serve. LSA planning starts with account and market eligibility.</p>
+<p>Review our <a href="/services/google-ads/">Google Ads management offer</a>, <a href="/services/local-services-ads/">LSA management</a> and <a href="/services/local-seo/">local SEO services</a>. Your proposal specifies the work and separates management fees from advertising spend.</p>
+<h2>Roofing websites and estimate follow-up</h2>
+<p>We improve landing pages with relevant project photos, clear service scope, company information and an estimate request. Residential forms can ask for property ZIP code, service needed and contact details. Commercial forms can offer space to describe the building and timeline.</p>
+<p>Connect accepted forms and qualified calls to inspections, estimates and sold projects. Review repair and replacement separately, and keep commercial proposals open until the buyer decides. Our <a href="/services/call-tracking/">call tracking and CRM integration</a> connects available records.</p>
+<h2>Service areas and local project proof</h2>
+<p>Choose towns based on actual coverage, project fit and the information customers need. A city page should explain your offer with real work, scheduling details and relevant project questions. Link it to the appropriate service. Read our <a href="/service-area-pages-for-contractors/">city-page planning guide</a> before commissioning a batch.</p>
+<h2>What happens after your roofing marketing audit?</h2>
+<ol><li>Choose the priority service and market with your team.</li><li>Review search visibility, page content and inquiry delivery.</li><li>Implement the agreed content, campaign and tracking improvements.</li><li>Review qualified inspections, proposals and sold work by source.</li></ol>
+<h2>Roofing marketing questions</h2>
+<h3>Can you help residential and commercial roofers?</h3><p>Yes. We separate their search themes, proof, forms and follow-up stages so you can evaluate each type of work.</p>
+<h3>Do roofing leads include repeat calls?</h3><p>Keep contacts separate from unique sales opportunities. Link callbacks about the same inspection to the original job. See our <a href="/repeat-calls-contractor-leads/">repeat-call reporting guide</a>.</p>
+<h3>What should we budget for roofing marketing?</h3><p>Start with capacity, contribution per sold job and inspection-to-sale rate. Compare management and advertising costs with the extra jobs needed to cover them. Use our <a href="/contractor-marketing-budget/">marketing budget calculator</a> with your own figures.</p>
+<p>Explore our <a href="/results/">home-service marketing results</a> and <a href="/about/">owner background</a>. <a href="/free-marketing-audit/">Request a free roofing marketing audit</a> with your website, service area and priority projects.</p>
+HTML;
+	}
 	$html = $lead_section . '<h2>The customer-acquisition realities in this industry</h2><p>' . esc_html( $data['tagline'] ) . ' The right plan reflects actual service capacity, geography, margins, urgency, seasonality, and the steps between an inquiry and a completed job.</p>';
 	$html .= cbg_html_list( $data['challenges'] );
 	$html .= '<h2>Recommended marketing system</h2>' . cbg_html_list( $data['strategy'] );
