@@ -106,24 +106,24 @@ function cbg_industry_library() {
 	);
 	$descriptions = array(
 		'locksmith-marketing' => 'Locksmith marketing for local and mobile locksmiths: SEO, Google Ads, eligible Local Services Ads and call tracking. Request a free audit.',
-		'roofing-marketing' => 'Roofing contractor marketing for repairs, replacements and commercial projects. Google Ads, LSA, local SEO and estimate follow-up. Get your free audit.',
-		'hvac-marketing' => 'HVAC marketing for repair, installation and maintenance companies. Improve local search, Google Ads and booking measurement. Request an audit.',
-		'plumber-marketing' => 'Plumbing marketing built around emergency calls and planned jobs. Explore local SEO, Google Ads and call tracking. Request a free audit.',
+		'roofing-marketing' => 'Roofing marketing agency for lead generation, Google Ads, eligible LSA and local SEO. Connect repair and replacement inquiries to estimates. Get a free audit.',
+		'hvac-marketing' => 'HVAC marketing agency for SEO, PPC and eligible Local Services Ads. Reach repair, replacement and maintenance customers. Get your free marketing audit.',
+		'plumber-marketing' => 'Plumbing marketing services for emergency calls, water heaters and planned jobs. Local SEO, PPC, eligible LSA and lead tracking. Request a free audit.',
 		'electrician-marketing' => 'Electrician marketing for electrical service and installation businesses. Build relevant search campaigns and track qualified inquiries.',
 		'general-contractor-marketing' => 'Want more remodeling or tenant build-out inquiries? Explore SEO, Google Ads and project portfolio strategies for general contractors across the U.S.',
-		'remodeling-marketing' => 'Remodeling marketing for kitchen, bath and home renovation companies. Connect project portfolios, search visibility and qualified estimate requests.',
+		'remodeling-marketing' => 'Remodeling marketing agency for kitchens, bathrooms and whole-home projects. SEO, Google Ads and portfolios built around consultation requests. Free audit.',
 		'garage-door-marketing' => 'Garage door marketing for repair and installation companies. Improve local SEO, Google Ads and qualified call tracking. Request a free audit.',
 		'landscaping-marketing' => 'Landscaping marketing for maintenance and design-build companies. Connect local SEO, advertising and quote requests to your service area.',
 		'painting-marketing' => 'Painting contractor marketing for residential and commercial projects. Improve search visibility, project proof and estimate requests.',
 		'pest-control-marketing' => 'Pest control marketing for urgent treatments and recurring plans. Build local search, Google Ads and lead follow-up around qualified customers.',
-		'moving-company-marketing' => 'Moving company SEO, Google Ads, LSA and websites for local, long-distance and commercial moves. Get a free marketing audit for your service area.',
+		'moving-company-marketing' => 'Moving company marketing agency for SEO, PPC, eligible LSA and websites. Reach local and long-distance customers. Request your free marketing audit.',
 		'restoration-marketing' => 'Restoration company marketing for water, fire and damage services. Connect local search, urgent calls and qualified lead tracking.',
 		'concrete-marketing' => 'Concrete contractor marketing for driveways, patios, foundations and commercial work. Build SEO, Google Ads and qualified estimate requests.',
 		'flooring-marketing' => 'Flooring contractor marketing for installation and renovation businesses. Connect service pages, local search and in-home estimate requests.',
 		'fencing-marketing' => 'Fence company marketing for residential and commercial installation. Improve local search, project proof and qualified estimate requests.',
 		'pool-company-marketing' => 'Pool company marketing for builders, renovation and service businesses. Connect local SEO, Google Ads and qualified project inquiries.',
 		'cleaning-company-marketing' => 'Cleaning company marketing for residential and commercial services. Build local search, quote requests and recurring customer acquisition.',
-		'solar-contractor-marketing' => 'Solar contractor marketing focused on qualified consultations. Connect education, search campaigns and lead follow-up to your sales process.',
+		'solar-contractor-marketing' => 'Solar marketing agency connecting local SEO, Google Ads and website content to qualified consultations. Build a plan for your installation markets. Free audit.',
 	);
 	$out = array();
 	foreach ( $items as $slug => $item ) {
@@ -131,6 +131,10 @@ function cbg_industry_library() {
 	}
 	$out['moving-company-marketing']['seo_title'] = 'Moving Company Marketing Agency | SEO, Ads & Leads';
 	$out['roofing-marketing']['seo_title'] = 'Roofing Contractor Marketing | SEO, Ads & Roofing Leads';
+	$out['hvac-marketing']['seo_title'] = 'HVAC Marketing Agency | SEO, PPC & Lead Generation';
+	$out['plumber-marketing']['seo_title'] = 'Plumbing Marketing Services | SEO, PPC & Leads';
+	$out['solar-contractor-marketing']['seo_title'] = 'Solar Marketing Agency | SEO & Digital Advertising';
+	$out['remodeling-marketing']['seo_title'] = 'Remodeling Marketing Agency | SEO & Google Ads';
 	$out['general-contractor-marketing']['seo_title'] = 'General Contractor Marketing for Remodels & Commercial Projects';
 	return $out;
 }
@@ -280,7 +284,7 @@ HTML;
 	if ( 'Moving Company Marketing' === $data['title'] ) {
 		return <<<'HTML'
 <h2>Moving company marketing built around booked moves</h2>
-<p>Contractor Build manages marketing for moving companies across the United States. We connect moving company SEO, Google Ads, eligible Local Services Ads, website design and quote follow-up around your loading areas, move types and available crews. Tell us which dates and services you want to fill.</p>
+<p>Contractor Build is a moving company digital marketing agency serving businesses across the United States. We connect moving company SEO, Google Ads, eligible Local Services Ads, website design and quote follow-up around your loading areas, move types and available crews. Tell us which dates and services you want to fill.</p>
 <h2>SEO for movers starts with the moves you sell</h2>
 <p>We map each search group to a useful service page, improve titles and headings, and connect the page to coverage information, customer feedback and a quote request.</p>
 <ul><li><strong>Local moving leads.</strong> Explain home sizes, minimum bookings, stairs, elevators, packing and furniture handling. Customer search examples include local movers, apartment movers and movers in your city.</li>
@@ -290,15 +294,19 @@ HTML;
 <h2>Local SEO and service areas for moving companies</h2>
 <p>We review your Google Business Profile, business information and service coverage, then connect your website to the places your crews load from. A destination you deliver to occasionally does not automatically need a local-movers page. Prioritize origin markets where you consistently accept work and can provide useful examples.</p>
 <p>A city page can explain apartment access arrangements, scheduling, a permitted project example and the services available there. Link coverage details to the relevant service and quote page. Our <a href="/service-area-pages-for-contractors/">service-area planning guide</a> explains how to choose markets. Google describes local ranking in terms of <a href="https://support.google.com/business/answer/7091">relevance, distance and prominence</a>.</p>
-<h2>Google Ads and LSA for moving companies</h2>
+<h2>Moving company PPC: Google Ads and Local Services Ads</h2>
 <p>We separate paid search by move type and review the searches spending your budget. Labor-only searches should reach a page that explains whether a truck is included. Review job-seeker, truck-rental and DIY searches before excluding irrelevant traffic.</p>
 <p>Explore our <a href="/services/google-ads/">Google Ads management</a>. For <a href="/services/local-services-ads/">Local Services Ads management</a>, we check category, location and account eligibility before planning the available lead workflow. Advertising spend is paid separately to Google.</p>
+<h3>What our advertising for moving companies includes</h3>
+<p>We organize keywords and ads by the moves you accept, align each campaign with a relevant quote page, and review location settings, search terms and negative keywords. Moving company PPC management also includes checking call and form measurement, reviewing budget use and comparing qualified quote requests with booked moves when your records are available.</p>
+<p>For example, a local apartment move campaign should explain minimum booking requirements and access questions. A commercial relocation campaign should explain inventory planning and scheduling. Each needs its own message and quote process.</p>
 <h2>Moving company websites and quote follow-up</h2>
 <p>Our <a href="/services/contractor-websites/">website design work</a> brings your crew, customer feedback, coverage and quote request together. Capture contact information, move date and origin and destination ZIP codes. Offer a callback for customers who need help describing inventory and access requirements.</p>
 <p>Route requests to the person who checks truck availability. Track inquiry received, contacted, estimate sent, booked, completed and canceled. Link repeat calls and forms to the same move so a customer asking three questions does not appear as three new leads.</p>
 <h2>What your moving company marketing plan includes</h2>
 <ol><li>Audit search visibility, profiles, landing pages and inquiry delivery.</li><li>Map local, long-distance and commercial searches to their pages.</li><li>Improve priority pages, quote forms, internal links and tracking.</li><li>Manage the agreed advertising and local SEO work.</li><li>Review qualified quotes, booked moves and acquisition cost with your office.</li></ol>
 <h2>Questions moving company owners ask</h2>
+<h3>What should a moving company marketing agency include?</h3><p>A useful proposal identifies the services and markets being promoted, the website changes, campaign responsibilities, reporting and follow-up process. Our digital marketing services for moving companies connect these tasks around qualified quotes and booked moves. We agree on account access and ownership, management fees and separate advertising costs before work begins.</p>
 <h3>Can you help generate our own moving leads?</h3><p>Yes. We build campaigns and website inquiry paths for your business. If you also buy marketplace leads, compare their cost and booking results separately.</p>
 <h3>Should we start with SEO or Google Ads?</h3><p>Start with visibility, truck availability and budget. Paid search targets the work you can accept now. SEO strengthens service pages and local visibility over time. Your audit identifies the first priorities.</p>
 <h3>How much does moving company marketing cost?</h3><p>The scope depends on services, markets, website condition and channels. Your proposal separates management, website work and ad spend so you can compare total cost with contribution from booked moves.</p>
@@ -309,8 +317,8 @@ HTML;
 	if ( 'Roofing Marketing' === $data['title'] ) {
 		return <<<'HTML'
 <h2>Roofing contractor marketing for the projects you want</h2>
-<p>Contractor Build helps U.S. roofing companies connect Google Ads, eligible Local Services Ads, local SEO, website content and estimate follow-up. We plan around repairs, replacements and commercial roofing, with distinct content and inquiry handling for each.</p>
-<h2>Residential roofing leads from repairs and replacements</h2>
+<p>As a roofing marketing agency, Contractor Build helps U.S. roofing companies connect Google Ads, eligible Local Services Ads, local SEO, website content and estimate follow-up. We plan around repairs, replacements and commercial roofing, with distinct content and inquiry handling for each.</p>
+<h2>Roofing lead generation for repairs and replacements</h2>
 <p>A leak repair caller needs availability and a clear inspection process. A homeowner comparing replacements needs roof material options, project photos, installation scope and an estimate. We build those needs into your search campaigns, pages and follow-up.</p>
 <ul><li><strong>Roof repair marketing.</strong> Explain the work you handle and where you dispatch. Match urgent searches to a staffed call route.</li><li><strong>Roof replacement marketing.</strong> Show real completed projects, roof systems and the steps from inspection to proposal.</li><li><strong>Storm inspection marketing.</strong> Publish accurate availability and inspection scope with approved local work examples.</li></ul>
 <h2>Marketing for commercial roofing contractors</h2>
@@ -319,6 +327,9 @@ HTML;
 <h2>Roofing SEO, Google Ads and Local Services Ads</h2>
 <p>Our <a href="/roofing-seo/">roofing SEO services and keyword planning</a> cover service pages, local search, technical checks, project content and measurement. Google Ads campaigns focus on the work and markets you have capacity to serve. LSA planning starts with account and market eligibility.</p>
 <p>Review our <a href="/services/google-ads/">Google Ads management offer</a>, <a href="/services/local-services-ads/">LSA management</a> and <a href="/services/local-seo/">local SEO services</a>. Your proposal specifies the work and separates management fees from advertising spend.</p>
+<h3>Roofing advertising matched to inspection capacity</h3>
+<p>We group roofing advertising by repairs, replacements and commercial work, write ads for each offer and direct visitors to the matching inspection or estimate page. Campaign reviews cover search terms, service areas, budget allocation and inquiry quality. Job-seeker and roofing-material searches need different treatment from homeowners seeking installation.</p>
+<p>For roofing lead generation, count a request once and follow it through a qualified inspection, estimate and signed project. Buying more clicks does not tell your estimator which roofs are ready for a proposal. Use our <a href="/services/call-tracking/">call tracking service</a> to connect available call outcomes with the campaign that generated them.</p>
 <h2>Roofing websites and estimate follow-up</h2>
 <p>We improve landing pages with relevant project photos, clear service scope, company information and an estimate request. Residential forms can ask for property ZIP code, service needed and contact details. Commercial forms can offer space to describe the building and timeline.</p>
 <p>Connect accepted forms and qualified calls to inspections, estimates and sold projects. Review repair and replacement separately, and keep commercial proposals open until the buyer decides. Our <a href="/services/call-tracking/">call tracking and CRM integration</a> connects available records.</p>
@@ -331,6 +342,75 @@ HTML;
 <h3>Do roofing leads include repeat calls?</h3><p>Keep contacts separate from unique sales opportunities. Link callbacks about the same inspection to the original job. See our <a href="/repeat-calls-contractor-leads/">repeat-call reporting guide</a>.</p>
 <h3>What should we budget for roofing marketing?</h3><p>Start with capacity, contribution per sold job and inspection-to-sale rate. Compare management and advertising costs with the extra jobs needed to cover them. Use our <a href="/contractor-marketing-budget/">marketing budget calculator</a> with your own figures.</p>
 <p>Explore our <a href="/results/">home-service marketing results</a> and <a href="/about/">owner background</a>. <a href="/free-marketing-audit/">Request a free roofing marketing audit</a> with your website, service area and priority projects.</p>
+HTML;
+	}
+	if ( 'HVAC Marketing' === $data['title'] ) {
+		return <<<'HTML'
+<h2>HVAC digital marketing built around your service schedule</h2>
+<p>Contractor Build provides HVAC marketing services for heating and cooling businesses across the United States. We connect local SEO, Google Ads, eligible Local Services Ads and website improvements around the jobs your technicians can accept. Start with the balance you want between repair calls, replacement estimates and recurring maintenance.</p>
+<h2>SEO for HVAC contractors: repair, replacement and maintenance</h2>
+<p>Our HVAC SEO service starts with your existing pages and search visibility. We improve crawlability, page titles, internal links and service explanations, then connect approved project examples and customer feedback to the relevant service. Air conditioning repair, furnace replacement and maintenance plans need different answers and booking paths.</p>
+<p>For <a href="/services/local-seo/">local SEO for HVAC contractors</a>, we review your Google Business Profile, accurate business information and coverage pages. Describe the towns you actually dispatch to, service hours and equipment you handle. A replacement page can explain the assessment process and installation scheduling; a repair page should make calling for availability straightforward.</p>
+<h2>HVAC PPC and advertising by job type</h2>
+<p>We manage <a href="/services/google-ads/">HVAC PPC campaigns through Google Ads</a> with separate messages for urgent repairs and planned installations. Campaign work includes keyword selection, service-area targeting, search-term reviews, negative keywords, landing-page alignment and conversion checks. Review parts-only, employment and training searches for relevance before excluding them.</p>
+<p>For example, a no-cooling ad should reach a repair page with staffed hours and a callback option. A heat-pump replacement ad should reach an estimate page explaining equipment assessment and next steps. We also check eligibility for <a href="/services/local-services-ads/">Local Services Ads</a>. Ad spend is paid separately to Google.</p>
+<h2>Turn HVAC marketing leads into booked appointments</h2>
+<p>Our <a href="/services/contractor-websites/">website design work</a> gives repair visitors a short inquiry path and replacement buyers useful project information. Capture service needed and ZIP code, then route requests to dispatch. Keep accepted forms, qualified calls, booked visits, replacement estimates and sold installations separate in reporting.</p>
+<h2>Choosing an HVAC marketing agency</h2>
+<h3>What does the monthly work include?</h3><p>Your proposal defines the SEO changes, advertising management, website work and reporting included. We review qualified opportunities with your office and use the available job records to identify which campaigns support the schedule.</p>
+<h3>How should we plan seasonal advertising?</h3><p>Review technician capacity and service mix before increasing budgets. Keep urgent repairs separate from maintenance offers, and check that your team can answer calls during advertised hours. Use our <a href="/contractor-marketing-budget/">marketing budget calculator</a> with your own job values and close rates.</p>
+<p><a href="/free-marketing-audit/">Request a free HVAC marketing audit</a> with your website, service area and priority jobs. Contractor Build is led by a <a href="/about/">home-service business owner</a>.</p>
+HTML;
+	}
+	if ( 'Plumber Marketing' === $data['title'] ) {
+		return <<<'HTML'
+<h2>Digital marketing for plumbers, from urgent calls to planned work</h2>
+<p>Contractor Build provides plumbing marketing services that connect search visibility, advertising, website content and inquiry follow-up. We plan around your dispatch area and the work you want: emergency repairs, drain cleaning, water heaters, repiping or installation projects.</p>
+<h2>Local SEO and online marketing for plumbers</h2>
+<p>We review your existing service pages, page titles, internal links and Google Business Profile information. A drain-cleaning page should explain the problems you address, coverage and how to request service. A water-heater installation page should describe the assessment, available installation scope and estimate process. Approved project photos and customer feedback give visitors something concrete to evaluate.</p>
+<p>Our <a href="/services/local-seo/">local SEO service</a> connects your pages with actual dispatch coverage. Build useful service-area information around the jobs and neighborhoods you serve, rather than repeating the same copy under different town names.</p>
+<h2>Advertising for plumbers: PPC and Local Services Ads</h2>
+<p>Our plumbing PPC services separate urgent plumbing calls from considered projects. We set up relevant keywords and ads, review search terms and negative keywords, align landing pages and check conversion measurement. Employment, parts shopping and DIY queries should be reviewed against the services you sell.</p>
+<p>A burst-pipe campaign should explain response hours and provide a staffed call route. A repiping campaign can use a project-focused estimate page with property and scope questions. Explore <a href="/services/google-ads/">Google Ads management for plumbing companies</a> and <a href="/services/local-services-ads/">eligible Local Services Ads management</a>. Your proposal separates management costs and advertising spend.</p>
+<h2>Plumbing websites and qualified lead follow-up</h2>
+<p>We improve the mobile path from service information to a call or accepted form. Capture contact details, service needed and ZIP code without making urgent callers complete a long questionnaire. Planned jobs can offer space for photos and scope details after first contact.</p>
+<p>Connect inquiries to dispatch outcomes: qualified call, appointment, estimate, completed job and revenue where records are available. A callback about the same leak is not another new customer. Our <a href="/services/call-tracking/">call tracking and CRM integration</a> helps reconcile those records.</p>
+<h2>Questions about plumbing marketing services</h2>
+<h3>Should we use social media marketing for plumbers?</h3><p>Use approved project examples and maintenance explanations to help people understand your work. Evaluate <a href="/services/">social advertising and other services</a> against your priority jobs and budget; a social interaction should be reported separately from a booked service call.</p>
+<h3>What should a plumbing marketing company report?</h3><p>Ask for the work completed, campaign spend, accepted inquiries and qualified appointments. Match completed jobs to the available source records before deciding which services deserve more budget.</p>
+<p><a href="/free-marketing-audit/">Request a free plumbing marketing audit</a> and tell us which services and dispatch areas you want to grow. See our <a href="/about/">home-service provider background</a>.</p>
+HTML;
+	}
+	if ( 'Solar Contractor Marketing' === $data['title'] ) {
+		return <<<'HTML'
+<h2>Solar company marketing for qualified installation consultations</h2>
+<p>Contractor Build provides digital marketing for solar companies through search-focused website content, local SEO, Google Ads and lead follow-up. We plan campaigns around the installation territories, property types and projects your team can handle.</p>
+<h2>Solar SEO and website content that answers buying questions</h2>
+<p>Explain your installation process, roof assessment, system options and what happens during a consultation. Use approved project photos with scope and location details. Keep savings estimates tied to documented assumptions rather than presenting every property as the same opportunity.</p>
+<p>Our <a href="/services/contractor-seo/">SEO service</a> reviews titles, internal links, indexability and content coverage. We connect installation pages to useful local coverage and an inquiry form. Stock-market news, panel-only shopping and international market reports do not belong in an installer acquisition campaign unless they match a service you actually sell.</p>
+<h2>Solar advertising built around your sales territory</h2>
+<p>We align <a href="/services/google-ads/">Google Ads campaigns</a> with your installation services, landing pages and consultation process. Search-term reviews help distinguish installation inquiries from equipment research or employment searches. Your agreed scope covers targeting, ad copy, budget reviews and measurement; advertising spend is separate from management fees.</p>
+<h2>From solar leads to site surveys and proposals</h2>
+<p>A short form can collect contact details, property ZIP code and project interest. Follow up to establish property suitability, decision-making authority and timing before a detailed site survey. Keep form submissions, qualified consultations, surveys, proposals and sold installations separate.</p>
+<h2>What should a solar marketing agency include?</h2>
+<p>Ask for defined campaign responsibilities, website deliverables, account access and reporting. Our solar marketing services connect the agreed SEO and advertising work with your actual consultation process. <a href="/services/crm-integration/">CRM integration</a> can help your team follow opportunities through a longer decision cycle.</p>
+<p><a href="/free-marketing-audit/">Request a free solar marketing audit</a> with your website, installation areas and preferred project types.</p>
+HTML;
+	}
+	if ( 'Remodeling Marketing' === $data['title'] ) {
+		return <<<'HTML'
+<h2>A remodeling marketing agency focused on project fit</h2>
+<p>Contractor Build provides digital marketing for home remodeling businesses across the United States. We connect SEO, Google Ads, project portfolios and consultation follow-up around kitchens, bathrooms, additions and whole-home renovations.</p>
+<h2>SEO and marketing for remodeling companies</h2>
+<p>We organize content by the projects you want to sell. A kitchen remodeling page can explain layout planning, occupied-home work and the design-to-construction process. A whole-home renovation page needs scope, sequencing and consultation details. Show approved project photos with the problem, work completed and practical constraints.</p>
+<p>Our <a href="/services/contractor-seo/">SEO service</a> improves titles, internal links and useful service coverage. Link each project example to its matching service and consultation page. Local content should explain actual coverage and experience in that market.</p>
+<h2>Remodeler digital marketing: ads and consultation pages</h2>
+<p>We build <a href="/services/google-ads/">Google Ads campaigns</a> around project types and service areas, review search terms and align ad messages with the relevant portfolio. A bathroom renovation inquiry should not land on a generic gallery with no process or next step.</p>
+<p>Use a clear first inquiry form, then qualify project location, rooms, budget range and timing in follow-up. Separate small repair requests from design-build projects so your estimator can prioritize the work that fits. Our <a href="/services/contractor-websites/">website design service</a> connects portfolios and consultation requests.</p>
+<h2>Evaluate remodeling marketing through signed projects</h2>
+<p>Track accepted inquiries, qualified consultations, site visits, proposals and signed projects. Update the original inquiry as the homeowner decides; a long consideration period should not erase the campaign that introduced the opportunity.</p>
+<h3>What should a remodeling marketing proposal include?</h3><p>It should define the project types and areas being promoted, SEO and website deliverables, advertising responsibilities and reporting. Contractor Build agrees on that scope and separates management fees from advertising spend before launch.</p>
+<p><a href="/free-marketing-audit/">Request a free remodeling marketing audit</a> with your website and preferred projects. For broader construction work, see our <a href="/industries/general-contractor-marketing/">general contractor marketing services</a>.</p>
 HTML;
 	}
 	$html = $lead_section . '<h2>The customer-acquisition realities in this industry</h2><p>' . esc_html( $data['tagline'] ) . ' The right plan reflects actual service capacity, geography, margins, urgency, seasonality, and the steps between an inquiry and a completed job.</p>';
