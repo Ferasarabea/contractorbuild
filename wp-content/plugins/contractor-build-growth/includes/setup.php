@@ -280,12 +280,172 @@ function cbg_core_page_library() {
 <p><a href="/contractor-marketing-by-city/">Explore contractor marketing by city</a></p>
 <a class="btn btn--dark" href="#market-audit">Request my Boston audit</a>'
 		),
-		'contractor-marketing-by-city' => cbg_core_page( 'Contractor Marketing by City', 'Choose a market to see how local project requirements, travel time and crew availability shape a campaign.', 'Contractor Marketing by City | Contractor Build', 'Explore local contractor marketing plans for eight US metros, including Boston moving quotes, Chattanooga roofing estimates and Denver renovation bids.', '<h2>Which market do you serve?</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0"><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><span class="eyebrow">01</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth, TX ↗</a></h3><p style="margin:0">Divide dispatch coverage between crews across the Metroplex.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><span class="eyebrow">02</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/houston-contractor-marketing/">Houston, TX ↗</a></h3><p style="margin:0">Build a portfolio for homeowner consultations and builder bids.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><span class="eyebrow">03</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/phoenix-contractor-marketing/">Phoenix, AZ ↗</a></h3><p style="margin:0">Follow a lawn conversion from design quote to installation.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><span class="eyebrow">04</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/wichita-contractor-marketing/">Wichita, KS ↗</a></h3><p style="margin:0">Route repair calls and qualify septic estimates.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><span class="eyebrow">05</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/spokane-contractor-marketing/">Spokane, WA ↗</a></h3><p>Price travel time and fill winter service routes.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><span class="eyebrow">06</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/denver-contractor-marketing/">Denver, CO ↗</a></h3><p>Qualify repair calls and renovation bids before a site visit.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+		'toledo-contractor-marketing' => cbg_core_page(
+			'Contractor Marketing in Toledo, OH',
+			'Give a Toledo property manager an easy way to book six rekeys on one visit. Give a locked-out tenant a fast way to reach dispatch. We build both paths and track the jobs each produces.',
+			'Toledo Contractor Marketing | Locksmith SEO & Rekey Leads',
+			'Grow Toledo locksmith and home-service accounts with local SEO, Google Ads and a website built for rental turnovers. Request a contractor marketing audit.',
+			'<p><a class="btn btn--dark" href="tel:+12105506890">Call 210-550-6890</a></p>
+<h2 id="market-audit">Free Toledo marketing audit</h2>
+[contractor_build_audit_form]
+<h2>Two callers, two different bookings</h2>
+<p>A tenant calls from the curb asking when a technician can arrive. A manager with six vacant units needs a vendor who can follow work orders, collect authorization and invoice by building. If both land on the same “available now” ad, the manager has to call just to learn how your company handles accounts.</p>
+<p>We give the manager a Toledo rekey page with a sample invoice, service area, scheduling contact and a short vendor inquiry form. Ask for the number of units and desired handover date. Keep tenant names, access codes and key details out of the public form. For urgent calls, publish staffed hours and tell the caller how dispatch verifies authorization.</p>
+<p>Toledo publishes a <a href="https://cdn.toledo.oh.gov/uploads/Landlord-Education-Fair-Resource-Guide-v5.pdf">landlord resource guide</a> that includes Lucas County rental registration. A contractor serving this audience can put a link alongside a practical turnover checklist. Give landlords the details they need from your team, including who receives the completion record and how a second visit gets approved.</p>
+<h2>Compare account value with the cost of the route</h2>
+<p>Suppose two Toledo buildings each need three rekeys. One scheduled visit per building can leave more technician time for paid work than six separate dispatches. Record the building, service fee, paid technician hours and any return visit. Before advertising in Maumee or Perrysburg, check whether that route can support the same appointment window. Our <a href="/locksmith-content-for-property-managers/">property manager marketing guide</a> shows what to put on the vendor page.</p>
+<h2>Agency services for Toledo contractors</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0">
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/google-ads/">Google Ads & PPC</a></h3>
+<p>Split the vendor account budget from urgent mobile calls. Exclude searches for employment and wholesale blanks.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/local-services-ads/">Local Services Ads</a></h3>
+<p>Select eligible locksmith job types and adjust lead hours to the shifts your team can cover.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/google-business-profile/">Google Business Profile</a></h3>
+<p>Use genuine service photos, current hours and the coverage area dispatch actually accepts.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/local-seo/">Local SEO</a></h3>
+<p>Build a Toledo account page around rekeys, recurring repairs and work-order billing.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/contractor-websites/">Contractor web design</a></h3>
+<p>Make the phone button prominent for urgent jobs and offer an account callback for managers.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/reputation-management/">Review management</a></h3>
+<p>Invite feedback after each completed job using the same process across customers.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/analytics-tracking/">Lead tracking</a></h3>
+<p>Join the first vendor inquiry to the first paid invoice and subsequent orders. Track repeat account revenue separately.</p>
+</div>
+</div>
+<h2>Construction and home-service marketing by trade</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0">
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/locksmith-seo/">Locksmith SEO</a></h3>
+<p>Give “rekey rental units” and after-hours calls different landing sections. Show how a manager opens an account.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/moving-company-marketing/">Moving company leads</a></h3>
+<p>Offer move-out slots by building and date. Ask where loading can take place.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/cleaning-company-marketing/">Turnover cleaning</a></h3>
+<p>Quote occupied recurring work separately from an empty-unit handover.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/roofing-marketing/">Roofing marketing</a></h3>
+<p>Give owners a portfolio repair request with building and billing contacts.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/painting-marketing/">Painting estimates</a></h3>
+<p>Ask how many units share the finish schedule and when each is accessible.</p>
+</div>
+</div>
+<h2>Follow the lead through to the invoice</h2><p><a href="/results/#mi-lock-pros">Mi Lock Pros in Michigan</a> reported more than 400 calls in 30 days. For a Toledo account campaign, a more specific question is how many managers placed a second order. Tag the original inquiry once, then total the paid invoices under that account.</p>
+<h2>Toledo marketing questions</h2>
+<h3>Should I put a price per lock on the page?</h3>
+<p>Show what the service call includes and which details change the quote. For multi-unit jobs, ask how many doors can be serviced during the same appointment.</p>
+<h3>Can I promote manager accounts without offering overnight lockouts?</h3>
+<p>Yes. Advertise scheduled rekeys and publish the booking hours. Give tenants a clear instruction to obtain authorization through their manager.</p>
+<p><a href="/contractor-marketing-by-city/">Browse contractor marketing plans by city</a></p>
+<a class="btn btn--dark" href="#market-audit">Request my Toledo audit</a>'
+		),
+		'atlanta-contractor-marketing' => cbg_core_page(
+			'Contractor Marketing in Atlanta, GA',
+			'A tree across a driveway and a leak above a bedroom need different crews. We help Atlanta contractors route the first call, schedule the inspection and track the work that pays.',
+			'Atlanta Contractor Marketing | Roofing SEO & Storm Repair Leads',
+			'Get an Atlanta contractor marketing audit for roofing, tree work and restoration. Connect Google Ads, Maps and project pages to inspections and signed estimates.',
+			'<p><a class="btn btn--dark" href="tel:+12105506890">Call 210-550-6890</a></p>
+<h2 id="market-audit">Free Atlanta marketing audit</h2>
+[contractor_build_audit_form]
+<h2>Make the first call useful to dispatch</h2>
+<p>If a branch hits a roof, one homeowner may call a tree service, a roofer and a restoration company. An Atlanta roofing page should say what the roofer can inspect, the areas the crew serves and when dispatch will call back. If a tree crew has to finish first, record that dependency and set a follow-up date. That saves the estimator a wasted trip.</p>
+<p>Atlanta’s <a href="https://www.atlantaga.gov/government/departments/city-planning/nature-urban-ecology/arborist">Arborist Division</a> describes different review paths for tree removal tied to building work and for a dead or hazardous tree. A tree contractor quoting a project in the city can link to that guidance and confirm the address before promising a removal date. Check the relevant municipality for jobs in Sandy Springs or Roswell.</p>
+<h2>Keep storm calls and replacement bids in view</h2>
+<p>Put active leaks on a call-first page and planned replacements on a gallery page with materials, scope and a measurement request. Use the <a href="/roofing-project-page-template/">roofing project template</a> for a job your crew completed. Show the original problem, what the inspector found and the finished repair with the owner’s permission.</p>
+<p>Suppose 12 calls produce four inspections and one signed job. If eight calls next week produce four inspections and two signed jobs, compare gross profit and crew days before moving the budget. Keep an open follow-up list for customers waiting on another trade.</p>
+<h2>Agency services for Atlanta contractors</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0">
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/google-ads/">Google Ads & PPC</a></h3>
+<p>Give active leaks and planned roof replacements separate ads and budgets.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/local-services-ads/">Local Services Ads</a></h3>
+<p>Review eligible services with dispatch. Disable lead types that require a crew you do not run.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/google-business-profile/">Google Business Profile</a></h3>
+<p>Pair real project photos with plain descriptions of your scope and response hours.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/local-seo/">Local SEO</a></h3>
+<p>Link project examples to the matching repair, replacement or cleanup service.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/contractor-websites/">Contractor web design</a></h3>
+<p>Provide a call button for urgent work and a short estimate form for scheduled inspections.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/reputation-management/">Review management</a></h3>
+<p>Ask every customer for a review at closeout. Bring repeated scheduling complaints back to dispatch.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/services/analytics-tracking/">Lead tracking</a></h3>
+<p>Record inspection date, trade dependency and collected revenue. Reconcile duplicate calls from one household.</p>
+</div>
+</div>
+<h2>Construction and home-service marketing by trade</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0">
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/roofing-seo/">Roofing SEO</a></h3>
+<p>Publish an Atlanta repair example with photos and a direct inspection request.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/landscaping-marketing/">Tree and landscape leads</a></h3>
+<p>Ask whether the owner needs a scheduled assessment or a cleanup estimate.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/restoration-marketing/">Restoration marketing</a></h3>
+<p>Show staffed response times and how mitigation work gets documented.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/locksmith-marketing/">Commercial locksmith leads</a></h3>
+<p>Give building managers a route to request an authorized site visit.</p>
+</div>
+<div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/industries/moving-company-marketing/">Moving company marketing</a></h3>
+<p>Qualify relocations by date and building access before assigning a truck.</p>
+</div>
+</div>
+<h2>Use a lead count the owner can reconcile</h2><p>In Texas, <a href="/results/#tx-lock-key">TX Lock &amp; Key recorded 289 Local Services Ads leads</a> across charge statuses from November 2 through December 1, 2026. For an Atlanta roof campaign, connect the platform lead to the inspection and signed scope. This gives the owner a way to see how much booked work came from a busy storm week.</p>
+<h2>Atlanta marketing questions</h2>
+<h3>Should an Atlanta roofer bid on tree removal searches?</h3>
+<p>Start with the work your crews sell. If tree removal is a referral, explain the handoff on the roof repair page and focus paid spend on the inspection.</p>
+<h3>What should change when the inspection calendar fills?</h3>
+<p>Reduce urgent lead hours, show the next available estimate window and keep callbacks for open proposals on the schedule.</p>
+<p><a href="/contractor-marketing-by-city/">Browse contractor marketing plans by city</a></p>
+<a class="btn btn--dark" href="#market-audit">Request my Atlanta audit</a>'
+		),
+		'contractor-marketing-by-city' => cbg_core_page( 'Contractor Marketing by City', 'Choose a market to see how local project requirements, travel time and crew availability shape a campaign.', 'Contractor Marketing by City | Contractor Build', 'Explore local contractor marketing plans for ten US metros, including Toledo property accounts, Atlanta roof inspections and Boston moving quotes.', '<h2>Which market do you serve?</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0"><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><span class="eyebrow">01</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/dallas-fort-worth-contractor-marketing/">Dallas–Fort Worth, TX ↗</a></h3><p style="margin:0">Divide dispatch coverage between crews across the Metroplex.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><span class="eyebrow">02</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/houston-contractor-marketing/">Houston, TX ↗</a></h3><p style="margin:0">Build a portfolio for homeowner consultations and builder bids.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><span class="eyebrow">03</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/phoenix-contractor-marketing/">Phoenix, AZ ↗</a></h3><p style="margin:0">Follow a lawn conversion from design quote to installation.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><span class="eyebrow">04</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/wichita-contractor-marketing/">Wichita, KS ↗</a></h3><p style="margin:0">Route repair calls and qualify septic estimates.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><span class="eyebrow">05</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/spokane-contractor-marketing/">Spokane, WA ↗</a></h3><p>Price travel time and fill winter service routes.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><span class="eyebrow">06</span><h3 style="margin:8px 0;font-size:1.25rem"><a href="/denver-contractor-marketing/">Denver, CO ↗</a></h3><p>Qualify repair calls and renovation bids before a site visit.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
 <h3><a href="/chattanooga-contractor-marketing/">Chattanooga, TN</a></h3>
 <p>Qualify roofing inspections by material, route and project scope.</p>
 </div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
 <h3><a href="/boston-contractor-marketing/">Boston, MA</a></h3>
 <p>Turn apartment and office moving inquiries into crew-ready estimates.</p>
+</div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/toledo-contractor-marketing/">Toledo, OH</a></h3>
+<p>Book scheduled rekeys and measure the value of repeat property accounts.</p>
+</div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px">
+<h3><a href="/atlanta-contractor-marketing/">Atlanta, GA</a></h3>
+<p>Route storm inquiries and compare roof inspections with signed repair work.</p>
 </div></div><p>Compare <a href="/services/">marketing services</a> or <a href="/free-marketing-audit/">request a review of your territory</a>.</p>' ),
 		'dallas-fort-worth-contractor-marketing' => cbg_core_page( 'Contractor Marketing in Dallas–Fort Worth', 'Dallas and Fort Worth contractor SEO, paid search and lead tracking for home service companies.', 'Dallas Contractor Marketing Agency | Fort Worth SEO & Ads', 'Dallas–Fort Worth contractor marketing: local SEO, Google Ads, LSA, websites and call tracking. Get a plan for your services, coverage and booked jobs.', '<p><a class="btn btn--dark" href="tel:+12105506890">Call 210-550-6890</a></p><h2 id="market-audit">Free Dallas–Fort Worth marketing audit</h2>[contractor_build_audit_form]<h2>Dallas contractor marketing: what we manage for your business</h2><p>Contractor Build helps Dallas–Fort Worth home service companies connect local search visibility to qualified calls, estimates and booked jobs. We plan your SEO, paid campaigns and website around the work your crews perform and the cities they can serve. Your starting scope comes from your existing rankings, inquiry records and capacity.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0"><div class="card" style="padding:22px"><h3>Contractor SEO for Dallas and Fort Worth</h3><p>We map service searches to the right pages, improve titles and headings, repair crawl and canonical issues, and connect project evidence to service content. <a href="/services/contractor-seo/">Our contractor SEO service</a> covers the website work; <a href="/services/local-seo/">local SEO</a> connects it with accurate business information and your real service area.</p></div><div class="card" style="padding:22px"><h3>Ads matched to dispatch coverage</h3><p>We organize Google Ads by service and reachable territory, review search terms and connect each ad with a relevant landing page. For eligible businesses, LSA management is a separate channel. A Dallas emergency repair campaign and a Fort Worth remodeling campaign need different intake and reporting.</p></div><div class="card" style="padding:22px"><h3>Track accepted inquiries and booked work</h3><p>We configure <a href="/services/call-tracking/">call tracking</a> and successful form-submission measurement, then use your booking records to distinguish inquiries, qualified leads and sold jobs. Reports keep SEO and paid advertising separate.</p></div></div><h2>How a DFW marketing engagement starts</h2><ol><li><strong>Choose the work:</strong> identify profitable services, available crews and the cities you actually cover.</li><li><strong>Review existing demand:</strong> inspect Search Console, landing pages, Google Business Profile and campaign data where access is provided.</li><li><strong>Agree the implementation:</strong> prioritize page improvements, tracking repairs and campaign changes in a written scope.</li><li><strong>Review business outcomes:</strong> compare qualified inquiries and booked jobs by service and territory, alongside search visibility.</li></ol><p>For example, a company seeking more Frisco remodeling estimates needs completed-project proof, an estimate form and realistic coverage details. Adding Frisco repeatedly to a Dallas page does not explain why a homeowner should hire that company.</p><h3>What does contractor marketing cost in Dallas?</h3><p>Your proposal depends on the services managed, website work and number of markets. Management fees and advertising spend are separate; you pay the ad platforms directly for media. Start with the <a href="#market-audit">free DFW marketing audit</a> so we can define the work before quoting it.</p><h2>How we generate contractor leads in Dallas–Fort Worth</h2><p>Our <a href="/services/lead-generation/">lead generation</a> plan combines local SEO, Google Ads and contractor website design. Win more of the jobs your Dallas and Fort Worth crews can reach. We match local search campaigns to dispatch zones and project margins.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:16px;margin:24px 0"><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><h3 style="margin:0 0 10px;font-size:1.2rem"><a href="/industries/roofing-marketing/">Roofing marketing ↗</a></h3><p style="margin:0">Separate urgent leak calls from replacement estimates in Dallas.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><h3 style="margin:0 0 10px;font-size:1.2rem"><a href="/industries/hvac-marketing/">HVAC advertising ↗</a></h3><p style="margin:0">Limit same-day repair ads to staffed dispatch zones.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><h3 style="margin:0 0 10px;font-size:1.2rem"><a href="/industries/plumber-marketing/">Plumbing SEO ↗</a></h3><p style="margin:0">Publish real drain and repipe jobs by service area.</p></div><div class="card" style="padding:22px;border-top:4px solid #172c43;border-radius:14px"><h3 style="margin:0 0 10px;font-size:1.2rem"><a href="/industries/locksmith-marketing/">Locksmith leads ↗</a></h3><p style="margin:0">Route Fort Worth lockouts separately from scheduled rekeys.</p></div><div class="card" style="padding:22px;border-top:4px solid #e88436;border-radius:14px"><h3 style="margin:0 0 10px;font-size:1.2rem"><a href="/industries/general-contractor-marketing/">Construction marketing ↗</a></h3><p style="margin:0">Show foundation repair scope and who schedules the assessment.</p></div></div><h2>Which DFW cities belong on a contractor website?</h2>
 <p>Start with your last month of completed jobs. Group them by service, city and the crew that handled them. A company that installs equipment across Dallas and Tarrant counties may still take same-day repair calls only near its dispatch base. Show those two coverage areas separately so customers searching from Fort Worth can see which work they can schedule.</p>
