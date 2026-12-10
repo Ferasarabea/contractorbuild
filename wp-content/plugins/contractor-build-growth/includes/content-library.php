@@ -228,9 +228,10 @@ HTML;
 		$html .= '<p><a href="/cost-per-booked-job-for-contractors/">How to calculate cost per booked job</a> with a worked dispatch example.</p><p><a href="/results/#mi-lock-pros">Read how Mi Lock Pros reported over 400 calls in 30 days</a>.</p>';
 	}
 	if ( $data['title'] === 'Contractor SEO Services' || $data['title'] === 'Local SEO for Contractors' ) {
-		$html .= '<p>Explore <a href="/roofing-seo/">roofing company SEO</a> and <a href="/industries/moving-company-marketing/">moving company SEO and marketing</a> for service-specific search and inquiry plans.</p>';
+		$html .= '<p>Explore <a href="/roofing-seo/">roofing company SEO</a> and <a href="/moving-company-seo/">moving company SEO</a> for service-specific search and inquiry plans.</p>';
 	}
 	$html .= cbg_commercial_service_content( $data['title'] );
+	$html .= cbg_specialized_service_links( $data['title'] );
 	$html .= '<h2>Related growth capabilities</h2><p>';
 	$library = cbg_service_library();
 	foreach ( $data['related'] as $slug ) { if ( isset( $library[ $slug ] ) ) { $html .= '<a href="' . esc_url( home_url( '/services/' . $slug . '/' ) ) . '">' . esc_html( $library[ $slug ]['title'] ) . '</a> · '; } }
@@ -240,6 +241,11 @@ HTML;
 }
 
 function cbg_render_industry_content( $data ) {
+    $industry = array('Moving Company Marketing' => 'moving-company', 'Roofing Marketing' => 'roofing', 'Locksmith Marketing' => 'locksmith')[$data['title']] ?? '';
+    return cbg_industry_service_links($industry) . cbg_render_industry_content_body($data);
+}
+
+function cbg_render_industry_content_body( $data ) {
 	$lead_topics = array(
 		'Locksmith Marketing' => array( 'locksmith leads', 'Give someone locked out of a vehicle a tap-to-call number and a clear dispatch area. For replacement key inquiries, ask for the year, make and model so your team can check coverage before quoting.' ),
 		'Plumber Marketing' => array( 'plumbing leads', 'A homeowner with a burst pipe needs to know whether you can dispatch today. A homeowner replacing a water heater can send a photo and request an estimate. Give each service its own search landing page and track which inquiries become booked jobs.' ),

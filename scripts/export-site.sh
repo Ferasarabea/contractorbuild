@@ -53,4 +53,5 @@ PY
 
 python3 "${ROOT}/scripts/audit-site.py" "${ROOT}" "${URLS}" "${ROOT}/docs/URL-INVENTORY.csv"
 python3 "${ROOT}/scripts/verify-seo.py" "${ROOT}" "${URLS}"
+python3 "${ROOT}/scripts/verify-industry-services.py"
 echo "Exported $(wc -l < "${URLS}" | tr -d ' ') public pages and docs/URL-INVENTORY.csv"

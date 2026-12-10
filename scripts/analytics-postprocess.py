@@ -129,7 +129,7 @@ SHOWCASE_CSS = """<style>
 def showcase(trade):
     audience, job, other, action = EXAMPLES[trade]
     title = job[0].upper() + job[1:]
-    return f"""
+    rendered = f"""
 <section class="cb-work" aria-labelledby="cb-services"><div class="container">
 <small>Our services</small><h2 id="cb-services">How we help {audience} <em>win more work</em></h2>
 <div class="cb-grid">
@@ -161,6 +161,11 @@ def showcase(trade):
 <a href="#trade-audit">Review my growth potential ↑</a></div>
 <div class="cb-bars"><small>Illustration only · No forecast</small>Starting point · 4 jobs per month<b></b>5× target · 20 jobs per month<b></b></div></div>
 </div></section>"""
+
+    service_paths = {'moving-company': {'../../services/local-seo/': '../../moving-company-seo/', '../../services/contractor-websites/': '../../moving-company-website-design/', '../../services/google-ads/': '../../google-ads-for-moving-companies/', '../../services/local-services-ads/': '../../local-services-ads-for-moving-companies/'}, 'roofing': {'../../services/local-seo/': '../../roofing-seo/', '../../services/contractor-websites/': '../../roofing-website-design/', '../../services/google-ads/': '../../google-ads-for-roofers/', '../../services/local-services-ads/': '../../local-services-ads-for-roofers/'}, 'locksmith': {'../../services/local-seo/': '../../locksmith-seo/', '../../services/contractor-websites/': '../../locksmith-website-design/', '../../services/google-ads/': '../../google-ads-for-locksmiths/', '../../services/local-services-ads/': '../../local-services-ads-for-locksmiths/'}}
+    for old, new in service_paths.get(trade, {}).items():
+        rendered = rendered.replace(old, new)
+    return rendered
 
 
 def trade_landing(html, file):
