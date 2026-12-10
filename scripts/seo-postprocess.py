@@ -173,6 +173,9 @@ def inject_head_metadata(html: str, path: str) -> str:
         f'<meta name="twitter:description" content="{description}">'
     )
 
+    if path == "/" and 'name="business-profile-verification"' not in html:
+        tags += '<meta name="business-profile-verification" content="brS6b_uxIWVBPYel0TJySvfdCRv3xmQ2yZyYxyhSCQw">'
+
     robots = re.search(r'<meta\s+name="robots"[^>]*>', html, flags=re.IGNORECASE)
     if robots:
         html = html[: robots.end()] + tags + html[robots.end() :]
