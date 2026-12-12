@@ -223,6 +223,9 @@ HTML;
 	if ( $data['title'] === 'Google Business Profile Optimization' ) {
 		$html .= '<p><a href="/contractor-google-business-profile-home-address/">Should a contractor show a home address on Google?</a> See how the rules apply to a dispatch office, warehouse and showroom.</p>';
 	}
+	if ( $data['title'] === 'Contractor Website Conversion Optimization' ) {
+		$html .= '<p><a href="/moving-company-quote-form-fields/">See how to qualify moving estimate requests</a> and compare booked estimates per 100 visits.</p>';
+	}
 	if ( $data['title'] === 'Contractor Call Tracking' ) {
 		$html .= '<p>Switching agencies? <a href="/contractor-call-tracking-number-handoff/">Use the tracking number handoff checklist</a> to keep printed numbers connected and verify routing with dispatch.</p>';
 		$html .= '<p><a href="/repeat-calls-contractor-leads/">Check repeat calls and duplicate forms against your dispatch log</a> before approving a lead report.</p>';
