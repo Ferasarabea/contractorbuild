@@ -176,6 +176,7 @@ HTML
 	}
 	$html .= '<h2>What is included</h2>' . cbg_html_list( $data['included'] );
 	if ( $data['title'] === 'Contractor Landing Page Design' ) {
+		$html .= '<p>Collecting bids? <a href="/compare-contractor-landing-page-quotes/">Compare landing page quotes for the same job</a> before choosing a provider.</p>';
 		$html .= <<<'HTML'
 <h2>Two contractor landing page layouts</h2>
 <p>Before buying traffic, use our <a href="/contractor-landing-page-launch-checklist/">landing page launch checklist</a> to verify that calls and forms reach your team.</p>
