@@ -6,7 +6,7 @@ require_once __DIR__ . '/commercial-service-content.php';
 
 function cbg_service_library() {
 	return array(
-		'contractor-websites' => cbg_service( 'Contractor Website Design', 'Contractor websites built to turn local demand into calls and estimate requests.', 'Contractor Website Design | Contractor Build', 'Custom, mobile-first WordPress websites for contractors, with conversion strategy, technical SEO, service pages, tracking, and CRM-ready forms.',
+		'contractor-websites' => cbg_service( 'Contractor Website Design', 'Contractor websites built to turn local demand into calls and estimate requests.', 'Website Design for Contractors | WordPress & Local SEO', 'Custom, mobile-first WordPress websites for contractors, with conversion strategy, technical SEO, service pages, tracking, and CRM-ready forms.',
 			array( 'Generic templates hide the services and proof customers need.', 'Slow mobile pages lose urgent callers before they reach the estimate form.', 'Disconnected forms make it difficult to attribute and follow up with leads.' ),
 			array( 'Information architecture for services and real service areas', 'Custom responsive WordPress design and Gutenberg editing', 'Click-to-call paths, estimate forms, trust content, and project proof', 'Technical SEO, schema-ready markup, analytics, call tracking, and CRM integrations' ),
 			'We map the buying journey before wireframes, prototype the highest-value mobile paths, build reusable blocks, and validate speed, accessibility, search markup, forms, and event tracking before launch.',
@@ -36,12 +36,12 @@ function cbg_service_library() {
 			array( 'Offer and audience strategy', 'Facebook and Instagram campaign builds', 'Project-led creative and copy', 'Lead forms or landing pages', 'Retargeting, attribution, and lead-quality feedback' ),
 			'We match the campaign to the buying cycle, develop credible local creative, control frequency and geography, connect leads to rapid follow-up, and test offers without promising a fixed lead volume.',
 			'Remodelers can educate homeowners with project stories; roofers can use storm-season inspection messaging; maintenance businesses can promote timely recurring services.', array( 'retargeting', 'landing-page-design', 'branding' ) ),
-		'google-business-profile' => cbg_service( 'Google Business Profile Optimization', 'Make your local profile complete, accurate, useful, and policy-safe.', 'Google Business Profile Optimization | Contractor Build', 'Legitimate Google Business Profile optimization for contractors covering categories, services, photos, posts, reviews, and local alignment.',
+		'google-business-profile' => cbg_service( 'Google Business Profile Optimization', 'Make your local profile complete, accurate, useful, and policy-safe.', 'Google Business Profile Optimization for Contractors', 'Legitimate Google Business Profile optimization for contractors covering categories, services, photos, posts, reviews, and local alignment.',
 			array( 'The primary category does not reflect the core business.', 'Services, hours, and coverage are incomplete or inconsistent.', 'Photos and reviews do not help prospects evaluate the company.' ),
 			array( 'Profile and policy audit', 'Eligible category and service configuration', 'Business information and service-area alignment', 'Photo, post, Q&A, and review workflows', 'Website and profile conversion tracking' ),
 			'We document the real business, correct inaccurate fields, build a sustainable publishing and photo routine, and connect profile activity to the website. We never use fake locations, reviews, or keyword-stuffed names.',
 			'A service-area contractor should hide a residential address when required and accurately represent where crews actually travel.', array( 'local-seo', 'reputation-management', 'service-area-seo' ) ),
-		'lead-generation' => cbg_service( 'Contractor Lead Generation', 'Build a balanced acquisition system around qualified opportunities—not list purchases.', 'Contractor Lead Generation | Contractor Build', 'Connected contractor lead generation using search, paid media, landing pages, tracking, qualification, and follow-up.',
+		'lead-generation' => cbg_service( 'Contractor Lead Generation', 'Build a balanced acquisition system around qualified opportunities—not list purchases.', 'Contractor Lead Generation | Qualified Calls & Estimates', 'Find out which calls become booked work. Compare lead quality by service, fix missed follow-up and review your cost per job with Contractor Build.',
 			array( 'Lead sources are unpredictable or impossible to attribute.', 'Volume overwhelms the team while quality remains unclear.', 'Marketing and sales use different definitions of a qualified lead.' ),
 			array( 'Channel and offer strategy', 'Search, local, and paid-social acquisition', 'Conversion pages and lead qualification', 'Source, call, form, and pipeline tracking', 'Capacity-aware budget and follow-up planning' ),
 			'We define a qualified opportunity, select channels around intent and sales cycle, build conversion paths, connect tracking to the pipeline, and reallocate effort using real outcomes.',
@@ -56,7 +56,7 @@ function cbg_service_library() {
 			array( 'CRM and lead-source integration', 'Immediate acknowledgement and routing', 'Missed-call, estimate, and appointment workflows', 'Pipeline stages and task ownership', 'Consent, opt-out, and reactivation controls' ),
 			'We map the actual sales process, remove redundant messages, configure triggers and ownership, test every branch, and report where leads stall. Automation supports staff; it does not impersonate them.',
 			'An HVAC replacement lead may need financing information and reminders, while an emergency lead needs immediate routing to an available dispatcher.', array( 'crm-integration', 'email-sms-follow-up', 'call-tracking' ) ),
-		'analytics-tracking' => cbg_service( 'Analytics & Lead Tracking', 'Connect marketing activity to calls, forms, qualified opportunities, and booked work.', 'Contractor Lead Tracking and Analytics | Contractor Build', 'GA4, Tag Manager, call and form tracking, attribution, CRM feedback, and contractor marketing dashboards.',
+		'analytics-tracking' => cbg_service( 'Analytics & Lead Tracking', 'Connect marketing activity to calls, forms, qualified opportunities, and booked work.', 'Contractor Marketing Dashboard & Lead Tracking | GA4', 'GA4, Tag Manager, call and form tracking, attribution, CRM feedback, and contractor marketing dashboards.',
 			array( 'Reports count sessions but cannot explain lead quality.', 'Calls and forms are double-counted or assigned to direct traffic.', 'Ad platforms optimize toward shallow events.' ),
 			array( 'Measurement plan and event taxonomy', 'GA4 and Tag Manager implementation', 'Call, form, UTM, and landing-page capture', 'CRM outcome feedback and dashboarding', 'Consent-aware QA and anomaly monitoring' ),
 			'We define decisions before events, document each conversion, test browser and server paths, exclude internal noise, and reconcile marketing totals with CRM outcomes.',
@@ -69,7 +69,7 @@ function cbg_service_library() {
 		'landing-page-design' => cbg_service( 'Contractor Landing Page Design', 'See how an emergency repair page guides a caller and how a remodeling page helps a homeowner request an estimate. We design each around the work your crew wants to book.', 'Contractor Landing Page Services | Design, Forms & Tracking', 'Get a contractor landing page built around calls or estimates. Explore layouts, copy, forms and tracking, then request a review of your campaign page.', array( 'Campaign traffic lands on a generic homepage.', 'The offer and page headline do not match the ad.', 'Forms ask too much before establishing trust.' ), array( 'Intent-specific message and offer', 'Mobile-first layout and proof', 'Calls, forms, qualification, and thank-you flow', 'Experiment and event setup' ), 'We review the query or audience, remove navigation distractions, sequence proof and objections, build the shortest responsible form, and validate attribution.', 'A water-damage page should prioritize rapid calls and coverage; a kitchen-remodel page should set expectations and qualify project fit.', array( 'google-ads', 'conversion-optimization', 'analytics-tracking' ) ),
 		'conversion-optimization' => cbg_service( 'Contractor Website Conversion Optimization', 'Find where mobile visitors drop off between finding your service and reaching your team. We review the call button, estimate form and follow-up against the jobs you want.', 'Contractor Website Conversion Optimization | Free Audit', 'Turn more relevant visits into inquiries. We review mobile calls, form delivery and service-page friction. Request a free contractor website conversion audit.', array( 'Mobile visitors cannot find the primary next step.', 'Proof appears after the point where prospects abandon.', 'Changes are made from opinion instead of evidence.' ), array( 'Journey and friction review', 'Call and form analysis', 'Mobile UX and message improvements', 'Test plan and outcome measurement' ), 'We establish a trustworthy baseline, identify the largest friction points, prioritize changes by impact and effort, and judge results by qualified outcomes.', 'Reducing fields may help emergency leads; adding project qualifiers may improve consultation quality for high-ticket work.', array( 'landing-page-design', 'analytics-tracking', 'call-tracking' ) ),
 		'service-area-seo' => cbg_service( 'Service Area SEO', 'Build legitimate local relevance without thin city-swapped pages.', 'Service Area SEO for Contractors | Contractor Build', 'Research-led service-area SEO with useful local pages, internal links, proof, structured data, and performance measurement.', array( 'City pages repeat the same copy.', 'Coverage claims exceed the real operating area.', 'Local pages lack projects, logistics, or service detail.' ), array( 'Market prioritization', 'Unique local intent and competitor research', 'Useful location-page planning', 'Local proof, links, and measurement' ), 'We rank markets by operational value, require unique evidence and customer utility, publish selectively, and improve or remove pages that do not deserve indexation.', 'A roofing market page can discuss local roof stock and storm patterns only when supported by real experience—not automated city insertion.', array( 'local-seo', 'keyword-research', 'contractor-seo' ) ),
-		'crm-integration' => cbg_service( 'Contractor CRM Integration', 'Carry source and customer context from first inquiry through the sales pipeline.', 'CRM Integration for Contractors | Contractor Build', 'Connect contractor forms, calls, ads, routing, pipeline stages, and revenue outcomes without losing attribution.', array( 'Leads are retyped between systems.', 'Source data disappears after assignment.', 'Pipeline stages do not reflect the real sales process.' ), array( 'System and field mapping', 'Form, call, and webhook connections', 'Routing and duplicate controls', 'Pipeline and outcome reporting' ), 'We document systems and owners, map minimum necessary data, build and test integrations, handle failures, and train staff on the resulting workflow.', 'A lead can retain campaign, service, landing page, and call recording reference while moving from new inquiry to estimate and won or lost.', array( 'marketing-automation', 'analytics-tracking', 'email-sms-follow-up' ) ),
+		'crm-integration' => cbg_service( 'Contractor CRM Integration', 'Carry source and customer context from first inquiry through the sales pipeline.', 'CRM Integration for Contractors | Calls, Forms & Job Tracking', 'Connect contractor forms, calls, ads, routing, pipeline stages, and revenue outcomes without losing attribution.', array( 'Leads are retyped between systems.', 'Source data disappears after assignment.', 'Pipeline stages do not reflect the real sales process.' ), array( 'System and field mapping', 'Form, call, and webhook connections', 'Routing and duplicate controls', 'Pipeline and outcome reporting' ), 'We document systems and owners, map minimum necessary data, build and test integrations, handle failures, and train staff on the resulting workflow.', 'A lead can retain campaign, service, landing page, and call recording reference while moving from new inquiry to estimate and won or lost.', array( 'marketing-automation', 'analytics-tracking', 'email-sms-follow-up' ) ),
 		'call-tracking' => cbg_service( 'Contractor Call Tracking', 'Find out which ads make the phone ring and which calls turn into booked jobs.', 'Call Tracking for Contractors | Setup & CRM Integration', 'Connect contractor calls to marketing sources and booked jobs. Get help with tracking numbers, routing and CRM integration. Request a call tracking audit.', array( 'Every channel uses the same untracked number.', 'Missed and spam calls count as conversions.', 'Tracking numbers create inconsistent local citations.' ), array( 'Number and routing plan', 'Dynamic number insertion', 'Source and landing-page attribution', 'Call outcomes and quality review' ), 'We preserve the primary business number where local consistency matters, configure source pools, test routing, define outcomes, and connect qualified calls to reporting.', 'For example, a homeowner clicks a drain-cleaning ad and calls the number on the landing page. The dispatcher tags the call as a drain-cleaning request and links it to the work order. When the invoice is paid, the team can trace that job back to the campaign. If the homeowner calls again to confirm arrival, both calls belong to the same job.', array( 'analytics-tracking', 'google-ads', 'crm-integration' ) ),
 		'retargeting' => cbg_service( 'Contractor Retargeting', 'Stay useful to qualified prospects during longer decisions without chasing everyone.', 'Retargeting for Contractors | Contractor Build', 'Consent-aware Google and Meta retargeting for contractor prospects using segmented audiences, credible creative, frequency controls, and measurement.', array( 'Every visitor receives the same repetitive ad.', 'Existing customers and converters remain in prospect campaigns.', 'Creative adds pressure instead of answering objections.' ), array( 'Audience and exclusion plan', 'Google and Meta implementation', 'Sequential creative and project proof', 'Frequency and conversion measurement' ), 'We define eligible audiences, exclude converters where appropriate, segment by intent and recency, rotate useful creative, and monitor assisted conversions.', 'A remodeler can show process and project proof during a long decision; emergency services usually need shorter windows and tighter exclusions.', array( 'social-media-advertising', 'google-ads', 'analytics-tracking' ) ),
 		'email-sms-follow-up' => cbg_service( 'Email & SMS Follow-Up', 'Create timely, consent-aware communication around inquiries, estimates, and appointments.', 'Email and SMS Follow-Up for Contractors | Contractor Build', 'Contractor email and SMS workflows for lead acknowledgement, estimate follow-up, reminders, reactivation, consent, and opt-outs.', array( 'Prospects receive no confirmation after submitting.', 'Estimate follow-up depends on memory.', 'Messages ignore consent, timing, or ownership.' ), array( 'Message and consent mapping', 'Acknowledgement and routing', 'Estimate and appointment sequences', 'Opt-out, quiet-hour, and handoff controls' ), 'We map approved contact reasons, write concise messages, configure timing and ownership, test replies and opt-outs, and review where human follow-up is required.', 'A missed-call text can acknowledge the call and ask for service context; it should not pretend a technician has reviewed the problem.', array( 'marketing-automation', 'crm-integration', 'reputation-management' ) ),
@@ -132,6 +132,10 @@ function cbg_industry_library() {
 	$out['garage-door-marketing']['seo_title'] = 'Garage Door Company Marketing | PPC, SEO & Repair Leads';
 	$out['pool-company-marketing']['seo_title'] = 'Pool Company Marketing | Pool Builders & Service Routes';
 	$out['locksmith-marketing']['seo_title'] = 'Locksmith Marketing Agency | Local SEO, Google Ads & Calls';
+	$out['cleaning-company-marketing']['seo_title'] = 'Cleaning Company Marketing | Recurring Clients & Office Bids';
+	$out['concrete-marketing']['seo_title'] = 'Concrete Contractor Marketing | Driveway Leads & PPC';
+	$out['restoration-marketing']['seo_title'] = 'Restoration Company Marketing | Water Damage & Rebuilds';
+	$out['pest-control-marketing']['seo_title'] = 'Pest Control Marketing | Inspection Leads & Recurring Plans';
 	$out['moving-company-marketing']['seo_title'] = 'Moving Company Marketing Agency | SEO, Ads & Leads';
 	$out['roofing-marketing']['seo_title'] = 'Roofing Contractor Marketing | SEO, Ads & Roofing Leads';
 	$out['hvac-marketing']['seo_title'] = 'HVAC Marketing Agency | SEO, PPC & Lead Generation';
@@ -148,13 +152,84 @@ function cbg_render_service_content( $data ) {
 		array( 'How will performance be measured?', 'Measurement is agreed before launch and can include qualified calls, forms, appointments, estimates, pipeline value, and sold work when CRM data is available.' ),
 		array( 'Can this work with our existing website and systems?', 'Often, yes. We audit what is already useful, identify integration constraints, and recommend replacement only when the evidence supports it.' ),
 	);
+	$service_details = array(
+		'Contractor Website Design' => array(
+			'heading' => 'Website design for contractors with an existing site',
+			'intro' => 'Before replacing a site, we match the pages that already bring calls to the proposed navigation. A bookmarked estimate link should still reach the estimate form after launch. We test that journey on a phone and check any changed addresses for redirects.',
+			'question' => 'What should I get with a website proposal?',
+			'answer' => 'Ask for a page list, a plan for keeping the URLs that already rank, and a list of what you can edit after launch. Compare the proposed <a href="/services/landing-page-design/">campaign landing pages</a> with the permanent service pages so you know which work is included.',
+		),
+		'Analytics & Lead Tracking' => array(
+			'heading' => 'What should a contractor marketing dashboard show?',
+			'intro' => 'Start with one row per service and show inquiries, qualified opportunities, bookings and completed jobs. If the dashboard shows 18 form submissions but the office received 12 requests, check for duplicate events and delivery failures before reporting a close rate.',
+			'question' => 'Why do Google Analytics and my job calendar disagree?',
+			'answer' => 'A tap on a phone number can be recorded even if nobody answers. We compare <a href="/services/call-tracking/">answered calls</a> and confirmed submissions with the office log, then match each job to its original inquiry date.',
+		),
+		'Contractor Website Conversion Optimization' => array(
+			'heading' => 'How to improve a plumbing website’s conversion rate',
+			'intro' => 'On a phone, try to request a same-day leak repair and then a water heater estimate. If both paths require an account, photos and a long description, test a direct dispatch call for leaks and a shorter estimate form for planned work.',
+			'question' => 'How can I tell if a shorter form helped?',
+			'answer' => 'In an illustrative test, 8 booked estimates from 200 visits is 4%. If a shorter form brings 12 bookings from 240 comparable visits, the rate is 5%. Compare similar traffic and check cancellations before adopting the change. See our <a href="/industries/plumber-marketing/">plumbing marketing examples</a>.',
+		),
+		'Contractor CRM Integration' => array(
+			'heading' => 'Where should a new estimate request go?',
+			'intro' => 'A customer fills out a form on Saturday and calls on Monday. We test whether the dispatcher sees the original project and source before creating a second record. The estimator should inherit the notes and a due date for the next step.',
+			'question' => 'What happens if a lead fails to sync?',
+			'answer' => 'We test a rejected entry with sample data, identify who gets the alert and check that a retry creates just one record. Then we compare delivered requests with the <a href="/services/analytics-tracking/">marketing dashboard</a>.',
+		),
+		'Contractor Lead Generation' => array(
+			'heading' => 'Which contractor leads are worth pursuing?',
+			'intro' => 'Start with the last ten inquiries that went nowhere. Set aside duplicate calls, mark requests outside your coverage and count how many qualified prospects never got a callback. Each group calls for a different fix.',
+			'question' => 'Should we buy more leads or improve follow-up?',
+			'answer' => 'If qualified requests sit unassigned, check response times and <a href="/services/crm-integration/">lead routing</a> first. If crews have openings and most callers are outside your territory, compare the towns in your ads with completed jobs before expanding.',
+		),
+		'Google Business Profile Optimization' => array(
+			'heading' => 'Google Business Profile optimization for contractors',
+			'intro' => 'A homeowner may see different opening hours on Maps and on your emergency repair page. We check the listing, the linked page and the phone greeting together so customers know when a dispatcher can answer.',
+			'question' => 'What should I check if Maps calls fall?',
+			'answer' => 'Compare profile calls and website visits for the same weekdays. Check where the website link lands, test the public number and look at changes in the services customers searched for. Our <a href="/services/local-seo/">local SEO review</a> also covers the pages that appear below the map.',
+		),
+		'Contractor Call Tracking' => array(
+			'heading' => 'Choosing call tracking software for a contracting business',
+			'intro' => 'Before selecting a provider, ask for a demonstration using one dispatcher, two lead sources and a repeat caller. Check whether the original campaign stays attached when the caller reschedules.',
+			'question' => 'Can I keep my numbers when I change providers?',
+			'answer' => 'Ask who owns each number, which numbers can transfer and where calls will ring during the handoff. Get the answer in writing and test the route before retiring the old setup.',
+		),
+		'Contractor Landing Page Design' => array(
+			'heading' => 'Contractor landing page design for a specific offer',
+			'intro' => 'A customer who clicked an ad for a written replacement estimate should see what the visit covers, who will call back and how to request a time. We keep that promise visible from the first screen through the confirmation message.',
+			'question' => 'Which part of a contractor landing page should I optimize first?',
+			'answer' => 'If visitors start the form but stop at the address field, try asking for a ZIP code first. If few start, check whether the headline matches the advertised service. Change one thing at a time and compare qualified requests per visit.',
+		),
+		'Service Area SEO' => array(
+			'heading' => 'Regional SEO for contractors serving multiple towns',
+			'intro' => 'We group towns by the crews that serve them and compare requests with completed work. If two towns share the same crew, service limits and project examples, a single regional page can answer both sets of questions.',
+			'question' => 'When should a town have its own page?',
+			'answer' => 'Look for a difference a customer cares about, such as a separate installation team, a documented local project or a different booking window. Our <a href="/contractor-marketing-by-city/">city examples</a> show how the work changes by market.',
+		),
+		'Google Local Services Ads' => array(
+			'question' => 'Can a home builder or concrete contractor use Local Services Ads?',
+			'answer' => 'Check the exact service category and location before planning a campaign. A request for a cracked walkway and an invitation to bid on a new subdivision need different estimating teams. If the available category misses the work you want, compare <a href="/services/google-ads/">Google Search campaigns</a> for those project terms.',
+		),
+		'Google Ads for Contractors' => array(
+			'question' => 'What should a contractor Google Ads agency show each month?',
+			'answer' => 'Ask to see one search term from the first click through the booked job, plus an example of a search that wasted money. The report should explain what changed, what it cost and whether qualified bookings improved for the service in question.',
+		),
+		'Local SEO for Contractors' => array(
+			'question' => 'Why does a different page show up for a local search?',
+			'answer' => 'A search for a contractor by name can lead to the homepage. A homeowner looking for a specific repair needs the service page. We compare the URLs shown for each search and check whether nearby projects link back to the right service. See how this fits into <a href="/services/contractor-seo/">contractor SEO</a>.',
+		),
+	);
+	$detail = $service_details[ $data['title'] ] ?? array();
 	$service_headings = array(
 		'Google Local Services Ads' => 'Why Local Services Ads leads go unbooked',
 		'Google Ads for Contractors' => 'Where contractor Google Ads budgets get wasted',
 		'Contractor SEO Services' => 'Why a contractor website gets impressions but few inquiries',
 		'Local SEO for Contractors' => 'Where contractors lose local calls',
 	);
-	if ( isset( $service_headings[ $data['title'] ] ) ) {
+	if ( isset( $detail['heading'] ) ) {
+		$html = '<h2>' . esc_html( $detail['heading'] ) . '</h2><p>' . esc_html( $detail['intro'] ) . '</p>';
+	} elseif ( isset( $service_headings[ $data['title'] ] ) ) {
 		$html = '<h2>' . esc_html( $service_headings[ $data['title'] ] ) . '</h2>';
 	} else {
 		$html = '<h2>What this service solves</h2><p>' . esc_html( $data['tagline'] ) . ' Contractor Build approaches the work as part of the complete customer-acquisition system, so the message, traffic source, conversion experience, tracking, and follow-up support the same business goal.</p>';
@@ -238,6 +313,9 @@ HTML;
 	if ( $data['title'] === 'Contractor SEO Services' || $data['title'] === 'Local SEO for Contractors' ) {
 		$html .= '<p>Explore <a href="/roofing-seo/">roofing company SEO</a> and <a href="/moving-company-seo/">moving company SEO</a> for service-specific search and inquiry plans.</p>';
 	}
+	if ( $detail ) {
+		$html .= '<h2>' . esc_html( $detail['question'] ) . '</h2><p>' . $detail['answer'] . '</p>';
+	}
 	$html .= cbg_commercial_service_content( $data['title'] );
 	$html .= cbg_specialized_service_links( $data['title'] );
 	$html .= '<h2>Related growth capabilities</h2><p>';
@@ -279,6 +357,50 @@ function cbg_render_industry_content_body( $data ) {
 	if ( isset( $lead_topics[ $data['title'] ] ) ) {
 		list( $phrase, $copy ) = $lead_topics[ $data['title'] ];
 		$lead_section = '<h2>How to get ' . esc_html( $phrase ) . '</h2><p>' . esc_html( $copy ) . '</p>';
+	}
+	if ( 'Cleaning Company Marketing' === $data['title'] ) {
+		return $lead_section . <<<'HTML'
+<h2>Turn a first cleaning into a recurring booking</h2>
+<p>A move-out clean has a departure date. A family looking for a cleaner every other Friday needs to know what comes with the first visit and what the next visit will cost. We separate the two requests on your website so the office can ask for a deadline or a preferred schedule as appropriate.</p>
+<h3>Which neighborhoods can take another regular client?</h3>
+<p>Look at the gap between two Thursday stops. If a new appointment would fill the gap without adding a long drive, start there. Our <a href="/services/local-seo/">local search work</a> highlights the services your crew actually provides in that area.</p>
+<h2>Marketing commercial cleaning contracts</h2>
+<p>Give a facility manager a way to request a walkthrough. Ask for floor area, building use, cleaning frequency and access hours. Track walkthroughs and signed agreements separately from residential bookings so a large office bid remains visible while the buyer reviews it.</p>
+<p><a href="/free-marketing-audit/">Request a cleaning marketing audit</a> with the weekdays you want to fill or the type of building you want to bid.</p>
+HTML;
+	}
+	if ( 'Concrete Contractor Marketing' === $data['title'] ) {
+		return $lead_section . <<<'HTML'
+<h2>Concrete contractor PPC management for profitable estimates</h2>
+<p>A search for concrete delivery can come from someone who already has a crew. If you only take installed jobs, show that in the ad and review delivery-only searches separately. A driveway replacement page should answer whether you remove the old slab, handle access constraints and arrange a site visit.</p>
+<h3>What should a homeowner send for a driveway quote?</h3>
+<p>Ask for approximate dimensions, the town and whether there is existing concrete to remove. Make a photo optional. On a <a href="/services/landing-page-design/">dedicated estimate page</a>, explain what the estimator will confirm on site before providing a price.</p>
+<h2>Which leads are worth a site visit?</h2>
+<p>Compare travel time, minimum project size and crew availability before sending an estimator. Track residential visits through accepted proposals. For commercial foundations, give the general contractor a way to share bid dates and get plans to the right estimator.</p>
+<p><a href="/free-marketing-audit/">Request a concrete marketing review</a> with the type of pour and service radius you want to prioritize.</p>
+HTML;
+	}
+	if ( 'Restoration Company Marketing' === $data['title'] ) {
+		return $lead_section . <<<'HTML'
+<h2>Build a restoration marketing plan around response time</h2>
+<p>For an active water loss, make the staffed phone number and response territory easy to find. Test the call path at shift change. If a caller reaches an answering service, confirm who receives the handoff and how the on-call manager knows a callback is due.</p>
+<h3>Which calls become mitigation jobs?</h3>
+<p>Compare new incidents with repeat calls about an existing loss. Record whether a crew was available, whether an inspection happened and whether work was authorized. Use <a href="/services/call-tracking/">call tracking</a> to identify the source while keeping customer details out of marketing reports.</p>
+<h2>Show what happens after mitigation</h2>
+<p>A property owner comparing reconstruction bids needs a different page. With permission, show what was affected, what the rebuild included and how the site was handed back. Track estimates separately so a rebuild on an existing loss is not counted as a second new customer.</p>
+<p>Use our <a href="/restoration-company-content-marketing-plan/">four-week restoration content plan</a> or <a href="/free-marketing-audit/">request a review of your response and estimating pages</a>.</p>
+HTML;
+	}
+	if ( 'Pest Control Marketing' === $data['title'] ) {
+		return $lead_section . <<<'HTML'
+<h2>Marketing pest control inspections and ongoing service</h2>
+<p>Someone hearing movement in an attic may have no idea which pest is involved. Let them describe what they noticed, their ZIP code and when they can meet an inspector. Requiring a pest name before they can send the form can lose a qualified request.</p>
+<h3>What belongs on a recurring service page?</h3>
+<p>Explain the visit schedule, the pests included and what happens if a customer reports another issue between visits. Link from each relevant treatment page to the plan details so a homeowner can compare a one-time visit with ongoing coverage.</p>
+<h2>Which marketing channels bring customers who renew?</h2>
+<p>Group new accounts by start month and source. Compare signed plans with completed first visits and later renewals. Keep warranty callbacks out of the new lead count. Our <a href="/services/crm-integration/">CRM setup</a> connects these events to the original inquiry.</p>
+<p><a href="/free-marketing-audit/">Request a pest control marketing review</a> for the part of your route that has openings.</p>
+HTML;
 	}
 	if ( 'Garage Door Company Marketing' === $data['title'] ) {
 		return $lead_section . <<<'HTML'
@@ -334,6 +456,8 @@ HTML;
 <p>See our <a href="/services/contractor-websites/">contractor website design service</a> for portfolio layouts and estimate forms, or explore <a href="/services/local-seo/">local SEO for contractors</a> for help reaching customers in your service area.</p>
 <h2>Use Google Ads when you have room on the schedule</h2>
 <p>If your estimating team has openings for commercial build-outs, send those searches to your commercial page. Ask for the project location, approximate square footage, intended use and target opening date. Give callers a way to share plans later. For residential projects, ask about scope, budget range and timing before you commit to a site visit.</p>
+<h2>General contractor advertising for the right size project</h2>
+<p>If your team takes whole-home renovations, show the scope of a completed remodel before the estimate form. Ask which rooms are involved and whether drawings are ready. When reviewing <a href="/services/google-ads/">paid search inquiries</a>, compare invitations to bid with projects that actually fit your minimum scope.</p>
 <h2>Measure the cost of getting onto the right bid list</h2>
 <p>Track each inquiry through a qualified consultation, estimate sent and contract signed. As an example, $1,200 in advertising that leads to six qualified site visits costs $200 per visit. If two of those projects sign, the advertising cost is $600 per signed project. For a longer sales cycle, update the original group of inquiries as decisions come in.</p>
 <p>Explore our <a href="/results/">contractor marketing results and examples of work</a>. For a review of your own business, <a href="/free-marketing-audit/">request a free marketing audit</a> and tell us the project type and service area you want to grow.</p>
@@ -362,6 +486,8 @@ HTML;
 <h2>Moving company websites and quote follow-up</h2>
 <p>Our <a href="/services/contractor-websites/">website design work</a> brings your crew, customer feedback, coverage and quote request together. Capture contact information, move date and origin and destination ZIP codes. Offer a callback for customers who need help describing inventory and access requirements.</p>
 <p>Route requests to the person who checks truck availability. Track inquiry received, contacted, estimate sent, booked, completed and canceled. Link repeat calls and forms to the same move so a customer asking three questions does not appear as three new leads.</p>
+<h2>Are quote requests filling the right move dates?</h2>
+<p>Match each inquiry to the requested move date and route. A Friday request your fleet cannot serve and a Tuesday estimate that never got a callback need different fixes. Compare <a href="/moving-company-quote-form-fields/">the fields on your moving quote form</a> with what dispatch needs to check the calendar before promising a truck.</p>
 <h2>What your moving company marketing plan includes</h2>
 <ol><li>Audit search visibility, profiles, landing pages and inquiry delivery.</li><li>Map local, long-distance and commercial searches to their pages.</li><li>Improve priority pages, quote forms, internal links and tracking.</li><li>Manage the agreed advertising and local SEO work.</li><li>Review qualified quotes, booked moves and acquisition cost with your office.</li></ol>
 <h2>Questions moving company owners ask</h2>
@@ -394,6 +520,8 @@ HTML;
 <p>Connect accepted forms and qualified calls to inspections, estimates and sold projects. Review repair and replacement separately, and keep commercial proposals open until the buyer decides. Our <a href="/services/call-tracking/">call tracking and CRM integration</a> connects available records.</p>
 <h2>Service areas and local project proof</h2>
 <p>Choose towns based on actual coverage, project fit and the information customers need. A city page should explain your offer with real work, scheduling details and relevant project questions. Link it to the appropriate service. Read our <a href="/service-area-pages-for-contractors/">city-page planning guide</a> before commissioning a batch.</p>
+<h2>Which roof inspections turn into replacement work?</h2>
+<p>Review a month of inspections with the estimator. Separate completed repairs, replacement proposals still under review and signed installations. Then compare the search and project example each owner saw. Use our <a href="/roofing-project-page-template/">roofing project page template</a> to show the material, scope and finished work behind a similar estimate.</p>
 <h2>What happens after your roofing marketing audit?</h2>
 <ol><li>Choose the priority service and market with your team.</li><li>Review search visibility, page content and inquiry delivery.</li><li>Implement the agreed content, campaign and tracking improvements.</li><li>Review qualified inspections, proposals and sold work by source.</li></ol>
 <h2>Roofing marketing questions</h2>
@@ -413,6 +541,8 @@ HTML;
 <h2>HVAC PPC and advertising by job type</h2>
 <p>We manage <a href="/services/google-ads/">HVAC PPC campaigns through Google Ads</a> with separate messages for urgent repairs and planned installations. Campaign work includes keyword selection, service-area targeting, search-term reviews, negative keywords, landing-page alignment and conversion checks. Review parts-only, employment and training searches for relevance before excluding them.</p>
 <p>For example, a no-cooling ad should reach a repair page with staffed hours and a callback option. A heat-pump replacement ad should reach an estimate page explaining equipment assessment and next steps. We also check eligibility for <a href="/services/local-services-ads/">Local Services Ads</a>. Ad spend is paid separately to Google.</p>
+<h2>What should an HVAC contractor market between peak seasons?</h2>
+<p>Start with open technician hours. If weekday mornings are available but the installation calendar is full, feature maintenance visits with a clear description of the appointment. Compare completed tune-ups and new maintenance agreements by week. Keep equipment estimates in their own report so a change in weather doesn’t disguise how the offer performed.</p>
 <h2>Turn HVAC marketing leads into booked appointments</h2>
 <p>Our <a href="/services/contractor-websites/">website design work</a> gives repair visitors a short inquiry path and replacement buyers useful project information. Capture service needed and ZIP code, then route requests to dispatch. Keep accepted forms, qualified calls, booked visits, replacement estimates and sold installations separate in reporting.</p>
 <h2>Choosing an HVAC marketing agency</h2>
@@ -431,6 +561,8 @@ HTML;
 <h2>Advertising for plumbers: PPC and Local Services Ads</h2>
 <p>Our plumbing PPC services separate urgent plumbing calls from considered projects. We set up relevant keywords and ads, review search terms and negative keywords, align landing pages and check conversion measurement. Employment, parts shopping and DIY queries should be reviewed against the services you sell.</p>
 <p>A burst-pipe campaign should explain response hours and provide a staffed call route. A repiping campaign can use a project-focused estimate page with property and scope questions. Explore <a href="/services/google-ads/">Google Ads management for plumbing companies</a> and <a href="/services/local-services-ads/">eligible Local Services Ads management</a>. Your proposal separates management costs and advertising spend.</p>
+<h2>Which plumbing calls should go straight to dispatch?</h2>
+<p>A homeowner facing a burst supply line needs to know whether someone can come out now. A homeowner planning a bathroom remodel needs an estimator and a timeline. We test both paths on a phone and check the first response from the office. Our <a href="/services/conversion-optimization/">website conversion review</a> shows where customers can get stuck between a search and a booking.</p>
 <h2>Plumbing websites and qualified lead follow-up</h2>
 <p>We improve the mobile path from service information to a call or accepted form. Capture contact details, service needed and ZIP code without making urgent callers complete a long questionnaire. Planned jobs can offer space for photos and scope details after first contact.</p>
 <p>Connect inquiries to dispatch outcomes: qualified call, appointment, estimate, completed job and revenue where records are available. A callback about the same leak is not another new customer. Our <a href="/services/call-tracking/">call tracking and CRM integration</a> helps reconcile those records.</p>
@@ -485,13 +617,9 @@ HTML;
 		'Remodeling Marketing' => 'Kitchen, bath and whole-home projects.',
 		'Landscaping Marketing' => 'Maintenance routes and landscape design projects.',
 		'Painting Contractor Marketing' => 'Interior, exterior and cabinet painting.',
-		'Pest Control Marketing' => 'Pest treatments and recurring service plans.',
 		'Moving Company Marketing' => 'Local moves, long-distance moves and specialty jobs.',
-		'Restoration Company Marketing' => 'Water mitigation, fire damage and reconstruction.',
-		'Concrete Contractor Marketing' => 'Driveways, patios and commercial concrete.',
 		'Flooring Contractor Marketing' => 'Floor installation, materials and measurement visits.',
 		'Fencing Company Marketing' => 'Wood, vinyl and commercial fence installation.',
-		'Cleaning Company Marketing' => 'Recurring cleaning, move-outs and commercial work.',
 		'Solar Contractor Marketing' => 'Solar consultations, site surveys and installations.',
 	);
 	if ( isset( $delivery[ $data['title'] ] ) ) {
@@ -499,9 +627,6 @@ HTML;
 	}
 	$html .= '<h2>How we measure progress</h2><p>Reporting can connect source and landing page to qualified calls, forms, booked appointments, estimates, and sold work when the underlying systems make those outcomes available. We do not invent benchmarks or guarantee lead volume.</p>';
 	$html .= '<h2>Frequently asked questions</h2><h3>Which channel should we start with?</h3><p>The answer depends on existing demand, competitive results, capacity, sales cycle, and measurement readiness. The audit identifies the largest practical constraint before recommending a channel.</p><h3>Do you create city pages?</h3><p>Only where a page has a legitimate audience and can provide unique local value. We do not publish thin city-name variants.</p><p><a href="' . esc_url( home_url( '/free-marketing-audit/' ) ) . '">Get an industry-specific marketing audit</a> or explore <a href="' . esc_url( home_url( '/services/' ) ) . '">all growth services</a>.</p>';
-	if ( 'Restoration Company Marketing' === $data['title'] ) {
-		$html .= '<p><a href="/restoration-company-content-marketing-plan/">Build a restoration content marketing plan</a> with a four-week calendar for dispatch and estimating.</p>';
-	}
 	if ( 'Roofing Marketing' === $data['title'] ) {
 		$html .= '<h2>Roofing SEO guide</h2><p>Read our <a href="' . esc_url( home_url( '/roofing-seo/' ) ) . '">roofing SEO guide</a> for practical ways to reach high-intent local customers through service pages, reviews, Google Business Profile and lead tracking.</p>';
 	}

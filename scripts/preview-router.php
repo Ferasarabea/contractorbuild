@@ -122,11 +122,18 @@ function cb_preview_archive(string $type, array $items): void {
 	global $preview_title, $preview_meta;
 	$is_service = 'service' === $type;
 	$preview_title = ($is_service ? 'Contractor Marketing Services' : 'Industries We Serve') . ' | Contractor Build';
-	$preview_meta = $is_service ? 'Explore Contractor Build services for websites, SEO, advertising, conversion, tracking, CRM, and follow-up.' : 'Explore contractor marketing strategies shaped around the customer journey and economics of each trade.';
-	$title = $is_service ? 'Contractor Growth Services' : 'Industries We Help Grow';
-	$intro = $is_service ? 'One connected team for the website, visibility, campaigns, conversion, measurement, and follow-up.' : 'Useful strategies shaped around each trade’s urgency, sales cycle, seasonality, service area, and capacity.';
+	$preview_meta = $is_service ? 'Compare contractor marketing services for local search, websites, Google Ads and call tracking. Find the right starting point for your trade and budget.' : 'Explore contractor marketing strategies shaped around the customer journey and economics of each trade.';
+	$title = $is_service ? 'Contractor Marketing Services' : 'Industries We Help Grow';
+	$intro = $is_service ? 'Choose a starting point based on where you lose work. Do customers find you, reach the right person and get an estimate?' : 'Useful strategies shaped around each trade’s urgency, sales cycle, seasonality, service area, and capacity.';
 	get_header();
-	echo '<header class="page-hero"><div class="container"><nav class="breadcrumbs"><a href="/">Home</a> / <span>' . esc_html($title) . '</span></nav><p class="eyebrow">Explore</p><h1>' . esc_html($title) . '</h1><p class="lede">' . esc_html($intro) . '</p></div></header><section class="section"><div class="container archive-grid">';
+	echo '<header class="page-hero"><div class="container"><nav class="breadcrumbs"><a href="/">Home</a> / <span>' . esc_html($title) . '</span></nav><p class="eyebrow">Explore</p><h1>' . esc_html($title) . '</h1><p class="lede">' . esc_html($intro) . '</p></div></header>';
+	if ( $is_service ) {
+		echo '<section class="container entry-content"><h2>Which service should I start with?</h2><ul>';
+		echo '<li><strong>Few nearby searches reach you.</strong> Compare <a href="/services/local-seo/">local SEO</a> with <a href="/services/google-ads/">Google Ads</a> for the jobs you can take now.</li>';
+		echo '<li><strong>Visitors leave before making contact.</strong> Review your <a href="/services/conversion-optimization/">website conversion rate</a> before paying for more traffic.</li>';
+		echo '<li><strong>Calls come in but few jobs get booked.</strong> Match <a href="/services/call-tracking/">call records</a> to estimates and <a href="/services/crm-integration/">CRM follow-up</a>.</li></ul></section>';
+	}
+	echo '<section class="section"><div class="container archive-grid">';
 	foreach ($items as $slug => $item) { $url = '/' . ($is_service ? 'services' : 'industries') . '/' . $slug . '/'; echo '<a class="archive-card" href="' . esc_url($url) . '"><h2>' . esc_html($item['title']) . '</h2><p>' . esc_html($item['tagline']) . '</p><span class="card-link">Explore →</span></a>'; }
 	echo '</div></section>';
 	get_footer();
