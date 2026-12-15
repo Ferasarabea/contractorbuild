@@ -105,14 +105,14 @@ function cbg_industry_library() {
 		'solar-contractor-marketing' => array( 'Solar Contractor Marketing', 'Solar marketing requires education, qualification, finance clarity, long-cycle follow-up, and careful compliance.', array( 'Low-friction lead forms can create low-intent volume.', 'Home, roof, utility, and finance fit affect qualification.', 'Savings and incentive claims require substantiation.' ), array( 'Educational and qualification content', 'Consent-aware paid acquisition and nurture', 'Appointment, proposal, and sold-system reporting' ) ),
 	);
 	$descriptions = array(
-		'locksmith-marketing' => 'Locksmith marketing for local and mobile locksmiths: SEO, Google Ads, eligible Local Services Ads and call tracking. Request a free audit.',
+		'locksmith-marketing' => 'See how a locksmith marketing agency run by a shop owner reviews missed calls, dispatch coverage and booked jobs. Get a free review of your local SEO and ads.',
 		'roofing-marketing' => 'Roofing marketing agency for lead generation, Google Ads, eligible LSA and local SEO. Connect repair and replacement inquiries to estimates. Get a free audit.',
 		'hvac-marketing' => 'HVAC marketing agency for SEO, PPC and eligible Local Services Ads. Reach repair, replacement and maintenance customers. Get your free marketing audit.',
 		'plumber-marketing' => 'Plumbing marketing services for emergency calls, water heaters and planned jobs. Local SEO, PPC, eligible LSA and lead tracking. Request a free audit.',
 		'electrician-marketing' => 'Electrician marketing for electrical service and installation businesses. Build relevant search campaigns and track qualified inquiries.',
 		'general-contractor-marketing' => 'Want more remodeling or tenant build-out inquiries? Explore SEO, Google Ads and project portfolio strategies for general contractors across the U.S.',
 		'remodeling-marketing' => 'Remodeling marketing agency for kitchens, bathrooms and whole-home projects. SEO, Google Ads and portfolios built around consultation requests. Free audit.',
-		'garage-door-marketing' => 'Garage door marketing for repair and installation companies. Improve local SEO, Google Ads and qualified call tracking. Request a free audit.',
+		'garage-door-marketing' => 'See how Contractor Build tracks repair calls, installation estimates and sold jobs for garage door companies. Request a free SEO and PPC review.',
 		'landscaping-marketing' => 'Landscaping marketing for maintenance and design-build companies. Connect local SEO, advertising and quote requests to your service area.',
 		'painting-marketing' => 'Painting contractor marketing for residential and commercial projects. Improve search visibility, project proof and estimate requests.',
 		'pest-control-marketing' => 'Pest control marketing for urgent treatments and recurring plans. Build local search, Google Ads and lead follow-up around qualified customers.',
@@ -121,7 +121,7 @@ function cbg_industry_library() {
 		'concrete-marketing' => 'Concrete contractor marketing for driveways, patios, foundations and commercial work. Build SEO, Google Ads and qualified estimate requests.',
 		'flooring-marketing' => 'Flooring contractor marketing for installation and renovation businesses. Connect service pages, local search and in-home estimate requests.',
 		'fencing-marketing' => 'Fence company marketing for residential and commercial installation. Improve local search, project proof and qualified estimate requests.',
-		'pool-company-marketing' => 'Pool company marketing for builders, renovation and service businesses. Connect local SEO, Google Ads and qualified project inquiries.',
+		'pool-company-marketing' => 'Grow a weekly pool route or book more design consultations. See how we plan local SEO and Google Ads for pool builders, remodelers and service companies.',
 		'cleaning-company-marketing' => 'Cleaning company marketing for residential and commercial services. Build local search, quote requests and recurring customer acquisition.',
 		'solar-contractor-marketing' => 'Solar marketing agency connecting local SEO, Google Ads and website content to qualified consultations. Build a plan for your installation markets. Free audit.',
 	);
@@ -129,6 +129,9 @@ function cbg_industry_library() {
 	foreach ( $items as $slug => $item ) {
 		$out[ $slug ] = array( 'title' => $item[0], 'tagline' => $item[1], 'seo_title' => $item[0] . ' | Contractor Build', 'meta' => $descriptions[ $slug ] ?? $item[1], 'challenges' => $item[2], 'strategy' => $item[3] );
 	}
+	$out['garage-door-marketing']['seo_title'] = 'Garage Door Company Marketing | PPC, SEO & Repair Leads';
+	$out['pool-company-marketing']['seo_title'] = 'Pool Company Marketing | Pool Builders & Service Routes';
+	$out['locksmith-marketing']['seo_title'] = 'Locksmith Marketing Agency | Local SEO, Google Ads & Calls';
 	$out['moving-company-marketing']['seo_title'] = 'Moving Company Marketing Agency | SEO, Ads & Leads';
 	$out['roofing-marketing']['seo_title'] = 'Roofing Contractor Marketing | SEO, Ads & Roofing Leads';
 	$out['hvac-marketing']['seo_title'] = 'HVAC Marketing Agency | SEO, PPC & Lead Generation';
@@ -246,7 +249,7 @@ HTML;
 }
 
 function cbg_render_industry_content( $data ) {
-    $industry = array('Moving Company Marketing' => 'moving-company', 'Roofing Marketing' => 'roofing', 'Locksmith Marketing' => 'locksmith')[$data['title']] ?? '';
+    $industry = array('Moving Company Marketing' => 'moving-company', 'Roofing Marketing' => 'roofing')[$data['title']] ?? '';
     return cbg_industry_service_links($industry) . cbg_render_industry_content_body($data);
 }
 
@@ -276,6 +279,51 @@ function cbg_render_industry_content_body( $data ) {
 	if ( isset( $lead_topics[ $data['title'] ] ) ) {
 		list( $phrase, $copy ) = $lead_topics[ $data['title'] ];
 		$lead_section = '<h2>How to get ' . esc_html( $phrase ) . '</h2><p>' . esc_html( $copy ) . '</p>';
+	}
+	if ( 'Garage Door Company Marketing' === $data['title'] ) {
+		return $lead_section . <<<'HTML'
+<h2>PPC management for garage door companies</h2>
+<p>When a homeowner searches for “garage door won’t close” at 7 p.m., can someone answer and offer a visit? We check your actual dispatch hours against the hours your repair ads run. If the evening team only takes messages, the page should explain when the customer can expect a callback.</p>
+<h3>Which searches lead to the wrong calls?</h3>
+<p>We review search terms with the person who answers the phone. A residential installer may want “replace double garage door” but have no crew for a warehouse loading dock. For a company that also services commercial overhead doors, we route the warehouse inquiry to the commercial estimator and track it separately.</p>
+<h3>How much does a completed repair cost to acquire?</h3>
+<p>Suppose a repair campaign costs $600 and generates 20 calls. If 12 callers book and 10 jobs are completed, that’s $30 per call, $50 per booking and $60 per completed repair. Compare the $60 with what the shop keeps after parts, labor and travel. These figures illustrate the calculation.</p>
+<p>For installations, follow each estimate through the sale. An open quote can still become a job next month. Our <a href="/garage-door-ppc-repairs-vs-installations/">garage door PPC guide</a> shows how to compare repair calls with installation estimates.</p>
+<h2>Local SEO for garage door repair and installation</h2>
+<p>For a replacement project, we ask for an approved photo, the door style, the town and the reason the owner chose that model. A low-clearance garage, for example, gives a homeowner a useful reason to look at a similar installation and request a measurement.</p>
+<p><a href="/free-marketing-audit/">Request a garage door marketing audit</a> and tell us whether you want more repair visits or installation estimates.</p>
+HTML;
+	}
+	if ( 'Pool Company Marketing' === $data['title'] ) {
+		return $lead_section . <<<'HTML'
+<h2>Pool company marketing for weekly service routes</h2>
+<p>Say your Tuesday technician has two openings between existing stops. We start with the neighborhoods along that route. A new weekly account a few blocks away can be worth more to the business than a higher-priced account that adds an hour of driving.</p>
+<p>We use your <a href="/services/local-seo/">local SEO pages</a> to explain visit frequency, what the service includes and how you handle chemicals. A new customer can check coverage and request a recurring visit. We track how many inquiries become active accounts and how many are still on the route after 90 days.</p>
+<h2>Marketing for pool builders and renovation crews</h2>
+<p>A family comparing pool designs needs to know what can fit in their yard. We build project descriptions around details you can document, such as access for equipment, the pool footprint and the owner’s choice of finish. For renovations, a before-and-after pair can show which parts of the pool the crew kept and which it replaced.</p>
+<h3>What should a design consultation request include?</h3>
+<p>Ask for the project location, new build or remodel, preferred start season and an approximate budget range. Give the homeowner a way to say they’re still deciding. Track the consultation, site visit, proposal and signed contract together so a spring sale gets credited to the inquiry that started it.</p>
+<h3>What if the construction calendar is full?</h3>
+<p>Show the next realistic design window. If the service team still has room, give maintenance customers a separate booking option and measure the cost of adding a weekly account independently of construction leads.</p>
+<p><a href="/free-marketing-audit/">Request a pool marketing audit</a> with the neighborhoods or project types you want to add.</p>
+HTML;
+	}
+	if ( 'Locksmith Marketing' === $data['title'] ) {
+		return $lead_section . <<<'HTML'
+<h2>What our locksmith marketing agency checks first</h2>
+<p>Contractor Build’s founder co-owns TX Lock &amp; Key and Mi Lock Pros. When we review a call, we ask whether a technician who handles that job was available in the caller’s area.</p>
+<p>Consider three calls that arrive during the same shift. Each tells us something different about your marketing.</p>
+<ul>
+<li><strong>A vehicle lockout outside your dispatch area.</strong> Compare the caller’s location with the towns listed on your <a href="/locksmith-seo/">local locksmith service pages</a> and the areas covered by your ads.</li>
+<li><strong>A replacement key request your shop cannot take.</strong> Check whether your <a href="/locksmith-website-design/">locksmith website</a> promises broader vehicle coverage than the team offers. We review the wording alongside the search terms in your <a href="/google-ads-for-locksmiths/">locksmith PPC campaigns</a>.</li>
+<li><strong>A property manager asking for a quote.</strong> Route the request to the person who schedules commercial work. Our <a href="/locksmith-content-for-property-managers/">property manager rekey guide</a> covers what to include on the website before the first call.</li>
+</ul>
+<h2>How we measure locksmith advertising results</h2>
+<p>We compare <a href="/local-services-ads-for-locksmiths/">Local Services Ads inquiries</a> with dispatch records. If the same customer calls twice for an arrival update, those callbacks belong to the original job. We review missed calls separately so the team can see when phone coverage needs attention.</p>
+<h3>What do the reported numbers mean?</h3>
+<p><a href="/results/#tx-lock-key">TX Lock &amp; Key recorded 289 Local Services Ads leads</a> from November 2 through December 1, 2026. <a href="/results/#indy-lock-keys">Indy Lock &amp; Keys recorded 345</a> from November 3 through December 2, 2026. Both counts include every charge status. <a href="/results/#mi-lock-pros">Mi Lock Pros reported over 400 calls</a> in a separate 30-day period. Those figures measure inquiries. Completed jobs require a separate check against dispatch records.</p>
+<p><a href="/free-marketing-audit/">Request a locksmith marketing audit</a> and tell us your coverage area, dispatch hours and the kind of work you want to book.</p>
+HTML;
 	}
 	if ( 'General Contractor Marketing' === $data['title'] ) {
 		return $lead_section . <<<'HTML'
@@ -429,14 +477,12 @@ HTML;
 	$html .= '<h2>Recommended marketing system</h2>' . cbg_html_list( $data['strategy'] );
 	$html .= '<h2>Website, search, and paid-media priorities</h2><p>We connect useful service content, legitimate local relevance, campaign-specific conversion paths, call and form attribution, and timely follow-up. Channel investment is adjusted using qualified opportunities and operational capacity—not rankings or clicks in isolation.</p>';
 	$delivery = array(
-		'Locksmith Marketing' => 'Lockouts, car keys and rekeys.',
 		'Roofing Marketing' => 'Roof repairs, replacements and inspections.',
 		'HVAC Marketing' => 'AC repairs, replacements and maintenance.',
 		'Plumber Marketing' => 'Emergency plumbing, water heaters and repiping.',
 		'Electrician Marketing' => 'Panels, EV chargers and electrical repairs.',
 		'General Contractor Marketing' => 'Remodels, additions and commercial build-outs.',
 		'Remodeling Marketing' => 'Kitchen, bath and whole-home projects.',
-		'Garage Door Company Marketing' => 'Door repairs, openers and new installations.',
 		'Landscaping Marketing' => 'Maintenance routes and landscape design projects.',
 		'Painting Contractor Marketing' => 'Interior, exterior and cabinet painting.',
 		'Pest Control Marketing' => 'Pest treatments and recurring service plans.',
@@ -445,7 +491,6 @@ HTML;
 		'Concrete Contractor Marketing' => 'Driveways, patios and commercial concrete.',
 		'Flooring Contractor Marketing' => 'Floor installation, materials and measurement visits.',
 		'Fencing Company Marketing' => 'Wood, vinyl and commercial fence installation.',
-		'Pool Company Marketing' => 'Pool construction, renovation and recurring service.',
 		'Cleaning Company Marketing' => 'Recurring cleaning, move-outs and commercial work.',
 		'Solar Contractor Marketing' => 'Solar consultations, site surveys and installations.',
 	);
@@ -454,12 +499,6 @@ HTML;
 	}
 	$html .= '<h2>How we measure progress</h2><p>Reporting can connect source and landing page to qualified calls, forms, booked appointments, estimates, and sold work when the underlying systems make those outcomes available. We do not invent benchmarks or guarantee lead volume.</p>';
 	$html .= '<h2>Frequently asked questions</h2><h3>Which channel should we start with?</h3><p>The answer depends on existing demand, competitive results, capacity, sales cycle, and measurement readiness. The audit identifies the largest practical constraint before recommending a channel.</p><h3>Do you create city pages?</h3><p>Only where a page has a legitimate audience and can provide unique local value. We do not publish thin city-name variants.</p><p><a href="' . esc_url( home_url( '/free-marketing-audit/' ) ) . '">Get an industry-specific marketing audit</a> or explore <a href="' . esc_url( home_url( '/services/' ) ) . '">all growth services</a>.</p>';
-	if ( 'Locksmith Marketing' === $data['title'] ) {
-		$html .= '<h2>Locksmith marketing results from the field</h2><p><a href="/results/#indy-lock-keys">Indy Lock &amp; Keys recorded 345 Local Services Ads leads</a> in 30 days, including vehicle lockouts and key requests. <a href="/results/#tx-lock-key">TX Lock &amp; Key recorded 289 leads</a> in its own 30-day LSA report. Both dashboards included all charge statuses.</p><p><a href="/results/#mi-lock-pros">Mi Lock Pros reported more than 400 calls</a> in a separate 30-day period. To evaluate your own marketing, match inquiries to the jobs your dispatchers actually book. <a href="/free-marketing-audit/">Request a locksmith marketing audit</a> and tell us which services and areas you want to grow.</p>';
-	}
-	if ( 'Garage Door Company Marketing' === $data['title'] ) {
-		$html .= '<p><a href="/garage-door-ppc-repairs-vs-installations/">Compare repair calls and installation estimates</a> before setting your garage door advertising budget.</p>';
-	}
 	if ( 'Restoration Company Marketing' === $data['title'] ) {
 		$html .= '<p><a href="/restoration-company-content-marketing-plan/">Build a restoration content marketing plan</a> with a four-week calendar for dispatch and estimating.</p>';
 	}
