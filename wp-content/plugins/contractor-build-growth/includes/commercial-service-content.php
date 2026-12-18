@@ -4,37 +4,92 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 function cbg_commercial_service_content( $title ) {
 	$sections = array(
-		'Contractor Call Tracking' => <<<'HTML'
-<h2>Call tracking setup and management for contractors</h2>
-<p>Contractor Build helps connect your marketing sources, phone routing and job records. This is an implementation service: we review the software you already use, identify missing connections and agree on the setup before changing any numbers.</p>
-<h3>How can call tracking and CRM records work together for contractors?</h3>
-<p>Connect each new inquiry to a CRM lead ID, retain its original source and update that same record when an estimate or job is booked. A repeat call should add activity to the existing inquiry rather than create another acquired customer.</p>
-<ul><li><strong>At the first inquiry:</strong> capture the available source, campaign, landing page, service requested and lead ID. Keep unknown sources labeled unknown.</li><li><strong>At dispatch:</strong> record whether the customer is in your service area, whether someone answered, and the outcome.</li><li><strong>At booking:</strong> attach the work order to the lead. Keep booked, canceled, completed and paid statuses separate.</li></ul>
-<p>For example, a furnace-repair prospect calls twice and later pays one invoice. The report should show two calls, one customer inquiry and one paid job. Our <a href="/services/crm-integration/">contractor CRM integration service</a> covers field mapping and supported connections.</p>
-<h3>What does the setup need, and what affects cost?</h3>
-<p>Start with your current phone provider, website, tracking software, CRM and dispatch hours. The scope depends on the number of channels and locations, call volume, forwarding rules and available integrations. Software subscriptions, numbers and usage can be separate costs; we identify them alongside implementation and ongoing review before you approve the work.</p>
-<h3>Phone clicks, answered calls and booked jobs are different</h3>
-<p>A click on a phone link does not prove that a conversation happened. A connected call does not prove a sale. We reconcile call records with dispatch outcomes and keep those metrics separate. Google documents distinct <a href="https://support.google.com/google-ads/answer/6095882?hl=en">phone conversion measurement options</a>; the appropriate setup depends on the account and call source.</p>
-<p><a href="/free-marketing-audit/">Request a call tracking audit</a> and include your phone provider and CRM. We will identify what can be measured with your existing systems.</p>
+		'Call Tracking for Contractors' => <<<'HTML'
+<h2>Which calls turned into jobs?</h2>
+<p>Suppose two campaigns each cost $600. The first gets twice as many calls. Which one deserves a closer look? Match the calls to your job calendar and the answer changes.</p>
+<div class="article-table-wrap" role="region" aria-label="Sample call report" tabindex="0">
+<table class="service-comparison">
+<caption>Illustrative call report for one plumbing crew</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">Drain cleaning</th><th scope="col">Water heaters</th></tr></thead>
+<tbody>
+<tr><th scope="row">Incoming calls</th><td>20</td><td>10</td></tr>
+<tr><th scope="row">New, qualified inquiries</th><td>12</td><td>8</td></tr>
+<tr><th scope="row">Jobs booked</th><td>4</td><td>6</td></tr>
+<tr><th scope="row">Ad cost per call</th><td>$30</td><td>$60</td></tr>
+<tr><th scope="row">Ad cost per booked job</th><td>$150</td><td>$100</td></tr>
+</tbody></table></div>
+<p>The water heater calls cost twice as much, yet each booking costs $50 less. Before changing either budget, check why eight qualified drain inquiries went unbooked. Then compare cancellations, completed work and the margin each job left.</p>
+<p><a href="/free-marketing-audit/">Request a free call tracking review</a>. Tell us which phone system and scheduling software you use. Leave customer details out.</p>
+<h2>How we set up contractor call tracking</h2>
+<ul>
+<li><strong>Map each number.</strong> We list where customers find it, who controls it and which phone should ring during and after business hours. We keep your main number consistent on public listings.</li>
+<li><strong>Separate lead sources.</strong> A dedicated forwarding number can identify a mailer. For website visitors, dynamic number insertion can show a different number based on the traffic source. We test both the visible number and the link a mobile visitor taps.</li>
+<li><strong>Test a missed call.</strong> We check who receives the alert, how a dispatcher returns the call and whether that callback still shows the original source in your <a href="/services/analytics-tracking/">lead report</a>.</li>
+</ul>
+<h2>How do call tracking and CRM records work together?</h2>
+<p>A homeowner calls from a <a href="/services/google-ads/">Google Ads campaign</a> about a slow drain. The dispatcher creates a lead, marks the service and ZIP code, and attaches the booking. When the customer calls back for an arrival time, the dispatcher adds a note to that job. A separate request for a different property gets its own work order.</p>
+<p>We check that your <a href="/services/crm-integration/">CRM integration</a> keeps the first source through rescheduling, cancellation and payment. A phone tap, an answered call and a paid job each have their own count. <a href="/repeat-calls-contractor-leads/">Check repeat callers against the dispatch log</a> before you calculate <a href="/cost-per-booked-job-for-contractors/">cost per booked job</a>.</p>
+<h2>Choosing call tracking software</h2>
+<p>Ask the provider to show you one missed call, a callback and a booking in the same record. Check which event gets sent to your ad account. Google explains the <a href="https://support.google.com/google-ads/answer/6095882?hl=en">options for measuring phone conversions</a>.</p>
+<h3>Can I keep my current number?</h3>
+<p>Ask the number provider who owns it and whether it can transfer. Test forwarding before you retire any number printed on trucks or yard signs. Use our <a href="/contractor-call-tracking-number-handoff/">number handoff checklist</a> when changing agencies.</p>
+<h3>What affects the price?</h3>
+<p>Ask for setup and ongoing management costs separately. Check how many numbers, minutes, locations and CRM connections the software quote covers. We review your current tools first and identify any gaps before you change providers.</p>
+<p>For a real example of the difference between call volume and booking data, <a href="/results/#mi-lock-pros">see the figures Mi Lock Pros reported</a>.</p>
 HTML,
 		'Contractor Landing Page Design' => <<<'HTML'
-<h2>What our contractor landing page service delivers</h2>
-<p>We scope one page around one service, audience and next step. That includes the message, mobile layout, customer proof you can substantiate, call or estimate path, and measurement needed to review lead quality.</p>
-<ol><li><strong>Brief:</strong> agree on the job type, coverage, offer, traffic source and person who handles inquiries.</li><li><strong>Copy and layout:</strong> explain the service, answer buying questions and place relevant project evidence beside the inquiry path.</li><li><strong>Build and connect:</strong> implement the agreed page, connect the existing form destination and preserve campaign attribution where available.</li><li><strong>Launch checks:</strong> check the mobile page, phone destination, required fields, success and error messages, and receipt of a controlled inquiry.</li></ol>
-<h3>Landing page SEO for contractors</h3>
-<p>For organic search, improve the existing service page when it already answers the same customer question. Give it a descriptive title, a clear main heading, useful service detail and links from related pages. A separate paid-campaign page needs a deliberate indexing and canonical decision; publishing another near-copy is not an SEO strategy.</p>
-<p>Keep the <a href="/services/contractor-seo/">SEO service-page plan</a> and <a href="/services/google-ads/">Google Ads campaign destinations</a> aligned. For a page that already receives traffic, our <a href="/services/conversion-optimization/">contractor landing page optimization work</a> starts with the existing calls and forms.</p>
-<h3>What to send for a landing page quote</h3>
-<p>Send the current URL, service area, target job, approved project photos and where inquiries should go. We confirm the platform, copy, integrations, revisions and any ongoing charges in the scope. <a href="/free-marketing-audit/">Request a landing page review</a> to identify whether an existing page can do the job.</p>
+<h2>What our contractor landing page services include</h2>
+<p>Send us the ad, the area you cover and the job you want to book. We write the copy, build the mobile layout, connect the phone or estimate form and check that a test inquiry reaches the person responsible for it.</p>
+<p><a href="/free-marketing-audit/">Get a free review of your landing page</a>. Include the page address and the service your ad promises.</p>
+<h2>Two contractor landing page examples</h2>
+<p>Here’s how the first screen changes when the homeowner needs a crew today versus a design consultation next month. These are sample layouts for two different businesses.</p>
+<div class="article-table-wrap" role="region" aria-label="Landing page examples by job type" tabindex="0">
+<table class="service-comparison">
+<thead><tr><th scope="col">Page element</th><th scope="col">Urgent plumbing</th><th scope="col">Kitchen remodeling</th></tr></thead>
+<tbody>
+<tr><th scope="row">Ad promise</th><td>Repair a leaking pipe</td><td>Plan a kitchen remodel</td></tr>
+<tr><th scope="row">Headline</th><td>Leaking pipe? Call to check crew availability.</td><td>Get a kitchen estimate based on your layout.</td></tr>
+<tr><th scope="row">First detail</th><td>Towns covered and staffed dispatch hours</td><td>A finished kitchen with the scope of work and materials</td></tr>
+<tr><th scope="row">Button</th><td>Call for leak repair</td><td>Request a kitchen consultation</td></tr>
+<tr><th scope="row">Booking check</th><td>Did dispatch assign a crew?</td><td>Did the estimator schedule a visit?</td></tr>
+</tbody></table></div>
+<h3>What happens after the customer taps?</h3>
+<p>For the plumber, we test the number on a phone and check what callers hear after hours. For the remodeler, the form asks for a ZIP code, the project scope and a way to reply. Plans and photos can wait. The confirmation tells the homeowner who will follow up and whether a visit is still pending.</p>
+<h2>Do you need a new page for every ad?</h2>
+<p>Two ads for the same repair in the same service area can share a page. A replacement estimate and an urgent repair usually need different information and a different next step. We review your <a href="/services/google-ads/">Google Ads destinations</a> before proposing another build.</p>
+<h3>How does landing page SEO work for contractors?</h3>
+<p>If an existing service page already ranks for the right searches, start there. Keep its address and useful content. A campaign page with a temporary offer may have a different purpose. Decide which page should appear in search and link to it from related service pages. Our <a href="/services/contractor-seo/">contractor SEO work</a> includes mapping those searches to existing pages.</p>
+<h2>What to check before you approve a quote</h2>
+<p>Ask who writes the copy, who supplies approved job photos, where the page will live and who can edit it later. Confirm that the price covers mobile testing, form delivery and tracking a call or estimate back to its campaign. <a href="/compare-contractor-landing-page-quotes/">Compare two bids for the same page</a> using the same requirements.</p>
+<p>Before launch, submit a test request with a missing field, correct it and confirm that only one lead arrives. Use the <a href="/contractor-landing-page-launch-checklist/">launch checklist</a> to check call routing and <a href="/services/analytics-tracking/">conversion tracking</a>. If the page already brings visits, start with <a href="/services/conversion-optimization/">landing page optimization</a> to see where customers leave.</p>
 HTML,
 		'Contractor Website Conversion Optimization' => <<<'HTML'
-<h2>Choose the fix that matches the drop-off</h2>
-<ul><li><strong>Visits but few inquiries:</strong> check whether visitors want the service you offer, can confirm coverage, and can find the call or estimate action.</li><li><strong>Form starts but no accepted requests:</strong> inspect required fields, mobile errors, submission responses and delivery to the right inbox.</li><li><strong>Phone taps but few conversations:</strong> check routing, answer rate and after-hours handling before changing the headline.</li><li><strong>Inquiries but few booked estimates:</strong> review service fit and follow-up with the office. More traffic alone will not fix an unanswered inquiry.</li></ul>
-<h3>What you receive from a conversion review</h3>
-<p>We identify the affected URL and device, document the broken or unclear step, and prioritize changes by the inquiries they could recover. The agreed scope can cover copy, form usability, mobile calls and measurement. A full redesign is a separate decision.</p>
-<h3>How to measure contractor landing page optimization</h3>
-<p>Use accepted, qualified inquiries divided by relevant landing-page visits. For example, 12 qualified requests from 600 visits is 2%; this is an illustration, not a client result or industry benchmark. Compare the same channel, service and device mix, then check how many inquiries become estimates and paying customers. Small samples can move sharply from a single inquiry.</p>
-<p>Use <a href="/services/call-tracking/">call tracking linked to booked jobs</a> to distinguish phone activity from customers. If you need a new campaign destination, see our <a href="/services/landing-page-design/">contractor landing page design service</a>. <a href="/free-marketing-audit/">Send us the page that gets visits but too few inquiries</a>.</p>
+<h2>Where are you losing estimate requests?</h2>
+<p>Pick one service page and follow a homeowner from the first tap to the appointment on your calendar. We compare the website, phone log and office records to find the first step that fails. That tells us what to fix first.</p>
+<p><a href="/free-marketing-audit/">Get a free website conversion audit</a>. Send the page address and tell us which jobs you expected it to generate. Keep customer information private.</p>
+<div class="article-table-wrap" role="region" aria-label="Conversion troubleshooting by symptom" tabindex="0">
+<table class="service-comparison">
+<thead><tr><th scope="col">What you see</th><th scope="col">What to test first</th></tr></thead>
+<tbody>
+<tr><th scope="row">Visits but few calls</th><td>On a phone, check whether visitors can see the service, coverage area and next available way to reach you before scrolling.</td></tr>
+<tr><th scope="row">Phone taps but few conversations</th><td>Call through the page during and after office hours. Compare the number dialed with the dispatcher’s received and missed calls.</td></tr>
+<tr><th scope="row">Forms started but rarely finished</th><td>Try submitting without a photo. Check whether the error is visible and the form keeps the details already entered.</td></tr>
+<tr><th scope="row">Success messages but no leads</th><td>Trace a test submission to the inbox and CRM. Check delivery errors and who gets the alert.</td></tr>
+<tr><th scope="row">Leads but few appointments</th><td>Review the requested work, ZIP code and time to first reply with the estimator. Mark why each job was declined.</td></tr>
+</tbody></table></div>
+<h2>How to improve a plumbing website’s conversion rate</h2>
+<p>Imagine a customer with a leaking pipe trying to upload photos before reaching dispatch. Test a direct call button beside your staffed hours. Someone planning a water heater replacement can use a short estimate form with the ZIP code, job type and contact details. Let the estimator request equipment photos later.</p>
+<p>Track dispatched repairs and scheduled estimates separately. A week with more emergencies can change the overall booking rate even if neither page improved. See how we approach <a href="/industries/plumber-marketing/">plumbing marketing</a> and <a href="/moving-company-quote-form-fields/">quote forms for planned moves</a>.</p>
+<h2>Did a shorter form actually help?</h2>
+<p>Consider two illustrative periods with 200 comparable mobile visits each. The original form brings 16 requests and eight booked estimates. The shorter form brings 24 requests and six booked estimates.</p>
+<ul>
+<li><strong>Form submission rate</strong> rises from 8% to 12%.</li>
+<li><strong>Booked estimates per visit</strong> fall from 4% to 3%.</li>
+</ul>
+<p>Check which requests the office turned down. If the shorter form removed the ZIP code and brought in out-of-area jobs, restore that field and keep the photo optional. Repeat the test with similar traffic before picking a winner. A difference of two bookings is too small to establish a trend.</p>
+<h2>What you get from our conversion review</h2>
+<p>We identify the page and device, document what went wrong, and recommend a change with a way to check it. We use <a href="/services/call-tracking/">answered call records</a> and <a href="/services/analytics-tracking/">confirmed form submissions</a> to check inquiry counts against the office log. We count a call and a form about the same job once when measuring qualified inquiries.</p>
+<p>When the ad promises a different service from the one on the page, compare <a href="/services/landing-page-design/">two contractor landing page layouts</a> before commissioning a redesign.</p>
 HTML,
 		'Contractor SEO Services' => <<<'HTML'
 <h2>Which SEO service does your contracting business need?</h2>
