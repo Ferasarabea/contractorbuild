@@ -141,11 +141,31 @@ HTML,
 <p><a href="/free-marketing-audit/">Ask us to review one service in one town</a>. Include the job type, the area you cover and the page a customer should reach.</p>
 HTML,
 		'Service Area SEO' => <<<'HTML'
-<h2>When a separate service-area page is useful</h2>
-<p>Create a coverage page when it answers real local questions: which jobs you take, where crews travel, how scheduling works and which completed projects demonstrate that experience. If changing a city name is the only difference, improve a shared coverage page instead.</p>
-<h3>Keep service and geographic intent distinct</h3>
-<p>A service page explains the work. A location page explains where and how you provide it. Link between them with descriptive anchors and give each unique, useful content. Broader technical and content planning belongs in <a href="/services/contractor-seo/">contractor SEO services</a>; profile accuracy and Maps belong in <a href="/services/local-seo/">local SEO for contractors</a>.</p>
-<p><a href="/free-marketing-audit/">Ask us to review your service-area pages</a> and include the markets your crews actually serve.</p>
+<h2>Where can a customer actually book your crew?</h2>
+<p>Which towns need their own page, and which can share one? Contractor Build compares the towns on your website with the jobs your crews accept, then matches each service and location to a page. You get a list of pages to keep, improve or combine, with a reason for each decision.</p>
+<p><a href="/free-marketing-audit/">Request a service area review</a>. Send your website, two towns you cover and a job type that changes with travel distance. Leave customer addresses out.</p>
+<h2>One route, two towns and three different answers</h2>
+<p>Suppose a fence company installs new fences across two neighboring towns. Its repair crew takes small jobs in the first town every weekday and visits the second only on Thursdays. Here is how we would handle the website.</p>
+<div class="article-table-wrap" role="region" aria-label="Example fence service coverage" tabindex="0">
+<table class="service-comparison"><caption>Example of a service area plan for a fence installer</caption>
+<thead><tr><th scope="col" style="width: 38%">Customer question</th><th scope="col">Where to answer it</th></tr></thead>
+<tbody>
+<tr><th scope="row">Do you install wood fences in both towns?</th><td><strong>Installation page.</strong> List both towns on one page. Include material options and how to arrange a measurement.</td></tr>
+<tr><th scope="row">Can you fix my gate in the second town today?</th><td><strong>Gate repair page.</strong> Show Thursday coverage beside the booking link so customers can ask about the next opening.</td></tr>
+<tr><th scope="row">How do you keep a shared lane open during the work?</th><td><strong>Project page.</strong> With the customer’s permission, show how the crew kept the lane open on a past job. Link to the gate installation page.</td></tr>
+</tbody></table></div>
+<p>In this example the scheduling difference takes one sentence. A second copy of the installation page would leave the gate repair question unanswered.</p>
+<h2>What happens to your existing location pages?</h2>
+<ol>
+<li><strong>List the existing pages.</strong> We group pages by crew, service and area. For each one we record the searches, internal links and inquiries it already earns.</li>
+<li><strong>Find overlap.</strong> If a county page and a town page appear for the same phrase, we look at what each visitor needs. A county coverage directory and a town page with a different booking process can both be useful.</li>
+<li><strong>Choose the destination.</strong> For equivalent pages, we recommend the stronger URL, identify useful details to preserve and map old links to that destination. We check existing traffic and referrals before recommending any redirect.</li>
+<li><strong>Test the booking path.</strong> We check that customers can get from a project or coverage page to the right service and request an estimate. We also review how the form captures the job type and service area for dispatch.</li>
+</ol>
+<h2>How do we decide which market deserves more attention?</h2>
+<p>Compare eligible inquiries, completed work and travel time for the same service over the same dates. Suppose ten people ask for gate repairs and only one books. If the other nine needed a visit before Thursday, make the repair schedule easier to find. If they all asked for a service you don’t offer, clarify the scope of work. See <a href="/service-area-pages-for-contractors/">how to compare two towns using travel costs and completed jobs</a> or explore <a href="/contractor-marketing-by-city/">examples of marketing by city</a>.</p>
+<h2>Which service fits the problem?</h2>
+<p>For incorrect hours or contact details, start with <a href="/services/google-business-profile/">Google Business Profile management</a>. For visibility on Google Maps, see <a href="/services/local-seo/">local SEO for contractors</a>. If key services across the website have lost search traffic, start with <a href="/services/contractor-seo/">contractor SEO services</a>. For location pages, our <a href="/services/keyword-research/">keyword research</a> checks how customers actually describe each service and area before we recommend a new URL.</p>
 HTML,
 	);
 	return $sections[ $title ] ?? '';
