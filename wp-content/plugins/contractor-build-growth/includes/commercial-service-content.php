@@ -99,11 +99,46 @@ HTML,
 <p>Our <a href="/industries/general-contractor-marketing/">general contractor marketing approach</a> connects that search work to project qualification. <a href="/free-marketing-audit/">Request an SEO audit</a> with your website and the jobs you want to win.</p>
 HTML,
 		'Local SEO for Contractors' => <<<'HTML'
-<h2>Local SEO scope: your listing, local pages and inquiries</h2>
-<p>Choose local SEO when customers cannot clearly find your business, confirm your service area or reach the right team from local search. We review the relationship between your Business Profile, contact details, reviews and relevant website pages.</p>
-<p>For sitewide indexing and service-content work, use our <a href="/services/contractor-seo/">contractor SEO services</a>. For distinct coverage pages, use <a href="/services/service-area-seo/">service-area SEO</a>. These services can work together, but each should address a specific problem rather than produce competing copies of the same page.</p>
-<h3>What we need to evaluate your local visibility</h3>
-<p>Share the profile URL, website, services, staffed hours and areas your team can realistically cover. We compare the customer-facing information and identify which listing or page needs attention first. <a href="/free-marketing-audit/">Request your local marketing audit</a>.</p>
+<h2>Which local searches lead to jobs your crew can take?</h2>
+<p>A homeowner five miles away needs a garage door spring replaced today. Another, 35 miles away, wants a quote for two new doors. You might take both jobs but turn down a same-day repair at the second address. A list of cities alone gives neither homeowner enough information to decide whether to call.</p>
+<p>Contractor Build checks where each search leads, what the customer sees about availability and what happens when they call. <a href="/free-marketing-audit/">Request a free local SEO audit</a> with your website, business name and the work you want to book in one market. Leave out customer details.</p>
+
+<h2>Google Maps and local search results need different checks</h2>
+<p>On Maps, we check whether your Google Business Profile accurately describes your business and connects callers to the right team. In organic search, we use Search Console to find which page appears for a specific job and town. A strong position for your company name can hide poor visibility for the work you sell.</p>
+<div class="article-table-wrap" role="region" aria-label="Local search diagnostic guide" tabindex="0">
+<table class="service-comparison">
+<caption>Where to look first when local inquiries slow down</caption>
+<thead><tr><th scope="col">What you see</th><th scope="col">What we check</th><th scope="col">First action</th></tr></thead>
+<tbody>
+<tr><th scope="row">Maps shows the wrong hours</th><td>Compare the profile, website and after-hours greeting.</td><td>Correct conflicting hours and explain when a dispatcher can schedule a visit.</td></tr>
+<tr><th scope="row">A repair search leads to the homepage</th><td>Filter the search in Search Console and open the Pages tab.</td><td>Link the repair page from a relevant project and describe the repairs you handle there.</td></tr>
+<tr><th scope="row">Calls come from too far away</th><td>Compare the requested work and ZIP code with the routes your crew runs.</td><td>Show separate coverage for urgent repairs and scheduled installations beside the call button.</td></tr>
+<tr><th scope="row">Call clicks rise but bookings fall</th><td>Compare answered calls, repeat callers and reasons for declining work.</td><td>Test the number on a phone and check missed calls by shift before changing the page.</td></tr>
+</tbody></table></div>
+
+<h2>What our local SEO service includes</h2>
+<ul>
+<li><strong>A listing review.</strong> We check your business category, services, hours, phone number and website link against the way you operate. We flag duplicate listings and outdated contact details. See what we check during <a href="/services/google-business-profile/">Google Business Profile optimization</a>.</li>
+<li><strong>A plan for each priority service.</strong> We match a customer search to one useful destination. For a general contractor, a kitchen addition page could show a permitted project photo, the scope of structural work and how to arrange a site visit. A photo caption should explain the work without revealing the homeowner’s address.</li>
+<li><strong>A review process.</strong> We help you ask customers for honest feedback after the job, using the same invitation regardless of how satisfied they seem. Repeated questions in reviews can point to details your website needs to explain.</li>
+<li><strong>A market report.</strong> We separate profile interactions, organic website visits and actual inquiries. Where your records allow, we compare qualified calls and booked work by service and area. We flag missing information so you can see what the numbers support.</li>
+</ul>
+
+<h2>Example of a local lead review</h2>
+<p>Suppose a garage door shop receives 20 calls in a week. Four are follow-ups on existing work. Of the 16 new inquiries, six are urgent repairs beyond the crew’s dispatch area. The shop books seven of the ten jobs it could take.</p>
+<p>That works out to seven bookings from 16 new inquiries (44% rounded) and seven from ten eligible inquiries (70%). The first thing to investigate is why six callers expected same-day service so far away. The other three eligible inquiries need a different check, such as whether a technician was available. These numbers illustrate the calculation.</p>
+<p>Google counts <a href="https://support.google.com/business/answer/9918094?hl=en">profile call button clicks</a>. To measure answered calls and bookings, compare your <a href="/services/call-tracking/">call records</a> with your schedule. Use <a href="/contractor-marketing-budget/">job margins and booking rates</a> to decide what you can afford to spend in each area.</p>
+
+<h2>Questions contractors ask about local SEO</h2>
+<h3>Will adding more towns to my profile make me rank there?</h3>
+<p>Adding a town describes where you work. Google also considers <a href="https://support.google.com/business/answer/7091?hl=en">relevance, distance and popularity</a>. Test the searches that matter in each town and compare them with your actual inquiries. A search from your office only shows what a customer near that location might see.</p>
+<h3>Can I show up on Maps if I work from home?</h3>
+<p>If you travel to customers and do not receive them at your home, use a service-area profile and hide the residential address. See <a href="/contractor-google-business-profile-home-address/">how to handle a home office, warehouse or showroom</a> and <a href="https://support.google.com/business/answer/9157481?hl=en">Google’s service-area guidance</a>.</p>
+<h3>Do I need a page for every town?</h3>
+<p>Start with the service page. If two towns share the same scheduling, coverage and customer questions, one page may answer both. Use our <a href="/service-area-pages-for-contractors/">two-town comparison</a> to decide whether a separate page would help. We handle distinct market pages through <a href="/services/service-area-seo/">service-area SEO</a> and broader website issues through <a href="/services/contractor-seo/">contractor SEO services</a>.</p>
+<h3>How does this change by trade?</h3>
+<p>A roofer can show where a crew inspected storm damage, a mover can explain pickup boundaries, and a locksmith can show which mobile services are available after hours. See the plans for <a href="/roofing-seo/">roofing SEO</a>, <a href="/moving-company-seo/">moving company SEO</a> and <a href="/locksmith-seo/">locksmith SEO</a>.</p>
+<p><a href="/free-marketing-audit/">Ask us to review one service in one town</a>. Include the job type, the area you cover and the page a customer should reach.</p>
 HTML,
 		'Service Area SEO' => <<<'HTML'
 <h2>When a separate service-area page is useful</h2>
