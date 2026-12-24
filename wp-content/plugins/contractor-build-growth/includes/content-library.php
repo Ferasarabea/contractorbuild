@@ -74,7 +74,7 @@ function cbg_service_library() {
 			'Contractor Website Conversion Optimization | Free Audit',
 			'Find out why contractor website visits fall short of booked estimates. Check mobile calls, form delivery and lead quality with a free conversion audit.'
 		),
-		'service-area-seo' => cbg_service( 'Service Area SEO', 'Build legitimate local relevance without thin city-swapped pages.', 'Service Area SEO for Contractors | Contractor Build', 'Research-led service-area SEO with useful local pages, internal links, proof, structured data, and performance measurement.', array( 'City pages repeat the same copy.', 'Coverage claims exceed the real operating area.', 'Local pages lack projects, logistics, or service detail.' ), array( 'Market prioritization', 'Unique local intent and competitor research', 'Useful location-page planning', 'Local proof, links, and measurement' ), 'We rank markets by operational value, require unique evidence and customer utility, publish selectively, and improve or remove pages that do not deserve indexation.', 'A roofing market page can discuss local roof stock and storm patterns only when supported by real experience—not automated city insertion.', array( 'local-seo', 'keyword-research', 'contractor-seo' ) ),
+		'service-area-seo' => cbg_custom_service( 'Service Area SEO', 'Build legitimate local relevance without thin city-swapped pages.', 'Service Area SEO for Contractors | Contractor Build', 'Decide which towns need separate pages. Review existing coverage, crew schedules and local search demand with our service area SEO team.' ),
 		'crm-integration' => cbg_service( 'Contractor CRM Integration', 'Carry source and customer context from first inquiry through the sales pipeline.', 'CRM Integration for Contractors | Calls, Forms & Job Tracking', 'Connect contractor forms, calls, ads, routing, pipeline stages, and revenue outcomes without losing attribution.', array( 'Leads are retyped between systems.', 'Source data disappears after assignment.', 'Pipeline stages do not reflect the real sales process.' ), array( 'System and field mapping', 'Form, call, and webhook connections', 'Routing and duplicate controls', 'Pipeline and outcome reporting' ), 'We document systems and owners, map minimum necessary data, build and test integrations, handle failures, and train staff on the resulting workflow.', 'A lead can retain campaign, service, landing page, and call recording reference while moving from new inquiry to estimate and won or lost.', array( 'marketing-automation', 'analytics-tracking', 'email-sms-follow-up' ) ),
 		'call-tracking' => cbg_custom_service(
 			'Call Tracking for Contractors',
@@ -203,12 +203,6 @@ function cbg_render_service_content( $data ) {
 			'question' => 'What should I check if Maps calls fall?',
 			'answer' => 'Compare profile calls and website visits for the same weekdays. Check where the website link lands, test the public number and look at changes in the services customers searched for. Our <a href="/services/local-seo/">local SEO review</a> also covers the pages that appear below the map.',
 		),
-		'Service Area SEO' => array(
-			'heading' => 'Regional SEO for contractors serving multiple towns',
-			'intro' => 'We group towns by the crews that serve them and compare requests with completed work. If two towns share the same crew, service limits and project examples, a single regional page can answer both sets of questions.',
-			'question' => 'When should a town have its own page?',
-			'answer' => 'Look for a difference a customer cares about, such as a separate installation team, a documented local project or a different booking window. Our <a href="/contractor-marketing-by-city/">city examples</a> show how the work changes by market.',
-		),
 		'Google Local Services Ads' => array(
 			'question' => 'Can a home builder or concrete contractor use Local Services Ads?',
 			'answer' => 'Check the exact service category and location before planning a campaign. A request for a cracked walkway and an invitation to bid on a new subdivision need different estimating teams. If the available category misses the work you want, compare <a href="/services/google-ads/">Google Search campaigns</a> for those project terms.',
@@ -234,9 +228,6 @@ function cbg_render_service_content( $data ) {
 	$html .= cbg_html_list( $data['problems'] );
 	if ( $data['title'] === 'Google Local Services Ads' ) {
 		$html .= '<p><a href="/free-marketing-audit/">Request a free Local Services Ads audit</a>. Tell us your trade, the ZIP codes you cover and the jobs you want to book. Leave customer details out.</p>';
-	}
-	if ( $data['title'] === 'Service Area SEO' ) {
-		$html .= '<p>Before ordering city pages, <a href="/service-area-pages-for-contractors/">compare two towns using travel costs and completed jobs</a> to decide where a dedicated page makes sense.</p>';
 	}
 	if ( $data['title'] === 'Google Ads for Contractors' ) {
 		$html = <<<'HTML'
