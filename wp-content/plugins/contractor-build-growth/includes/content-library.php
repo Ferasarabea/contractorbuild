@@ -11,11 +11,7 @@ function cbg_service_library() {
 			array( 'Information architecture for services and real service areas', 'Custom responsive WordPress design and Gutenberg editing', 'Click-to-call paths, estimate forms, trust content, and project proof', 'Technical SEO, schema-ready markup, analytics, call tracking, and CRM integrations' ),
 			'We map the buying journey before wireframes, prototype the highest-value mobile paths, build reusable blocks, and validate speed, accessibility, search markup, forms, and event tracking before launch.',
 			'An emergency plumber needs an immediate call path; a remodeler needs portfolios, process detail, qualification, and a longer-consideration form.', array( 'landing-page-design', 'conversion-optimization', 'analytics-tracking' ) ),
-		'contractor-seo' => cbg_service( 'Contractor SEO Services', 'When homeowners search for the work you want to book, which page do they find? We help contractors across the U.S. improve the service pages that bring in calls and estimate requests.', 'Contractor SEO Services | Get Found for the Jobs You Want', 'See which searches bring up your website, which service pages need work and how to track estimate requests. Get a free contractor SEO audit.',
-			array( 'A repair query brings up the homepage even though you have a repair page.', 'Customers looking for replacements reach a page that only explains emergency service.', 'The site gets search impressions, but you cannot tell which pages lead to estimates.' ),
-			array( 'A query-to-page review in Google Search Console', 'Crawl, indexing and canonical checks on your most important URLs', 'Service-page edits based on the work you perform', 'Reporting on organic calls, estimate requests and booked work where you track it' ),
-			'We start with the jobs you want more of. For each service, we check which URL Google shows, its position and the searches that produce impressions. We then fix access problems, improve the page that best answers the query and link to it from relevant projects. After Google recrawls it, we compare clicks at similar positions and review the inquiries your team received.',
-			'A homeowner searching for roof leak repair needs to know which leaks you handle and how to schedule a visit. Someone researching roof replacement needs material options, an example project and a way to request an estimate. Give each search a clear destination and track the two kinds of inquiry separately.', array( 'local-seo', 'keyword-research', 'analytics-tracking' ) ),
+		'contractor-seo' => cbg_custom_service( 'Contractor SEO Services', 'When homeowners search for the work you want to book, which page do they find? We help contractors across the U.S. improve the service pages that bring in calls and estimate requests.', 'Contractor SEO Services | Get Found for the Jobs You Want', 'See which searches bring up your website, which service pages need work and how to track estimate requests. Get a free contractor SEO audit.' ),
 		'local-seo' => cbg_custom_service( 'Local SEO for Contractors', 'Help nearby customers find your business on Google Maps and see whether you serve their address. We review your Business Profile, service-area pages and the calls coming from each market.', 'Local SEO for Contractors | Google Maps & Service Areas', 'Get a local SEO audit for your contracting business. Review your Google Maps listing, service areas and reviews to find gaps that may be costing you local calls.' ),
 		'google-ads' => cbg_service( 'Google Ads for Contractors', 'Get your services in front of people looking to hire in the areas your crews cover. We manage Google Search campaigns for contractors across the U.S. and help you see which calls turn into estimates and booked jobs.', 'Google Ads for Contractors | First 30 Days of Management Free', 'Reach customers searching for the jobs you want. Get Google Ads management for contractors with no management fee for 30 days. You pay ad spend directly to Google.',
 			array( 'An ad for emergency service runs after the last dispatcher goes home.', 'A homeowner looking for a panel upgrade lands on a homepage and has to hunt for the estimate form.', 'Repeat calls, job seekers and missed calls make the campaign look busier than the schedule.' ),
@@ -216,7 +212,6 @@ function cbg_render_service_content( $data ) {
 	$service_headings = array(
 		'Google Local Services Ads' => 'Why Local Services Ads leads go unbooked',
 		'Google Ads for Contractors' => 'Where contractor Google Ads budgets get wasted',
-		'Contractor SEO Services' => 'Why a contractor website gets impressions but few inquiries',
 	);
 	if ( isset( $detail['heading'] ) ) {
 		$html = '<h2>' . esc_html( $detail['heading'] ) . '</h2><p>' . esc_html( $detail['intro'] ) . '</p>';
@@ -245,13 +240,12 @@ HTML
 	$html .= '<h2>How this looks in practice</h2><p>' . esc_html( $data['example'] ) . '</p>';
 	// Buyer-specific decision content for priority organic landing pages.
 	$buyer_sections = array(
-		'Contractor SEO Services' => array( array( 'What should contractor SEO cost and cover?', 'A useful proposal separates one-time technical fixes from ongoing research, writing, internal linking and reporting. Scope depends on the number of real services, markets, existing pages and competitors. Ask which pages will be improved, how work will be measured and whether you retain access to Search Console and analytics.' ), array( 'What we prioritize in the first 90 days', 'First, check indexing and map search queries to service pages. Next, improve the pages most likely to generate estimates or calls, add relevant project evidence and connect related services. Then compare qualified inquiries and search visibility against the baseline. SEO takes time; we do not promise a page-one placement.' ) ),
 		'Google Ads for Contractors' => array( array( 'How much should a contractor spend on Google Ads?', 'Work backward from what a completed job can support. Suppose a job leaves $500 after labor and materials, and you want to keep $300 after advertising. That leaves $200 in ad spend per booked job. If one in four qualified inquiries books, your target is $50 per qualified inquiry. Use your own margins and close rate, and account for cancellations and management fees when judging profitability.' ), array( 'How we evaluate lead quality', 'We distinguish qualified calls and estimate requests from wrong numbers, job seekers, spam and missed calls. We review search terms, location targeting, device experience and lead outcomes before expanding a campaign. You retain ownership of your ad account and pay Google directly.' ) ),
 	);
 	foreach ( $buyer_sections[ $data['title'] ] ?? array() as $row ) {
 		$html .= '<h2>' . esc_html( $row[0] ) . '</h2><p>' . esc_html( $row[1] ) . '</p>';
 	}
-	if ( in_array( $data['title'], array( 'Google Ads for Contractors', 'Contractor SEO Services', 'Contractor Lead Generation' ), true ) ) {
+	if ( in_array( $data['title'], array( 'Google Ads for Contractors', 'Contractor Lead Generation' ), true ) ) {
 		$html .= '<h2>Plan your marketing investment</h2><p>Use our <a href="' . esc_url( home_url( '/contractor-marketing-budget/' ) ) . '">contractor marketing budget and lead cost guide</a> to estimate your affordable acquisition cost from job margins and close rates.</p>';
 	}
 	if ( in_array( $data['title'], array( 'Google Local Services Ads', 'Google Ads for Contractors' ), true ) ) {
@@ -262,9 +256,6 @@ HTML
 	}
 	if ( $data['title'] === 'Google Business Profile Optimization' ) {
 		$html .= '<p><a href="/contractor-google-business-profile-home-address/">Should a contractor show a home address on Google?</a> See how the rules apply to a dispatch office, warehouse and showroom.</p>';
-	}
-	if ( $data['title'] === 'Contractor SEO Services' ) {
-		$html .= '<p>Explore <a href="/roofing-seo/">roofing company SEO</a> and <a href="/moving-company-seo/">moving company SEO</a> for service-specific search and inquiry plans.</p>';
 	}
 	if ( $detail ) {
 		$html .= '<h2>' . esc_html( $detail['question'] ) . '</h2><p>' . $detail['answer'] . '</p>';
