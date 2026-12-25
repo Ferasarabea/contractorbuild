@@ -92,11 +92,37 @@ HTML,
 <p>When the ad promises a different service from the one on the page, compare <a href="/services/landing-page-design/">two contractor landing page layouts</a> before commissioning a redesign.</p>
 HTML,
 		'Contractor SEO Services' => <<<'HTML'
-<h2>Which SEO service does your contracting business need?</h2>
-<p>This service covers your website as a whole: crawl access, query-to-page mapping, service content and organic inquiry measurement. If your main issue is your Google listing or nearby searches, see <a href="/services/local-seo/">local SEO and Google Maps for contractors</a>. If you need to explain genuine geographic coverage, see <a href="/services/service-area-seo/">service-area page planning</a>.</p>
-<h3>General contractor SEO: match the project to the page</h3>
-<p>Kitchen remodeling, additions and commercial build-outs have different buying questions. Improve the page that describes the actual project, show approved examples of that work and explain the consultation process. Link it from relevant project stories instead of making several pages target the same broad phrase.</p>
-<p>Our <a href="/industries/general-contractor-marketing/">general contractor marketing approach</a> connects that search work to project qualification. <a href="/free-marketing-audit/">Request an SEO audit</a> with your website and the jobs you want to win.</p>
+<h2>What are you hiring a contractor SEO agency to do?</h2>
+<p>Ask the agency to show you one search, the page a customer reaches and the change it would make first. If your crew wants more room additions but Google sends homeowners to a gallery with no way to request a quote, that missing step is worth fixing before you pay for another article.</p>
+<p>Contractor Build reviews how Google finds your pages, which searches bring people to them and where customers can request an estimate. We use that review to recommend specific edits to your existing site and agree on how to measure them.</p>
+<p><a href="/free-marketing-audit/">Request a free contractor SEO audit</a>. Tell us one job you want more of and the page you want a homeowner or project manager to find.</p>
+<h2>How would we handle a general contractor’s website?</h2>
+<p>Suppose the same builder also bids on commercial projects. A homeowner looking for examples and a property manager ready to send plans need different information. Here is how we would handle three searches on that site.</p>
+<div class="article-table-wrap" role="region" aria-label="Sample general contractor SEO review" tabindex="0">
+<table class="service-comparison"><caption>Example search plan for a general contractor</caption>
+<thead><tr><th scope="col" style="width: 38%">Customer search</th><th scope="col">Page and proposed edit</th></tr></thead>
+<tbody>
+<tr><th scope="row">Second-story addition contractor</th><td><strong>Additions service page.</strong> Explain who handles design, what happens at the site visit and how to request an estimate. Link to a completed addition.</td></tr>
+<tr><th scope="row">Second-story addition before and after</th><td><strong>Project gallery.</strong> Keep the photos. Show how the crew solved a specific problem, such as fitting a staircase into the existing layout. Link back to the service page with “Plan your addition.”</td></tr>
+<tr><th scope="row">Commercial tenant build-out contractor</th><td><strong>Commercial projects page.</strong> Show relevant work, list bid requirements and explain where to send plans. Let the property manager skip questions meant for homeowners.</td></tr>
+</tbody></table></div>
+<p>A gallery and a service page can both appear for an additions search. We investigate a conflict when the wrong page repeatedly replaces the useful one and relevant visits or inquiries suffer. We check what each URL already earns before recommending that you combine them.</p>
+<h2>What should you see in the first 90 days?</h2>
+<ol>
+<li><strong>First month — a list of priority pages.</strong> We check crawl access, indexing, canonical URLs and mobile contact options. Our <a href="/services/keyword-research/">contractor keyword research</a> connects each search to an existing page. For each priority page, ask to see its starting clicks and impressions in Search Console, the proposed edit and who will make it.</li>
+<li><strong>Second month — edits you can check.</strong> Review the old and new pages side by side. In the gallery example, a homeowner should be able to go from a finished project to the matching service and request an estimate on a phone. Use only project details and photos approved for publication.</li>
+<li><strong>Third month — a review of inquiries.</strong> Once Google revisits the page, compare the same searches, markets and devices over complete weeks. Check clicks and impressions alongside <a href="/services/analytics-tracking/">qualified calls and estimate requests</a>. If the crew stopped taking additions during that period, flag the change before drawing conclusions about bookings.</li>
+</ol>
+<h2>How do you compare contractor SEO fees?</h2>
+<p>Ask each agency to price the same work. For the builder above, one quote might cover a technical audit and written recommendations. Another might include rewriting the additions page, updating gallery links and testing the estimate form. Find out who publishes the edits and whether access to your site, Search Console and analytics stays with you.</p>
+<p>Separate one-time fixes from recurring writing and reporting. To judge the ongoing cost, use your <a href="/contractor-marketing-budget/">job margins and marketing budget</a> to work out how many additional booked jobs would cover the fee.</p>
+<h2>Where should you start?</h2>
+<ul>
+<li>For a profile that is hard to find on Maps, see <a href="/services/local-seo/">local SEO for contractors</a>.</li>
+<li>For overlapping city and county pages, see <a href="/services/service-area-seo/">service area SEO</a>.</li>
+<li>For lead qualification, paid channels and proposal follow-up, see <a href="/industries/general-contractor-marketing/">general contractor marketing</a>.</li>
+</ul>
+<p>See how the search plan changes for <a href="/roofing-seo/">roof repairs and replacements</a>, <a href="/moving-company-seo/">local and long-distance movers</a> and <a href="/locksmith-seo/">mobile locksmiths</a>.</p>
 HTML,
 		'Local SEO for Contractors' => <<<'HTML'
 <h2>Which local searches lead to jobs your crew can take?</h2>
