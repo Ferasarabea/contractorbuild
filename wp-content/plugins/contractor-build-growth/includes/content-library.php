@@ -13,11 +13,11 @@ function cbg_service_library() {
 			'An emergency plumber needs an immediate call path; a remodeler needs portfolios, process detail, qualification, and a longer-consideration form.', array( 'landing-page-design', 'conversion-optimization', 'analytics-tracking' ) ),
 		'contractor-seo' => cbg_custom_service( 'Contractor SEO Services', 'When homeowners search for the work you want to book, which page do they find? We help contractors across the U.S. improve the service pages that bring in calls and estimate requests.', 'Contractor SEO Services | Get Found for the Jobs You Want', 'See which searches bring up your website, which service pages need work and how to track estimate requests. Get a free contractor SEO audit.' ),
 		'local-seo' => cbg_custom_service( 'Local SEO for Contractors', 'Help nearby customers find your business on Google Maps and see whether you serve their address. We review your Business Profile, service-area pages and the calls coming from each market.', 'Local SEO for Contractors | Google Maps & Service Areas', 'Get a local SEO audit for your contracting business. Review your Google Maps listing, service areas and reviews to find gaps that may be costing you local calls.' ),
-		'google-ads' => cbg_service( 'Google Ads for Contractors', 'Get your services in front of people looking to hire in the areas your crews cover. We manage Google Search campaigns for contractors across the U.S. and help you see which calls turn into estimates and booked jobs.', 'Google Ads for Contractors | First 30 Days of Management Free', 'Reach customers searching for the jobs you want. Get Google Ads management for contractors with no management fee for 30 days. You pay ad spend directly to Google.',
+		'google-ads' => cbg_service( 'Google Ads for Contractors', 'Get your services in front of people looking to hire in the areas your crews cover. We manage Google Search campaigns for contractors across the U.S. and help you see which calls turn into estimates and booked jobs.', 'Google Ads for Contractors | PPC Management by Job Type', 'See how Contractor Build manages Google Ads for contractors, reviews search terms and tracks spending from the first call to a booked repair or estimate.',
 			array( 'An ad for emergency service runs after the last dispatcher goes home.', 'A homeowner looking for a panel upgrade lands on a homepage and has to hunt for the estimate form.', 'Repeat calls, job seekers and missed calls make the campaign look busier than the schedule.' ),
 			array( 'Review which services, ZIP codes and hours your team can cover', 'Group keywords and ads by the job a customer needs', 'Review actual search terms and exclude irrelevant requests', 'Check phone routing and forms on mobile before sending traffic', 'Compare spend, qualified inquiries and booked jobs by service' ),
-			'Tell us which jobs you want more of, how far you travel and who answers the phone. We use that information to choose search terms, write ads and select a landing page for each service. Once inquiries come in, we review them with your team before recommending where the next advertising dollar should go.',
-			'Consider an electrician who handles urgent repairs and planned panel upgrades. A repair ad can send a homeowner to a page with coverage hours and a tap-to-call number. A panel upgrade ad can lead to a page explaining the estimate process, with a form for the property location and project details. Track dispatched repairs and scheduled estimates separately so each campaign is judged on the work it was meant to bring in.', array( 'call-tracking', 'landing-page-design', 'local-services-ads' ) ),
+			'Take an electrician who handles urgent repairs and planned panel upgrades. We check that the repair ad leads to coverage hours and a tap-to-call number. The upgrade ad should explain the estimate process and let homeowners send project details. We count dispatched repairs and scheduled estimates separately so you can see what each campaign produced.',
+			'Suppose a remodeler pays for clicks on “kitchen cabinet doors.” Check the exact search against the estimate notes. If customers want parts and the company only remodels full kitchens, exclude that specific mismatch. A broad exclusion for cabinets could hide valuable renovation requests.', array( 'call-tracking', 'landing-page-design', 'local-services-ads' ) ),
 		'local-services-ads' => cbg_service( 'Google Local Services Ads', 'We manage Local Services Ads for eligible home service contractors, from choosing job types and ZIP codes to reviewing which calls become booked work.', 'Local Services Ads Management for Contractors | Contractor Build', 'Get help with Google Local Services Ads setup, job types, service areas and budgets. See how we review missed calls and booked jobs. Request a free audit.',
 			array( 'Incorrect services or areas create irrelevant leads.', 'Slow lead handling reduces the value of expensive inquiries.', 'Teams lack a consistent review and dispute workflow.' ),
 			array( 'Eligibility and profile-readiness review', 'Service and service-area configuration', 'Budget and schedule planning', 'Lead-status and available dispute workflows', 'Performance and lead-quality monitoring' ),
@@ -159,7 +159,25 @@ function cbg_industry_library() {
 	return $out;
 }
 
+/** Editorial details for each service, indexed by its existing title. */
+function cbg_service_focus( $title ) {
+    $topics = array(
+        'Google Ads for Contractors' => array(
+            'opening' => 'Google Ads management for contractors',
+            'process' => 'How we separate emergency calls from planned estimates',
+            'example' => 'When should a remodeler exclude a search term?',
+            'faq_title' => 'Questions about Google Ads management for contractors',
+            'questions' => array(
+                array( 'What should I keep when switching PPC agencies?', 'Keep access to your account and conversion history. Check which calls and forms count as leads, and review existing exclusions before replacing a campaign that has booked work.' ),
+                array( 'How do I compare the cost of a booked estimate across services?', 'For each service, divide its ad spend by the estimates booked from those ads in the same period. For example, $900 in ad spend for six booked estimates is $150 per estimate. Show management fees separately and check how many estimates turn into signed jobs.' ),
+            ),
+        ),
+    );
+    return $topics[ $title ] ?? array();
+}
+
 function cbg_render_service_content( $data ) {
+    $topic = cbg_service_focus( $data['title'] );
 	if ( isset( $data['body'] ) ) {
 		return $data['body'];
 	}
@@ -168,6 +186,9 @@ function cbg_render_service_content( $data ) {
 		array( 'How will performance be measured?', 'Measurement is agreed before launch and can include qualified calls, forms, appointments, estimates, pipeline value, and sold work when CRM data is available.' ),
 		array( 'Can this work with our existing website and systems?', 'Often, yes. We audit what is already useful, identify integration constraints, and recommend replacement only when the evidence supports it.' ),
 	);
+    if ( $topic ) {
+        $faq = $topic['questions'];
+    }
 	$service_details = array(
 		'Contractor Website Design' => array(
 			'heading' => 'Website design for contractors with an existing site',
@@ -205,7 +226,7 @@ function cbg_render_service_content( $data ) {
 		),
 		'Google Ads for Contractors' => array(
 			'question' => 'What should a contractor Google Ads agency show each month?',
-			'answer' => 'Ask to see one search term from the first click through the booked job, plus an example of a search that wasted money. The report should explain what changed, what it cost and whether qualified bookings improved for the service in question.',
+			'answer' => 'Ask for a breakdown by service showing spend, qualified inquiries and bookings. If your office records the reason for a lost job, include that too. A customer who needed a weekend appointment tells you something different from someone calling about a job opening.',
 		),
 	);
 	$detail = $service_details[ $data['title'] ] ?? array();
@@ -215,7 +236,9 @@ function cbg_render_service_content( $data ) {
 	);
 	if ( isset( $detail['heading'] ) ) {
 		$html = '<h2>' . esc_html( $detail['heading'] ) . '</h2><p>' . esc_html( $detail['intro'] ) . '</p>';
-	} elseif ( isset( $service_headings[ $data['title'] ] ) ) {
+	} elseif ( $topic && ! isset( $service_headings[ $data['title'] ] ) ) {
+        $html = '<h2>' . esc_html( $topic['opening'] ) . '</h2>';
+    } elseif ( isset( $service_headings[ $data['title'] ] ) ) {
 		$html = '<h2>' . esc_html( $service_headings[ $data['title'] ] ) . '</h2>';
 	} else {
 		$html = '<h2>What this service solves</h2><p>' . esc_html( $data['tagline'] ) . ' Contractor Build approaches the work as part of the complete customer-acquisition system, so the message, traffic source, conversion experience, tracking, and follow-up support the same business goal.</p>';
@@ -224,20 +247,17 @@ function cbg_render_service_content( $data ) {
 	if ( $data['title'] === 'Google Local Services Ads' ) {
 		$html .= '<p><a href="/free-marketing-audit/">Request a free Local Services Ads audit</a>. Tell us your trade, the ZIP codes you cover and the jobs you want to book. Leave customer details out.</p>';
 	}
-	if ( $data['title'] === 'Google Ads for Contractors' ) {
-		$html = <<<'HTML'
-<h2>Your first 30 days of Google Ads management</h2>
-<p>Contractor Build waives its management fee for 30 days from the start date we agree on. You choose the advertising budget with us and pay your ad spend directly to Google.</p>
-<ul><li><strong>Before launch.</strong> We review your account, the jobs you want and the areas your crews serve. We agree on the campaign scope, budget and start date, and disclose any separate setup work and charges for your approval.</li>
-<li><strong>During the trial.</strong> We set up or refine the agreed campaigns, monitor performance, review keywords and search terms, and adjust ad copy and targeting.</li>
-<li><strong>At the end of 30 days.</strong> We review performance together and recommend next steps. You receive our ongoing monthly management price before the trial starts. Paid management begins only if you choose to continue.</li></ul>
-<p><a href="/google-ads-free-trial/">See the full terms and request your 30-day trial</a></p>
+    if ( $data['title'] === 'Google Ads for Contractors' ) {
+        $html = <<<'HTML'
+<h2>What we check each week in your Google Ads account</h2>
+<p>If your phone rang 20 times last week, how many callers wanted work your crew could take? We review the searches you paid for, where the ads sent people and which inquiries turned into booked work. When calls go unanswered after hours, we check the ad schedule against dispatch coverage before recommending a larger budget.</p>
+<p>With our <a href="/google-ads-free-trial/">30-day Google Ads management trial</a>, we waive the management fee. You pay Google directly for advertising. Before the trial, we agree on the scope, budget, start date and any separate setup charges, and we quote the ongoing monthly fee. Paid management begins only if you opt in.</p>
 HTML
-		. $html;
-	}
+        . $html;
+    }
 	$html .= '<h2>What is included</h2>' . cbg_html_list( $data['included'] );
-	$html .= '<h2>Our contractor-first process</h2><p>' . esc_html( $data['process'] ) . '</p>';
-	$html .= '<h2>How this looks in practice</h2><p>' . esc_html( $data['example'] ) . '</p>';
+	$html .= '<h2>' . esc_html( $topic['process'] ?? 'Our contractor-first process' ) . '</h2><p>' . esc_html( $data['process'] ) . '</p>';
+	$html .= '<h2>' . esc_html( $topic['example'] ?? 'How this looks in practice' ) . '</h2><p>' . esc_html( $topic['story'] ?? $data['example'] ) . '</p>';
 	// Buyer-specific decision content for priority organic landing pages.
 	$buyer_sections = array(
 		'Google Ads for Contractors' => array( array( 'How much should a contractor spend on Google Ads?', 'Work backward from what a completed job can support. Suppose a job leaves $500 after labor and materials, and you want to keep $300 after advertising. That leaves $200 in ad spend per booked job. If one in four qualified inquiries books, your target is $50 per qualified inquiry. Use your own margins and close rate, and account for cancellations and management fees when judging profitability.' ), array( 'How we evaluate lead quality', 'We distinguish qualified calls and estimate requests from wrong numbers, job seekers, spam and missed calls. We review search terms, location targeting, device experience and lead outcomes before expanding a campaign. You retain ownership of your ad account and pay Google directly.' ) ),
@@ -265,7 +285,7 @@ HTML
 	$html .= '<h2>Related growth capabilities</h2><p>';
 	$library = cbg_service_library();
 	foreach ( $data['related'] as $slug ) { if ( isset( $library[ $slug ] ) ) { $html .= '<a href="' . esc_url( home_url( '/services/' . $slug . '/' ) ) . '">' . esc_html( $library[ $slug ]['title'] ) . '</a> · '; } }
-	$html .= '<a href="' . esc_url( home_url( '/free-marketing-audit/' ) ) . '">Request a free marketing audit</a></p><h2>Frequently asked questions</h2>';
+	$html .= '<a href="' . esc_url( home_url( '/free-marketing-audit/' ) ) . '">Request a free marketing audit</a></p><h2>' . esc_html( $topic['faq_title'] ?? 'Frequently asked questions' ) . '</h2>';
 	foreach ( $faq as $row ) { $html .= '<h3>' . esc_html( $row[0] ) . '</h3><p>' . esc_html( $row[1] ) . '</p>'; }
 	return $html;
 }
