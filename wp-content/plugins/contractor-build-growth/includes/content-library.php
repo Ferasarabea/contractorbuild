@@ -156,6 +156,15 @@ function cbg_industry_library() {
 	$out['solar-contractor-marketing']['seo_title'] = 'Solar Marketing Agency | SEO & Digital Advertising';
 	$out['remodeling-marketing']['seo_title'] = 'Remodeling Marketing Agency | SEO & Google Ads';
 	$out['general-contractor-marketing']['seo_title'] = 'General Contractor Marketing for Remodels & Commercial Projects';
+	$out['law-firm-marketing'] = array(
+		'title'      => 'Law Firm Marketing',
+		'tagline'    => 'See which practice areas bring in suitable inquiries, which callers book a consultation and where potential clients drop out.',
+		'seo_title'  => 'Law Firm Marketing Agency | SEO, Ads & Consultation Tracking',
+		'meta'       => 'Compare local SEO, paid search and intake improvements for your law firm. See how to track consultations by practice area and request a free marketing review.',
+		'challenges' => array( 'Inquiries outside the firm’s practice areas', 'Missed calls and unfilled consultation slots' ),
+		'strategy'   => array( 'Match search campaigns to practice areas', 'Track consultations booked and attended' ),
+		'body'       => cbg_law_firm_marketing_content(),
+	);
 	return $out;
 }
 
@@ -290,7 +299,75 @@ HTML
 	return $html;
 }
 
+function cbg_law_firm_marketing_content() {
+	return <<<'HTML'
+<div style="--signal-dark:#b62e10">
+<h2>Do you need more calls or more consultations?</h2>
+<p>Think about the last ten people who contacted your firm. How many wanted a service you offer, reached someone on your team and made it onto an attorney’s calendar? The first point where you lose people tells us where to start.</p>
+<p>Contractor Build helps law firms choose between improving local visibility, running practice-specific search campaigns and fixing gaps in intake. <a href="#firm-review">Request a free law firm marketing review</a> for one practice area and one market.</p>
+
+<h2>Where to spend your next marketing dollar</h2>
+<div class="article-table-wrap" role="region" aria-label="Law firm marketing priorities" tabindex="0">
+<table class="service-comparison">
+<caption>Choose a starting point by what your intake team sees</caption>
+<thead><tr><th scope="col">What you see</th><th scope="col">What we would check first</th></tr></thead>
+<tbody>
+<tr><th scope="row">Referrals fill the calendar, but few new people find you online</th><td>Compare local search visibility for each office and practice area. Check that the firm’s listings lead to the right location and contact details.</td></tr>
+<tr><th scope="row">Paid clicks bring calls for work you decline</th><td>Compare the search terms with the services the firm accepts. Narrow the ad and its destination before increasing spend.</td></tr>
+<tr><th scope="row">Suitable callers rarely book</th><td>Review unanswered calls, callback times and the next available consultation. Check whether staff can offer a time during the first conversation.</td></tr>
+<tr><th scope="row">People book but rarely attend</th><td>Check how the firm confirms the appointment, explains any fee and gives people a way to reschedule.</td></tr>
+</tbody></table></div>
+
+<h2>Give each practice area a clear next step</h2>
+<p>Imagine a firm that handles estate planning and small business contracts. An owner looking for a contract review clicks an ad and lands on a page about wills. Adding more keywords to that campaign leaves the visitor with the same problem.</p>
+<p>We would send that visitor to a business contracts page that explains which services the firm offers, who handles the first call and how to request a meeting. The estate planning page could explain whether an introductory meeting is available by video, how long to set aside and how the firm communicates fees. The firm approves the details before they go live.</p>
+<ul>
+<li><strong>Local SEO.</strong> We check which practice pages appear for searches in the places you serve. If two offices share the same intake team, we make the office choice and callback process clear. See our <a href="/services/local-seo/">local search approach</a>.</li>
+<li><strong>Paid search.</strong> We separate practice areas when they have different intake criteria or consultation capacity. We review the search terms, geography and <a href="/services/landing-page-design/">landing page</a> together.</li>
+<li><strong>Intake and follow-up.</strong> We map the path from a first call or form to a scheduled meeting. We use <a href="/services/crm-integration/">CRM stages</a> to distinguish a repeat contact, a booking, a cancellation and an attended consultation.</li>
+</ul>
+
+<h2>What a cheaper inquiry can hide</h2>
+<p>In this hypothetical example, two campaigns each spend $1,200 on ads over the same period. The firm counts each new inquiry once and follows both groups through their appointments.</p>
+<div class="article-table-wrap" role="region" aria-label="Illustrative cost comparison" tabindex="0">
+<table class="service-comparison">
+<caption>Example only. These figures are not client results or benchmarks.</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">Campaign A</th><th scope="col">Campaign B</th></tr></thead>
+<tbody>
+<tr><th scope="row">New inquiries</th><td>24</td><td>15</td></tr>
+<tr><th scope="row">Ad cost per inquiry</th><td>$50</td><td>$80</td></tr>
+<tr><th scope="row">Consultations booked</th><td>8</td><td>10</td></tr>
+<tr><th scope="row">Consultations attended</th><td>4</td><td>8</td></tr>
+<tr><th scope="row">Ad cost per attended consultation</th><td>$300</td><td>$150</td></tr>
+</tbody></table></div>
+<p>Campaign A buys the cheaper inquiry. Campaign B brings twice as many people to a meeting for the same spend. Before moving budget, we would check which inquiries fit the practice and why four of A’s eight bookings fell through. This calculation covers ad spend only. It tells us nothing about signed engagements or profit.</p>
+
+<h2>What to ask a law firm marketing agency</h2>
+<p>Ask to see how the agency would report a caller who submits a form, calls twice and attends one consultation. A useful report shows one inquiry and one attended consultation. Ask who owns the accounts, what the management fee covers and how the agency will separate media spend from fees.</p>
+<p>For the first review, choose a practice area where you have room for more appointments. We’ll look at the public page, the contact options and how you measure inquiries. We’ll recommend a first change and a way to check whether it helped.</p>
+
+<h2 id="firm-review" tabindex="-1" style="scroll-margin-top:110px">Request a free marketing review</h2>
+<p id="firm-privacy">For law firms seeking marketing services. Use business contact information only. Please keep client names, case details and confidential documents out of this form.</p>
+<form class="lead-form" action="https://formspree.io/f/xoevbrbv" method="POST" data-cb-form="law-firm-marketing" aria-labelledby="firm-review" aria-describedby="firm-privacy">
+<input type="hidden" name="subject" value="Marketing review request | Law firm">
+<input type="hidden" name="industry" value="law-firm">
+<div><label for="firm-name">Firm name (required)</label><input id="firm-name" name="company" autocomplete="organization" required></div>
+<div><label for="firm-contact">Your name (required)</label><input id="firm-contact" name="name" autocomplete="name" required></div>
+<div><label for="firm-email">Work email (required)</label><input id="firm-email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="firm-phone">Phone (optional)</label><input id="firm-phone" name="phone" type="tel" autocomplete="tel"></div>
+<div><label for="firm-site">Firm website (optional)</label><input id="firm-site" name="website" type="url" autocomplete="url" placeholder="https://example.com"></div>
+<div><label for="firm-area">Priority practice area (optional)</label><input id="firm-area" name="primary_service" placeholder="Business contracts" maxlength="80"></div>
+<p class="consent field--full">By submitting, you agree that Contractor Build may contact you about your marketing request by email or phone. <a href="/privacy-policy/">Privacy policy</a></p>
+<div class="field--full"><button class="btn btn--dark" type="submit">Request my free review</button></div>
+</form>
+</div>
+HTML;
+}
+
 function cbg_render_industry_content( $data ) {
+	if ( isset( $data['body'] ) ) {
+		return $data['body'];
+	}
     $industry = array('Moving Company Marketing' => 'moving-company', 'Roofing Marketing' => 'roofing')[$data['title']] ?? '';
     return cbg_industry_service_links($industry) . cbg_render_industry_content_body($data);
 }
