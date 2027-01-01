@@ -165,6 +165,15 @@ function cbg_industry_library() {
 		'strategy'   => array( 'Match search campaigns to practice areas', 'Track consultations booked and attended' ),
 		'body'       => cbg_law_firm_marketing_content(),
 	);
+	$out['accounting-firm-marketing'] = array(
+		'title'      => 'Accounting & CPA Firm Marketing',
+		'tagline'    => 'Fill open tax appointments and find businesses that need monthly bookkeeping. Give each service its own path from search to a signed engagement.',
+		'seo_title'  => 'Accounting & CPA Firm Marketing Agency | Contractor Build',
+		'meta'       => 'Choose SEO, paid search or intake improvements for your accounting firm. Plan around tax season capacity and measure new monthly bookkeeping engagements.',
+		'challenges' => array( 'Tax inquiries after intake closes', 'One-time cleanup requests for a monthly service' ),
+		'strategy'   => array( 'Plan around staff capacity', 'Measure recurring engagements separately' ),
+		'body'       => cbg_accounting_firm_marketing_content(),
+	);
 	return $out;
 }
 
@@ -357,6 +366,65 @@ function cbg_law_firm_marketing_content() {
 <div><label for="firm-phone">Phone (optional)</label><input id="firm-phone" name="phone" type="tel" autocomplete="tel"></div>
 <div><label for="firm-site">Firm website (optional)</label><input id="firm-site" name="website" type="url" autocomplete="url" placeholder="https://example.com"></div>
 <div><label for="firm-area">Priority practice area (optional)</label><input id="firm-area" name="primary_service" placeholder="Business contracts" maxlength="80"></div>
+<p class="consent field--full">By submitting, you agree that Contractor Build may contact you about your marketing request by email or phone. <a href="/privacy-policy/">Privacy policy</a></p>
+<div class="field--full"><button class="btn btn--dark" type="submit">Request my free review</button></div>
+</form>
+</div>
+HTML;
+}
+
+function cbg_accounting_firm_marketing_content() {
+	return <<<'HTML'
+<div style="--signal-dark:#b62e10">
+<h2>Which clients can your team take on this month?</h2>
+<p>Your tax preparers may be turning people away while your bookkeeping team has room for three new businesses. A campaign that sends everyone to the same “Contact an accountant” form leaves the front desk sorting out that mismatch.</p>
+<p>Contractor Build helps accounting firms decide which services to promote, build separate paths for each kind of inquiry and measure the work the firm accepts. <a href="#firm-review">Request a free accounting firm marketing review</a> for the service you want to grow.</p>
+
+<h2>Two searches that deserve different answers</h2>
+<h3>“Tax preparer accepting new clients near me”</h3>
+<p>The visitor needs to know whether you have room this season. We would put your current availability, office or remote options and types of clients you accept above the appointment button. Existing clients get a separate route to your team so a request for a portal link stays out of the new business count.</p>
+<p>Before launching a seasonal campaign, choose who updates availability and when to stop taking requests. When the calendar fills, close the appointment offer and review any ads still sending people there. Offer a waitlist only if someone will manage it.</p>
+<h3>“Monthly bookkeeping for a construction company”</h3>
+<p>A builder might need a one-time cleanup, ongoing support or both. We would show what your monthly package includes, when onboarding can start and whether you take on catch-up work. A short fit call can establish the scope before your team prepares a proposal.</p>
+<p>One useful intake question is “After the backlog is cleared, who will handle next month’s books?” If the owner plans to take over, record a cleanup inquiry. If the owner wants ongoing help, track the monthly proposal through signing and the first month of service.</p>
+
+<h2>Choose what to hire an agency for</h2>
+<ul>
+<li><strong>Open appointments and little visibility.</strong> Start with a <a href="/services/local-seo/">local search review</a> of office listings, service descriptions and contact routes. For a short opening, ask for a <a href="/services/google-ads/">paid search plan</a> with a service area, spending limit and stop date.</li>
+<li><strong>Plenty of visits but the wrong inquiries.</strong> Ask for a search term review and a <a href="/services/landing-page-design/">service landing page</a> that makes exclusions clear. For example, a monthly bookkeeping offer should say whether standalone cleanup is available.</li>
+<li><strong>Proposals go quiet.</strong> Start with <a href="/services/crm-integration/">inquiry tracking and follow-up</a>. Give every proposal an owner, a next contact date and a recorded outcome before buying more traffic.</li>
+</ul>
+
+<h2>Work backward from available onboarding slots</h2>
+<p>Use your own numbers from a group of prospects whose proposals have been decided. Here is a hypothetical monthly bookkeeping example, unrelated to any client results.</p>
+<div class="article-table-wrap" role="region" aria-label="Bookkeeping capacity example" tabindex="0">
+<table class="service-comparison">
+<caption>Planning for three new monthly clients</caption>
+<thead><tr><th scope="col">Stage</th><th scope="col">Assumption</th><th scope="col" style="white-space:nowrap">Count</th></tr></thead>
+<tbody>
+<tr><th scope="row">New engagements</th><td>Open slots</td><td>3</td></tr>
+<tr><th scope="row">Proposals</th><td>Half sign</td><td>6</td></tr>
+<tr><th scope="row">Fit calls held</th><td>Half reach proposal</td><td>12</td></tr>
+<tr><th scope="row">New inquiries</th><td>Six in ten attend a call</td><td>20</td></tr>
+</tbody></table></div>
+<p>Divide three slots by 0.5, then by 0.5 again and finally by 0.6. That gives a planning estimate of 20 inquiries. If referrals already cover six of the twelve fit calls, the remaining six calls would take about ten additional inquiries at the same attendance rate. Check that assumption separately for paid traffic.</p>
+
+<h2>What to ask for in a monthly report</h2>
+<p>For tax season, compare new clients accepted and appointments still open at the same point in each season. For bookkeeping, follow each month’s inquiries through proposals, signed monthly agreements and onboarding. Keep pending proposals visible. Count a business that buys both cleanup and ongoing work once as a new client, with two services recorded.</p>
+<p>Ask the agency to separate its fee, ad spend and website costs. Have it show how a partner referral that later visits through an ad appears in the report. Your team should be able to see both contacts without counting two new clients.</p>
+
+<h2 id="firm-review" tabindex="-1" style="scroll-margin-top:110px">Request a free marketing review</h2>
+<p>Tell us which service has room for new clients. We’ll review the public page and the route to an appointment, then recommend a first change and a measure to track.</p>
+<p id="firm-privacy">For firms seeking marketing help. Use business contact details only. Leave out client names, tax documents, account numbers and financial records.</p>
+<form class="lead-form" action="https://formspree.io/f/xoevbrbv" method="POST" data-cb-form="accounting-firm-marketing" aria-labelledby="firm-review" aria-describedby="firm-privacy">
+<input type="hidden" name="subject" value="Marketing review request | Accounting firm">
+<input type="hidden" name="industry" value="accounting-firm">
+<div><label for="firm-name">Firm name (required)</label><input id="firm-name" name="company" autocomplete="organization" required></div>
+<div><label for="firm-contact">Your name (required)</label><input id="firm-contact" name="name" autocomplete="name" required></div>
+<div><label for="firm-email">Work email (required)</label><input id="firm-email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="firm-phone">Phone (optional)</label><input id="firm-phone" name="phone" type="tel" autocomplete="tel"></div>
+<div><label for="firm-site">Firm website (optional)</label><input id="firm-site" name="website" type="url" autocomplete="url" placeholder="https://example.com"></div>
+<div><label for="firm-area">Service to promote (optional)</label><input id="firm-area" name="primary_service" placeholder="Monthly bookkeeping" maxlength="80"></div>
 <p class="consent field--full">By submitting, you agree that Contractor Build may contact you about your marketing request by email or phone. <a href="/privacy-policy/">Privacy policy</a></p>
 <div class="field--full"><button class="btn btn--dark" type="submit">Request my free review</button></div>
 </form>
